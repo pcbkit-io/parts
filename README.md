@@ -2,7 +2,13 @@
 
 Symbols, footprints and 3D models for KiCad 10, from chip resistors to whole development boards.
 
-![Arduino Nano Every, rendered from its model in this library](docs/arduino_nano_every.png)
+![A drawing sheet: an L298N motor driver board with its dimensions, from above and from the front, and six other parts of the library](docs/pcbkit_parts.png)
+
+This is the component library of [PCBKit](https://pcbkit.io/?utm_source=parts_library), a workshop where
+your AI agent designs electronic devices. PCBKit uses it in every design and maintains it.
+
+The parts are described from their manufacturers' datasheets, and the 3D models are built from scratch. Boards
+that follow a published design are listed with their authors in [BOARDS.md](BOARDS.md).
 
 | | |
 | --- | --- |
@@ -85,10 +91,12 @@ description says `Pin order unconfirmed`.
 
 ## Report a mistake
 
-[Open an issue](https://github.com/pcbkit-io/parts/issues) with the part number and, if you can, the page of the
-datasheet that shows what is wrong. The files here are generated from PCBKit's own part data, so a
-correction is made there and arrives with the next version. For that reason pull requests that change them
-cannot be merged.
+If you find a mistake, please [open an issue](https://github.com/pcbkit-io/parts/issues/new/choose) with the part
+number and, if you can, the page of the datasheet that shows what is wrong. You can also ask for a part
+that is missing.
+
+The files here are generated from PCBKit's own part data, so a correction is made there and arrives with
+the next version. For that reason pull requests that change them cannot be merged.
 
 ## Licence
 

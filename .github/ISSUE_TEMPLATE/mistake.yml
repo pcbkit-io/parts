@@ -1,0 +1,52 @@
+name: Mistake in a part
+description: A symbol, footprint or 3D model that does not match the part
+labels: [part mistake]
+body:
+  - type: input
+    id: part
+    attributes:
+      label: Part
+      description: The symbol or footprint name in KiCad, or the link to the part in the catalogue
+      placeholder: ESP32-S3-WROOM-1-N16R8
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is the mistake?
+      multiple: true
+      options:
+        - Pin numbers, names or types
+        - Pads (size, place, shape)
+        - Outline, courtyard or silkscreen
+        - 3D model
+        - Manufacturer, part number or datasheet link
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what should it be?
+      description: Exact values help most. Pictures can be dropped in here.
+      placeholder: Pad 1 is 0.6 mm wide. The datasheet recommends 0.8 mm.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Datasheet and page
+      description: Where the right value can be seen
+      placeholder: https://…/datasheet.pdf, page 27
+  - type: dropdown
+    id: made
+    attributes:
+      label: Did a real board show it?
+      options:
+        - No, I saw it in the files or the datasheet
+        - Yes, on a board that was made
+  - type: input
+    id: version
+    attributes:
+      label: Library and KiCad versions
+      placeholder: Library 0.1.0, KiCad 10.0.8

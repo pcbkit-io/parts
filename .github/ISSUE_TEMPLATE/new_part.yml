@@ -1,0 +1,31 @@
+name: Missing part
+description: Ask for a part the library does not have
+labels: [new part]
+body:
+  - type: markdown
+    attributes:
+      value: Please [search the catalogue](https://pcbkit-io.github.io/parts/) first. The part may be there under another number of its series.
+  - type: input
+    id: part
+    attributes:
+      label: Manufacturer and part number
+      placeholder: Texas Instruments TPS61023DRLR
+    validations:
+      required: true
+  - type: input
+    id: datasheet
+    attributes:
+      label: Datasheet
+      placeholder: https://…
+    validations:
+      required: true
+  - type: input
+    id: shop
+    attributes:
+      label: Where it is sold
+      description: An LCSC, DigiKey or Mouser number, or a link
+  - type: textarea
+    id: why
+    attributes:
+      label: What is it for?
+      description: Optional. It helps to decide what to draw first.

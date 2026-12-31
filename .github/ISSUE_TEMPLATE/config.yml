@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Help with PCBKit itself
+    url: https://pcbkit.io/support
+    about: The editor, your devices and your account
