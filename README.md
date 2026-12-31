@@ -39,6 +39,11 @@ KiCad adds the library as `PCM_pcbkit` and offers new versions as they come out.
 [pcbkit-library-0.1.0.zip](https://kicad.pcbkit.io/pcbkit-library-0.1.0.zip) and choose **Install from File...** in
 the same window. Leave the archive packed.
 
+**Without the 3D models**: PCBKit Parts Light, in the same list or
+[as a file](https://kicad.pcbkit.io/pcbkit-library-light-0.1.0.zip), has all the symbols and footprints in a
+download of 16 MB. Install one of the two, not both. If you want the models later, uninstall Light and install
+PCBKit Parts: boards you have already made will find them.
+
 <details>
 <summary>With git</summary>
 
