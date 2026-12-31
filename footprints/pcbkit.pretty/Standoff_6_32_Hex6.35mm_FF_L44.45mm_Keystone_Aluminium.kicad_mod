@@ -1,0 +1,114 @@
+(footprint "Standoff_6_32_Hex6.35mm_FF_L44.45mm_Keystone_Aluminium"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Standoff_6_32_Hex6.35mm_FF_L44.45mm_Keystone_Aluminium. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "#6-32 standoff 44.45 mm aluminium 6-32 x 44.45 hex spacer female-female 6-32 standoff")
+	(property "Reference" "REF**"
+		(at 0 -4.13 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Standoff_6_32_Hex6.35mm_FF_L44.45mm_Keystone_Aluminium"
+		(at 0 4.13 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -3.666174 -3.175)
+			(xy 3.666174 -3.175)
+			(xy 3.666174 3.175)
+			(xy -3.666174 3.175)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.776174 -3.285)
+		(end 3.776174 -3.285)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.776174 -3.285)
+		(end 3.776174 3.285)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.776174 3.285)
+		(end 3.776174 3.285)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.776174 -3.285)
+		(end -3.776174 3.285)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -3.92 -3.43)
+			(xy 3.92 -3.43)
+			(xy 3.92 3.43)
+			(xy -3.92 3.43)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Standoff_6_32_Hex6.35mm_FF_L44.45mm_Keystone_Aluminium.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

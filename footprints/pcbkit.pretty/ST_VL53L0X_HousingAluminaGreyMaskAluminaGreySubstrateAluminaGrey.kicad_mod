@@ -1,0 +1,188 @@
+(footprint "ST_VL53L0X_HousingAluminaGreyMaskAluminaGreySubstrateAluminaGrey"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "ST_VL53L0X_HousingAluminaGreyMaskAluminaGreySubstrateAluminaGrey. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "VL53L0X VL53L0CX SMD-12P,4.4x2.4mm SMD-12P LGA-12 LGA-12 4.4x2.4 Optical LGA12 OPTO-SMD_12P")
+	(property "Reference" "REF**"
+		(at 0 -2.15 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ST_VL53L0X_HousingAluminaGreyMaskAluminaGreySubstrateAluminaGrey"
+		(at 0 2.15 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -2.2 -0.6)
+			(xy -1.6 -1.2)
+			(xy 2.2 -1.2)
+			(xy 2.2 1.2)
+			(xy -2.2 1.2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.733333 0.733333)
+				(thickness 0.11)
+			)
+		)
+	)
+	(fp_line
+		(start -2.31 -1.31)
+		(end 2.31 -1.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.31 -1.31)
+		(end 2.31 1.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.31 1.31)
+		(end 2.31 1.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.31 -1.31)
+		(end -2.31 1.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.35 -1.26)
+			(xy -2.59 -1.59)
+			(xy -2.11 -1.59)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.45 -1.45)
+			(xy 2.45 -1.45)
+			(xy 2.45 1.45)
+			(xy -2.45 1.45)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -1.6 -0.8)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -0.8 -0.8)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 0 -0.8)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 0.8 -0.8)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 1.6 -0.8)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 1.6 0)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at 1.6 0.8)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at 0.8 0.8)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at 0 0.8)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at -0.8 0.8)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "11" smd rect
+		(at -1.6 0.8)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "12" smd rect
+		(at -1.6 0)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/ST_VL53L0X_HousingAluminaGreyMaskAluminaGreySubstrateAluminaGrey.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

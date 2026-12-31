@@ -1,0 +1,278 @@
+(footprint "Microchip_MRF24J40MA_17.8x27.9mm_P2.54mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Microchip_MRF24J40MA_17.8x27.9mm_P2.54mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "microchip_mrf24j40ma")
+	(property "Reference" "REF**"
+		(at 0 -14.92 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Microchip_MRF24J40MA_17.8x27.9mm_P2.54mm"
+		(at 0 14.92 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -8.89 -12.97)
+			(xy -7.89 -13.97)
+			(xy 8.89 -13.97)
+			(xy 8.89 13.97)
+			(xy -8.89 13.97)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -9 -14.08)
+		(end 9 -14.08)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9 -14.08)
+		(end 9 -1.53)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9 13.722)
+		(end 9 14.08)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9 14.08)
+		(end 9 14.08)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9 -14.08)
+		(end -9 -1.53)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9 13.722)
+		(end -9 14.08)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -8.382 -14.03)
+			(xy -8.622 -14.36)
+			(xy -8.142 -14.36)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -10.16 -1.52)
+			(xy -9.14 -1.52)
+			(xy -9.14 -14.22)
+			(xy 9.14 -14.22)
+			(xy 9.14 -1.52)
+			(xy 10.16 -1.52)
+			(xy 10.16 13.72)
+			(xy 9.14 13.72)
+			(xy 9.14 14.22)
+			(xy -9.14 14.22)
+			(xy -9.14 13.72)
+			(xy -10.16 13.72)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -8.89 -0.254)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -8.89 2.286)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -8.89 4.826)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at -8.89 7.366)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at -8.89 9.906)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at -8.89 12.446)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "12" smd rect
+		(at 8.89 -0.254)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "11" smd rect
+		(at 8.89 2.286)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at 8.89 4.826)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at 8.89 7.366)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at 8.89 9.906)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at 8.89 12.446)
+		(size 2.032 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(zone
+		(layers "*.Cu")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -8.89 -13.97)
+				(xy 8.89 -13.97)
+				(xy 8.89 -2.03)
+				(xy -8.89 -2.03)
+			)
+		)
+	)
+	(zone
+		(layer "F.Cu")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -3.81 -2.03)
+				(xy 1.524 -2.03)
+				(xy 1.524 1.524)
+				(xy -3.81 1.524)
+			)
+		)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Microchip_MRF24J40MA_17.8x27.9mm_P2.54mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,114 @@
+(footprint "Seeed_Round_Display_for_XIAO_D43mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Seeed_Round_Display_for_XIAO_D43mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Seeed Studio, CC-BY-4.0, https://wiki.seeedstudio.com/get_start_round_display/.")
+	(tags "Round Display for XIAO Seeed 104030087")
+	(property "Reference" "REF**"
+		(at 0 -22.45 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Seeed_Round_Display_for_XIAO_D43mm"
+		(at 0 22.45 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -21.4917 -21.5)
+			(xy 21.5083 -21.5)
+			(xy 21.5083 21.5)
+			(xy -21.4917 21.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.0083 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -21.6017 -21.61)
+		(end 21.6183 -21.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 21.6183 -21.61)
+		(end 21.6183 21.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -21.6017 21.61)
+		(end 21.6183 21.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -21.6017 -21.61)
+		(end -21.6017 21.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -21.75 -21.75)
+			(xy 21.76 -21.75)
+			(xy 21.76 21.75)
+			(xy -21.75 21.75)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Seeed_Round_Display_for_XIAO_D43mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

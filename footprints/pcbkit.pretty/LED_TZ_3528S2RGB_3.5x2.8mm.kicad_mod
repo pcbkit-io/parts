@@ -1,0 +1,152 @@
+(footprint "LED_TZ_3528S2RGB_3.5x2.8mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "LED_TZ_3528S2RGB_3.5x2.8mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -2.35 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_TZ_3528S2RGB_3.5x2.8mm"
+		(at 0 2.35 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -1.75 -1.4)
+			(xy 1.75 -1.4)
+			(xy 1.75 0.7)
+			(xy 1.05 1.4)
+			(xy -1.75 1.4)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.583333 0.583333)
+				(thickness 0.0875)
+			)
+		)
+	)
+	(fp_line
+		(start 1.708848 1.608848)
+		(end 2.008848 1.608848)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.008848 1.608848)
+		(end 2.408848 1.208848)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.408848 1.208848)
+		(end 2.408848 0.908848)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.86 -1.51)
+		(end 1.86 -1.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.86 1.51)
+		(end 1.04 1.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.3 -1.45)
+			(xy -2 -1.45)
+			(xy -2 -1.65)
+			(xy 2 -1.65)
+			(xy 2 -1.45)
+			(xy 2.3 -1.45)
+			(xy 2.3 1.45)
+			(xy 2 1.45)
+			(xy 2 1.65)
+			(xy -2 1.65)
+			(xy -2 1.45)
+			(xy -2.3 1.45)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -1.45 -0.75)
+		(size 1.2 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -1.45 0.75)
+		(size 1.2 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 1.45 0.75)
+		(size 1.2 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 1.45 -0.75)
+		(size 1.2 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/LED_TZ_3528S2RGB_3.5x2.8mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

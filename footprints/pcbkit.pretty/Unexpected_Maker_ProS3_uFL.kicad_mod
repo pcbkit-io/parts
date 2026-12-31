@@ -1,0 +1,318 @@
+(footprint "Unexpected_Maker_ProS3_uFL"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Unexpected_Maker_ProS3_uFL. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Unexpected Maker ProS3 u.FL ProS3 u.FL")
+	(property "Reference" "REF**"
+		(at 0 -27.91 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Unexpected_Maker_ProS3_uFL"
+		(at 0 26.9 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -8.89 -26.96)
+			(xy 8.89 -26.96)
+			(xy 8.89 25.95)
+			(xy -8.89 25.95)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.505 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -9 -27.07)
+		(end 9 -27.07)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9 -27.07)
+		(end 9 26.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9 26.06)
+		(end 9 26.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9 -27.07)
+		(end -9 26.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -9.14 -27.21)
+			(xy 9.14 -27.21)
+			(xy 9.14 26.2)
+			(xy -9.14 26.2)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "J2.1" thru_hole circle
+		(at -7.62 -22.1991)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.2" thru_hole circle
+		(at -7.62 -19.6591)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.3" thru_hole circle
+		(at -7.62 -17.1191)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.4" thru_hole circle
+		(at -7.62 -14.5791)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.5" thru_hole circle
+		(at -7.62 -12.0391)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.6" thru_hole circle
+		(at -7.62 -9.4991)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.7" thru_hole circle
+		(at -7.62 -6.9591)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.8" thru_hole circle
+		(at -7.62 -4.4191)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.9" thru_hole circle
+		(at -7.62 -1.8791)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.10" thru_hole rect
+		(at -7.62 0.6609)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.11" thru_hole circle
+		(at -7.62 3.2009)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.12" thru_hole circle
+		(at -7.62 5.7409)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.13" thru_hole circle
+		(at -7.62 8.2809)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.14" thru_hole circle
+		(at -7.62 10.8209)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.15" thru_hole circle
+		(at -7.62 13.3609)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.16" thru_hole circle
+		(at -7.62 15.9009)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J2.17" thru_hole circle
+		(at -7.62 18.4409)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.1" thru_hole circle
+		(at 7.62 -22.1991)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.2" thru_hole rect
+		(at 7.62 -19.6591)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.3" thru_hole circle
+		(at 7.62 -17.1191)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.4" thru_hole circle
+		(at 7.62 -14.5791)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.5" thru_hole circle
+		(at 7.62 -12.0391)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.6" thru_hole circle
+		(at 7.62 -9.4991)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.7" thru_hole circle
+		(at 7.62 -6.9591)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.8" thru_hole circle
+		(at 7.62 -4.4191)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.9" thru_hole circle
+		(at 7.62 -1.8791)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.10" thru_hole circle
+		(at 7.62 0.6609)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.11" thru_hole circle
+		(at 7.62 3.2009)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.12" thru_hole circle
+		(at 7.62 5.7409)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.13" thru_hole circle
+		(at 7.62 8.2809)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.14" thru_hole circle
+		(at 7.62 10.8209)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.15" thru_hole circle
+		(at 7.62 13.3609)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.16" thru_hole circle
+		(at 7.62 15.9009)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "J5.17" thru_hole circle
+		(at 7.62 18.4409)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Unexpected_Maker_ProS3_uFL.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

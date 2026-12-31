@@ -1,0 +1,192 @@
+(footprint "Potentiometer_Bourns_3382G-1"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Potentiometer_Bourns_3382G-1. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "3382G 3382 rotary position sensor 12 mm SMD potentiometer")
+	(property "Reference" "REF**"
+		(at 0 -8.15 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Potentiometer_Bourns_3382G-1"
+		(at 0 9.65 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -5.5 -5.54)
+			(xy 5.5 -5.54)
+			(xy 5.5 6.5)
+			(xy -4.5 6.5)
+			(xy -5.5 5.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0.48 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -5.61 -5.65)
+		(end -1.16 -5.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.16 -5.65)
+		(end 5.61 -5.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.61 -5.65)
+		(end 5.61 6.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.61 6.61)
+		(end -5.06 6.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.06 6.61)
+		(end 5.61 6.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.61 -5.65)
+		(end -5.61 6.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.5 8.96)
+			(xy -2.74 9.29)
+			(xy -2.26 9.29)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -5.75 -5.79)
+			(xy -5.05 -5.79)
+			(xy -5.05 -7.45)
+			(xy 5.05 -7.45)
+			(xy 5.05 -5.79)
+			(xy 5.75 -5.79)
+			(xy 5.75 6.75)
+			(xy 5.05 6.75)
+			(xy 5.05 8.95)
+			(xy -5.05 8.95)
+			(xy -5.05 6.75)
+			(xy -5.75 6.75)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -2.5 7.7)
+		(size 1.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 0 7.7)
+		(size 1.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 2.5 7.7)
+		(size 1.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 0 -6.2)
+		(size 1.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 5.8 5.8)
+		(drill 5.8)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole oval
+		(at -4.25 5.5)
+		(size 1.1 2.1)
+		(drill oval 1.1 2.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole oval
+		(at 4.25 5.5)
+		(size 1.1 2.1)
+		(drill oval 1.1 2.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Potentiometer_Bourns_3382G-1.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

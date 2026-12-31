@@ -1,0 +1,114 @@
+(footprint "ROBOTIS_MX-106R_Servo_65.1x40.2x55.3mm_2x4P-5264"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "ROBOTIS_MX-106R_Servo_65.1x40.2x55.3mm_2x4P-5264. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "MX-106R servo")
+	(property "Reference" "REF**"
+		(at 0 -21.05 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ROBOTIS_MX-106R_Servo_65.1x40.2x55.3mm_2x4P-5264"
+		(at 0 21.05 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -32.55 -20.1)
+			(xy 32.55 -20.1)
+			(xy 32.55 20.1)
+			(xy -32.55 20.1)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -32.66 -20.21)
+		(end 32.66 -20.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 32.66 -20.21)
+		(end 32.66 20.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -32.66 20.21)
+		(end 32.66 20.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -32.66 -20.21)
+		(end -32.66 20.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -32.8 -20.35)
+			(xy 32.8 -20.35)
+			(xy 32.8 20.35)
+			(xy -32.8 20.35)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/ROBOTIS_MX-106R_Servo_65.1x40.2x55.3mm_2x4P-5264.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

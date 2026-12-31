@@ -1,0 +1,224 @@
+(footprint "Adafruit_Monster_M4SK_118.1x48.3mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Adafruit_Monster_M4SK_118.1x48.3mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Limor Fried/Ladyada for Adafruit Industries, CC-BY-SA-3.0, https://github.com/adafruit/Adafruit-MONSTER-M4SK-PCB.")
+	(tags "Adafruit 4343 Adafruit MONSTER M4SK")
+	(property "Reference" "REF**"
+		(at 0 -26.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Adafruit_Monster_M4SK_118.1x48.3mm"
+		(at 0 25.38 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -59.05 -26)
+			(xy 59.05 -26)
+			(xy 59.05 24.43)
+			(xy -59.05 24.43)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.785 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -59.16 -26.11)
+		(end 59.16 -26.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 59.16 -26.11)
+		(end 59.16 -7.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 59.16 -6.05)
+		(end 59.16 -5.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 59.16 -4.05)
+		(end 59.16 -3.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 59.16 -2.05)
+		(end 59.16 -1.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 59.16 -0.05)
+		(end 59.16 24.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -59.16 24.54)
+		(end 59.16 24.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -59.16 -26.11)
+		(end -59.16 24.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -59.3 -26.25)
+			(xy 59.3 -26.25)
+			(xy 59.3 -7.56)
+			(xy 59.9 -7.56)
+			(xy 59.9 24.04)
+			(xy 59.3 24.04)
+			(xy 59.3 24.68)
+			(xy -59.3 24.68)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "d2.1" smd rect
+		(at 57.5816 8.4915)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d2.2" smd rect
+		(at 56.8976 10.3709)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d2.3" smd rect
+		(at 56.2136 12.2503)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d3.1" smd rect
+		(at -56.1876 12.2503)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d3.2" smd rect
+		(at -56.8716 10.3709)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d3.3" smd rect
+		(at -57.5556 8.4915)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.1" smd rect
+		(at 58.846 -6.81)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.2" smd rect
+		(at 58.846 -4.81)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.3" smd rect
+		(at 58.846 -2.81)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.4" smd rect
+		(at 58.846 -0.81)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "mic.1" smd rect
+		(at -41.9434 23.2827)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "mic.2" smd rect
+		(at -42.9434 23.2827)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "mic.3" smd rect
+		(at -43.9434 23.2827)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "mic.4" smd rect
+		(at -44.9434 23.2827)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Adafruit_Monster_M4SK_118.1x48.3mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

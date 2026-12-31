@@ -1,0 +1,108 @@
+(footprint "R_0805_2012Metric_Pad1.40x1.44mm_Sense_BodyOvercoatGreenCoatAluminaWhiteMarkingBlack"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "R_0805_2012Metric_Pad1.40x1.44mm_Sense_BodyOvercoatGreenCoatAluminaWhiteMarkingBlack. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -1.67 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_0805_2012Metric_Pad1.40x1.44mm_Sense_BodyOvercoatGreenCoatAluminaWhiteMarkingBlack"
+		(at 0 1.67 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -1.05 -0.675)
+			(xy 1.05 -0.675)
+			(xy 1.05 0.675)
+			(xy -1.05 0.675)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.35 0.35)
+				(thickness 0.0525)
+			)
+		)
+	)
+	(fp_line
+		(start -0.14 -0.785)
+		(end 0.14 -0.785)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.14 0.785)
+		(end 0.14 0.785)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.05 -0.97)
+			(xy 2.05 -0.97)
+			(xy 2.05 0.97)
+			(xy -2.05 0.97)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd roundrect
+		(at -1.1 0)
+		(size 1.4 1.44)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.178571)
+	)
+	(pad "2" smd roundrect
+		(at 1.1 0)
+		(size 1.4 1.44)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.178571)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/R_0805_2012Metric_Pad1.40x1.44mm_Sense_BodyOvercoatGreenCoatAluminaWhiteMarkingBlack.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

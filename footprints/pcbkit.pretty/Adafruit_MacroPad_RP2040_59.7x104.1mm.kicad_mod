@@ -1,0 +1,268 @@
+(footprint "Adafruit_MacroPad_RP2040_59.7x104.1mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Adafruit_MacroPad_RP2040_59.7x104.1mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Limor Fried/Ladyada for Adafruit Industries, CC-BY-SA-3.0, https://github.com/adafruit/Adafruit-FT232H-Breakout-PCB. Drawn after a design by Limor Fried/Ladyada for Adafruit Industries, CC-BY-SA-3.0, https://github.com/adafruit/Adafruit-MacroPad-RP2040-PCB.")
+	(tags "Adafruit 5100 Adafruit MacroPad RP2040 bare bones")
+	(property "Reference" "REF**"
+		(at 0 -54.13 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Adafruit_MacroPad_RP2040_59.7x104.1mm"
+		(at 0 53.02 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -29.845 -53.18)
+			(xy 29.845 -53.18)
+			(xy 29.845 52.07)
+			(xy -29.845 52.07)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.555 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -29.955 -53.29)
+		(end 29.955 -53.29)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 29.955 -53.29)
+		(end 29.955 52.18)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -29.955 52.18)
+		(end 29.955 52.18)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -29.955 -53.29)
+		(end -29.955 52.18)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -30.1 -53.43)
+			(xy 30.1 -53.43)
+			(xy 30.1 52.32)
+			(xy -30.1 52.32)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_poly
+		(pts
+			(xy -30.12 -42.69)
+			(xy 27.94 -42.69)
+			(xy 27.94 47.86)
+			(xy -30.12 47.86)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+	)
+	(pad "qwiic.1" smd rect
+		(at -29.366 -39.14)
+		(size 1 0.6)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "qwiic.2" smd rect
+		(at -29.366 -40.14)
+		(size 1 0.6)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "qwiic.3" smd rect
+		(at -29.366 -41.14)
+		(size 1 0.6)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "qwiic.4" smd rect
+		(at -29.366 -42.14)
+		(size 1 0.6)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key1.1" smd rect
+		(at -25.14 -10.795)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key1.2" smd rect
+		(at -11.69 -13.375)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key2.1" smd rect
+		(at -6.09 -10.795)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key2.2" smd rect
+		(at 7.36 -13.375)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key3.1" smd rect
+		(at 12.96 -10.795)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key3.2" smd rect
+		(at 26.41 -13.375)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key4.1" smd rect
+		(at -25.14 8.255)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key4.2" smd rect
+		(at -11.69 5.675)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key5.1" smd rect
+		(at -6.09 8.255)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key5.2" smd rect
+		(at 7.36 5.675)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key6.1" smd rect
+		(at 12.96 8.255)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key6.2" smd rect
+		(at 26.41 5.675)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key7.1" smd rect
+		(at -25.14 27.305)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key7.2" smd rect
+		(at -11.69 24.725)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key8.1" smd rect
+		(at -6.09 27.305)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key8.2" smd rect
+		(at 7.36 24.725)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key9.1" smd rect
+		(at 12.96 27.305)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key9.2" smd rect
+		(at 26.41 24.725)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key10.1" smd rect
+		(at -25.14 46.355)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key10.2" smd rect
+		(at -11.69 43.775)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key11.1" smd rect
+		(at -6.09 46.355)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key11.2" smd rect
+		(at 7.36 43.775)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key12.1" smd rect
+		(at 12.96 46.355)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "key12.2" smd rect
+		(at 26.41 43.775)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Adafruit_MacroPad_RP2040_59.7x104.1mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

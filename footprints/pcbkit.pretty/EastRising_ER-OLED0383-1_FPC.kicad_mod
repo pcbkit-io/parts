@@ -1,0 +1,296 @@
+(footprint "EastRising_ER-OLED0383-1_FPC"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "EastRising_ER-OLED0383-1_FPC. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ER-OLED0383-1")
+	(property "Reference" "REF**"
+		(at 0 -1.8 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "EastRising_ER-OLED0383-1_FPC"
+		(at 0 145.62 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -20.63 19.15)
+			(xy 20.04 19.15)
+			(xy 21.04 20.15)
+			(xy 21.04 124.67)
+			(xy -20.63 124.67)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.205 71.91 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -20.74 19.04)
+		(end 21.15 19.04)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 21.15 19.04)
+		(end 21.15 124.78)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -20.74 124.78)
+		(end 21.15 124.78)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -20.74 19.04)
+		(end -20.74 124.78)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 3.6625 19.09)
+			(xy 3.4225 18.76)
+			(xy 3.9025 18.76)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -20.88 18.9)
+			(xy -4.19 18.9)
+			(xy -4.19 -1.1)
+			(xy 4.18 -1.1)
+			(xy 4.18 18.9)
+			(xy 21.29 18.9)
+			(xy 21.29 124.92)
+			(xy 4.18 124.92)
+			(xy 4.18 144.92)
+			(xy -4.19 144.92)
+			(xy -4.19 124.92)
+			(xy -20.88 124.92)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at 3.75 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 3.25 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 2.75 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 2.25 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 1.75 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 1.25 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at 0.75 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at 0.25 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at -0.25 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at -0.75 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "11" smd rect
+		(at -1.25 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "12" smd rect
+		(at -1.75 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "13" smd rect
+		(at -2.25 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "14" smd rect
+		(at -2.75 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "15" smd rect
+		(at -3.25 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "16" smd rect
+		(at -3.75 0)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B1" smd rect
+		(at -3.758 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B2" smd rect
+		(at -3.258 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B3" smd rect
+		(at -2.758 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B4" smd rect
+		(at -2.258 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B5" smd rect
+		(at -1.758 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B6" smd rect
+		(at -1.258 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B7" smd rect
+		(at -0.758 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B8" smd rect
+		(at -0.258 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B9" smd rect
+		(at 0.242 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B10" smd rect
+		(at 0.742 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B11" smd rect
+		(at 1.242 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B12" smd rect
+		(at 1.742 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B13" smd rect
+		(at 2.242 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B14" smd rect
+		(at 2.742 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B15" smd rect
+		(at 3.242 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B16" smd rect
+		(at 3.742 143.82)
+		(size 0.35 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/EastRising_ER-OLED0383-1_FPC.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

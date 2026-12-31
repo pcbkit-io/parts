@@ -1,0 +1,314 @@
+(footprint "Waveshare_ESP32-P4-WIFI6-Touch-LCD-7B_164.28x99.17mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Waveshare_ESP32-P4-WIFI6-Touch-LCD-7B_164.28x99.17mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Waveshare ESP32-P4-WIFI6-Touch-LCD-7B")
+	(property "Reference" "REF**"
+		(at 0 -50.03 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Waveshare_ESP32-P4-WIFI6-Touch-LCD-7B_164.28x99.17mm"
+		(at 0 52 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -82.14 -49.08)
+			(xy 82.14 -49.08)
+			(xy 82.14 51.05)
+			(xy -82.14 51.05)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0.985 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -82.25 -49.19)
+		(end 82.25 -49.19)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 82.25 -49.19)
+		(end 82.25 51.16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -82.25 51.16)
+		(end 82.25 51.16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -82.25 -49.19)
+		(end -82.25 51.16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -82.39 -49.33)
+			(xy 82.39 -49.33)
+			(xy 82.39 51.3)
+			(xy -82.39 51.3)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "P1.1" smd rect
+		(at -49.36 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1.2" smd rect
+		(at -47.37 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1.3" smd rect
+		(at -45.39 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1.4" smd rect
+		(at -43.41 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1.5" smd rect
+		(at -41.43 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1.6" smd rect
+		(at -39.44 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1.7" smd rect
+		(at -37.36 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1.8" smd rect
+		(at -35.38 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1.9" smd rect
+		(at -33.4 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1.10" smd rect
+		(at -31.41 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1.11" smd rect
+		(at -29.43 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1.12" smd rect
+		(at -27.45 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.1" smd rect
+		(at 27.56 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.2" smd rect
+		(at 29.65 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.3" smd rect
+		(at 31.63 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.4" smd rect
+		(at 33.61 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.5" smd rect
+		(at 35.59 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.6" smd rect
+		(at 37.68 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.7" smd rect
+		(at 39.66 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.8" smd rect
+		(at 41.64 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.9" smd rect
+		(at 43.62 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.10" smd rect
+		(at 45.61 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.11" smd rect
+		(at 47.59 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3.12" smd rect
+		(at 49.67 41.68)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H8.1" smd rect
+		(at 75.94 3.84)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H8.2" smd rect
+		(at 75.94 1.86)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H8.3" smd rect
+		(at 75.94 -0.12)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H8.4" smd rect
+		(at 75.94 -2.11)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H9.1" smd rect
+		(at 76.23 33.58)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H9.2" smd rect
+		(at 76.23 31.6)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H9.3" smd rect
+		(at 76.23 29.61)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H9.4" smd rect
+		(at 76.23 27.63)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H10.1" smd rect
+		(at 75.94 -11.03)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H10.2" smd rect
+		(at 75.94 -13.01)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H10.3" smd rect
+		(at 75.94 -15.07)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H10.4" smd rect
+		(at 75.94 -17.05)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H11.1" smd rect
+		(at 75.94 18.71)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H11.2" smd rect
+		(at 75.94 16.73)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H11.3" smd rect
+		(at 75.94 14.75)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H11.4" smd rect
+		(at 75.94 12.76)
+		(size 5.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Waveshare_ESP32-P4-WIFI6-Touch-LCD-7B_164.28x99.17mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

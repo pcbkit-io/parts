@@ -1,0 +1,222 @@
+(footprint "WCH_BLE-SER-A_10.6x10.22mm_P1.27mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "WCH_BLE-SER-A_10.6x10.22mm_P1.27mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "wch_ble_ser_a")
+	(property "Reference" "REF**"
+		(at 0 -6.06 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "WCH_BLE-SER-A_10.6x10.22mm_P1.27mm"
+		(at 0 6.06 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -5.3 -4.11)
+			(xy -4.3 -5.11)
+			(xy 5.3 -5.11)
+			(xy 5.3 5.11)
+			(xy -5.3 5.11)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -5.54 -5.22)
+		(end -5.84 -5.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.84 -5.22)
+		(end -6.24 -4.82)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.24 -4.82)
+		(end -6.24 -4.52)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.59 -5.22)
+		(end 5.41 -5.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.41 -5.22)
+		(end 5.41 -0.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.41 5.22)
+		(end 5.41 5.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.41 -4.4)
+		(end -5.41 -0.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -6.23 -0.09)
+			(xy -5.55 -0.09)
+			(xy -5.55 -5.36)
+			(xy 5.55 -5.36)
+			(xy 5.55 -0.09)
+			(xy 6.23 -0.09)
+			(xy 6.23 5.02)
+			(xy 5.55 5.02)
+			(xy 5.55 5.36)
+			(xy -5.55 5.36)
+			(xy -5.55 5.02)
+			(xy -6.23 5.02)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -5.13 0.56)
+		(size 1.7 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -5.13 1.83)
+		(size 1.7 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -5.13 3.1)
+		(size 1.7 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at -5.13 4.37)
+		(size 1.7 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at 5.13 0.56)
+		(size 1.7 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at 5.13 1.83)
+		(size 1.7 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 5.13 3.1)
+		(size 1.7 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 5.13 4.37)
+		(size 1.7 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(zone
+		(layers "*.Cu")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -5.3 -5.11)
+				(xy 5.3 -5.11)
+				(xy 5.3 -1.2)
+				(xy -5.3 -1.2)
+			)
+		)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/WCH_BLE-SER-A_10.6x10.22mm_P1.27mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

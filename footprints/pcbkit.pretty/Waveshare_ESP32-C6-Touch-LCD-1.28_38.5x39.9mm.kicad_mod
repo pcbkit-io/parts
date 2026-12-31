@@ -1,0 +1,202 @@
+(footprint "Waveshare_ESP32-C6-Touch-LCD-1.28_38.5x39.9mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Waveshare_ESP32-C6-Touch-LCD-1.28_38.5x39.9mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Waveshare ESP32-C6-Touch-LCD-1.28")
+	(property "Reference" "REF**"
+		(at 0 -20.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Waveshare_ESP32-C6-Touch-LCD-1.28_38.5x39.9mm"
+		(at 0 20.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -19.255 -19)
+			(xy -18.255 -20)
+			(xy 19.255 -20)
+			(xy 19.255 20)
+			(xy -19.255 20)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -19.365 -20.11)
+		(end 19.365 -20.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 19.365 -20.11)
+		(end 19.365 20.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -19.365 20.11)
+		(end 19.365 20.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -19.365 -20.11)
+		(end -19.365 20.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -5.0524 -20.06)
+			(xy -5.2924 -20.39)
+			(xy -4.8124 -20.39)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -19.51 -20.25)
+			(xy 19.51 -20.25)
+			(xy 19.51 20.25)
+			(xy -19.51 20.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_poly
+		(pts
+			(xy -5.76 -13.09)
+			(xy 6.35 -13.09)
+			(xy 6.35 -11.03)
+			(xy -5.76 -11.03)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -5.2024 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "2" smd rect
+		(at -4.2024 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "3" smd rect
+		(at -3.2024 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "4" smd rect
+		(at -2.2024 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "5" smd rect
+		(at -1.2024 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "6" smd rect
+		(at -0.2024 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "7" smd rect
+		(at 0.7976 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "8" smd rect
+		(at 1.7976 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "9" smd rect
+		(at 2.7976 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "10" smd rect
+		(at 3.7976 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "11" smd rect
+		(at 4.7976 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "12" smd rect
+		(at 5.7976 -12.0577)
+		(size 0.6 1.55)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Waveshare_ESP32-C6-Touch-LCD-1.28_38.5x39.9mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

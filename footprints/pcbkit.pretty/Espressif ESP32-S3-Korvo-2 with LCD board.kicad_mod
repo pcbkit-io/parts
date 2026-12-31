@@ -1,0 +1,246 @@
+(footprint "Espressif ESP32-S3-Korvo-2 with LCD board"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Espressif ESP32-S3-Korvo-2 with LCD board. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ESP32-S3-Korvo-2 ESP32-S3-Korvo-2 V3.1 ESP32-S3-Korvo-2-LCD")
+	(property "Reference" "REF**"
+		(at 0 -40.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Espressif ESP32-S3-Korvo-2 with LCD board"
+		(at 0 40.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -57.5 -40)
+			(xy 57.5 -40)
+			(xy 57.5 40)
+			(xy -57.5 40)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -57.61 -40.11)
+		(end 57.61 -40.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 57.61 -40.11)
+		(end 57.61 40.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -57.61 40.11)
+		(end 57.61 40.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -57.61 -40.11)
+		(end -57.61 40.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -57.75 -40.25)
+			(xy 57.75 -40.25)
+			(xy 57.75 40.25)
+			(xy -57.75 40.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "codec.1" thru_hole circle
+		(at 21.2 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "codec.2" thru_hole circle
+		(at 18.66 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "codec.3" thru_hole circle
+		(at 16.12 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "codec.4" thru_hole circle
+		(at 13.58 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "codec.5" thru_hole circle
+		(at 11.04 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "codec.6" thru_hole circle
+		(at 8.5 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "adc.1" thru_hole circle
+		(at 3.5 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "adc.2" thru_hole circle
+		(at 0.96 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "adc.3" thru_hole circle
+		(at -1.58 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "adc.4" thru_hole circle
+		(at -4.12 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "adc.5" thru_hole circle
+		(at -6.66 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "adc.6" thru_hole circle
+		(at -9.2 -37.41)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "uart.1" thru_hole circle
+		(at -21.87 -8.9)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "uart.2" thru_hole circle
+		(at -21.87 -11.44)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "uart.3" thru_hole circle
+		(at -21.87 -13.98)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "uart.4" thru_hole circle
+		(at -21.87 -16.52)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "uart.5" thru_hole circle
+		(at -21.87 -19.06)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "uart.6" thru_hole circle
+		(at -21.87 -21.6)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "i2c.1" thru_hole circle
+		(at -25.05 -8.9)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "i2c.2" thru_hole circle
+		(at -25.05 -11.44)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "i2c.3" thru_hole circle
+		(at -25.05 -13.98)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "i2c.4" thru_hole circle
+		(at -25.05 -16.52)
+		(size 1.78 1.78)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Espressif ESP32-S3-Korvo-2 with LCD board.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,114 @@
+(footprint "Cable_BAT_Wireless_BWIPX1-SMA-1.13L100_SMA-F_Bulkhead_UFL_L100mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Cable_BAT_Wireless_BWIPX1-SMA-1.13L100_SMA-F_Bulkhead_UFL_L100mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "BWIPX1-SMA-1.13L100 SMA bulkhead to U.FL 100 mm IPEX to SMA pigtail 100 mm")
+	(property "Reference" "REF**"
+		(at 0 -5.7 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Cable_BAT_Wireless_BWIPX1-SMA-1.13L100_SMA-F_Bulkhead_UFL_L100mm"
+		(at 0 5.7 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy 72.5 -4.75)
+			(xy 101.5 -4.75)
+			(xy 101.5 4.75)
+			(xy 72.5 4.75)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 87 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 72.39 -4.86)
+		(end 101.61 -4.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 101.61 -4.86)
+		(end 101.61 4.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 72.39 4.86)
+		(end 101.61 4.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 72.39 -4.86)
+		(end 72.39 4.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 72.25 -5)
+			(xy 101.75 -5)
+			(xy 101.75 5)
+			(xy 72.25 5)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Cable_BAT_Wireless_BWIPX1-SMA-1.13L100_SMA-F_Bulkhead_UFL_L100mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

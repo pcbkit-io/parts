@@ -1,0 +1,173 @@
+(footprint "Waveshare_ESP32-S3-ePaper-3.97_99.5x60mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Waveshare_ESP32-S3-ePaper-3.97_99.5x60mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Waveshare ESP32-S3-ePaper-3.97")
+	(property "Reference" "REF**"
+		(at 0 -33.36 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Waveshare_ESP32-S3-ePaper-3.97_99.5x60mm"
+		(at 0 31.64 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -49.75 -32.41)
+			(xy 49.75 -32.41)
+			(xy 49.75 30.69)
+			(xy -48.75 30.69)
+			(xy -49.75 29.69)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.86 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -49.86 -32.52)
+		(end 49.86 -32.52)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 49.86 -32.52)
+		(end 49.86 30.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -49.86 30.8)
+		(end 49.86 30.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -49.86 -32.52)
+		(end -49.86 30.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -42.9421 30.75)
+			(xy -43.1821 31.08)
+			(xy -42.7021 31.08)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -50 -32.66)
+			(xy 50 -32.66)
+			(xy 50 30.94)
+			(xy -50 30.94)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd circle
+		(at -43.3171 28.26)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd circle
+		(at -40.7553 28.26)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd circle
+		(at -38.2376 28.26)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd circle
+		(at -35.6758 28.26)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd circle
+		(at -33.114 28.26)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd circle
+		(at -30.5963 28.26)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd circle
+		(at -28.0786 28.26)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd circle
+		(at -25.5168 28.26)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd circle
+		(at -22.9991 28.26)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Waveshare_ESP32-S3-ePaper-3.97_99.5x60mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

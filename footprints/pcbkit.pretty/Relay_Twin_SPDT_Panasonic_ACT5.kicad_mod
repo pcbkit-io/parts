@@ -1,0 +1,196 @@
+(footprint "Relay_Twin_SPDT_Panasonic_ACT5"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Relay_Twin_SPDT_Panasonic_ACT5. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ACT512")
+	(property "Reference" "REF**"
+		(at 0 -8.3 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Relay_Twin_SPDT_Panasonic_ACT5"
+		(at 0 7.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -1.25 -7)
+			(xy 16.15 -7)
+			(xy 16.15 7)
+			(xy -1.25 7)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 7.45 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -1.36 -7.11)
+		(end 8.09 -7.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.91 -7.11)
+		(end 16.26 -7.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 16.26 -7.11)
+		(end 16.26 7.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.36 7.11)
+		(end 16.26 7.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.36 -4.14)
+		(end -1.36 -0.16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.36 2.66)
+		(end -1.36 7.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.5 -7.25)
+			(xy -1.4 -7.25)
+			(xy -1.4 -7.6)
+			(xy 16.25 -7.6)
+			(xy 16.25 -7.25)
+			(xy 16.4 -7.25)
+			(xy 16.4 7.25)
+			(xy -1.5 7.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "11" thru_hole circle
+		(at 0 -5.55)
+		(size 2.3 2.3)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "13" thru_hole circle
+		(at 6 -2.4)
+		(size 2.3 2.3)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "14" thru_hole circle
+		(at 9.5 -6.2)
+		(size 2.3 2.3)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "12" thru_hole circle
+		(at 15 -5.55)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "15" thru_hole circle
+		(at 15 -1.25)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "21" thru_hole circle
+		(at 0 1.25)
+		(size 2.3 2.3)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "23" thru_hole circle
+		(at 6 4.4)
+		(size 2.3 2.3)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "24" thru_hole circle
+		(at 9.5 0.6)
+		(size 2.3 2.3)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "22" thru_hole circle
+		(at 15 1.25)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "25" thru_hole circle
+		(at 15 5.55)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Relay_Twin_SPDT_Panasonic_ACT5.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

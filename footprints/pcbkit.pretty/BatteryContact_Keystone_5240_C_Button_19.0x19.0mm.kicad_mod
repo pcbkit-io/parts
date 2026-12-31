@@ -1,0 +1,114 @@
+(footprint "BatteryContact_Keystone_5240_C_Button_19.0x19.0mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "BatteryContact_Keystone_5240_C_Button_19.0x19.0mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Keystone 5240")
+	(property "Reference" "REF**"
+		(at 0 -1.46 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BatteryContact_Keystone_5240_C_Button_19.0x19.0mm"
+		(at 0 2.01 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -9.5 -0.51)
+			(xy 9.5 -0.51)
+			(xy 9.5 1.06)
+			(xy -9.5 1.06)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0.275 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.942 0.942)
+				(thickness 0.1413)
+			)
+		)
+	)
+	(fp_line
+		(start -9.61 -0.62)
+		(end 9.61 -0.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.61 -0.62)
+		(end 9.61 1.17)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.61 1.17)
+		(end 9.61 1.17)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.61 -0.62)
+		(end -9.61 1.17)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -9.75 -0.76)
+			(xy 9.75 -0.76)
+			(xy 9.75 1.31)
+			(xy -9.75 1.31)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/BatteryContact_Keystone_5240_C_Button_19.0x19.0mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

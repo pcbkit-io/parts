@@ -1,0 +1,204 @@
+(footprint "HUAYI_PDFN8L_5.2x6.15mm_Dual"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "HUAYI_PDFN8L_5.2x6.15mm_Dual. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -3.55 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "HUAYI_PDFN8L_5.2x6.15mm_Dual"
+		(at 0 3.55 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -2.93 -1.6)
+			(xy -1.93 -2.6)
+			(xy 2.93 -2.6)
+			(xy 2.93 2.6)
+			(xy -2.93 2.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.976667 0.976667)
+				(thickness 0.1465)
+			)
+		)
+	)
+	(fp_line
+		(start -3.04 -2.71)
+		(end 3.04 -2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.04 -2.71)
+		(end 3.04 -2.455)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.04 2.455)
+		(end 3.04 2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.04 2.71)
+		(end 3.04 2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.04 -2.71)
+		(end -3.04 -2.455)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.04 2.455)
+		(end -3.04 2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.5925 -2.66)
+			(xy -2.8325 -2.99)
+			(xy -2.3525 -2.99)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -3.56 -2.5)
+			(xy -3.18 -2.5)
+			(xy -3.18 -2.85)
+			(xy 3.18 -2.85)
+			(xy 3.18 -2.5)
+			(xy 3.54 -2.5)
+			(xy 3.54 2.5)
+			(xy 3.18 2.5)
+			(xy 3.18 2.85)
+			(xy -3.18 2.85)
+			(xy -3.18 2.5)
+			(xy -3.56 2.5)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -2.83 -1.905)
+		(size 0.95 0.58)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -2.83 -0.635)
+		(size 0.95 0.58)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -2.83 0.635)
+		(size 0.95 0.58)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at -2.83 1.905)
+		(size 0.95 0.58)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at 2.89 -1.905)
+		(size 0.8 0.58)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at 2.89 -0.635)
+		(size 0.8 0.58)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 2.89 0.635)
+		(size 0.8 0.58)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 2.89 1.905)
+		(size 0.8 0.58)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at 0.68 -1.27)
+		(size 3.9 1.96)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at 0.68 1.27)
+		(size 3.9 1.96)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/HUAYI_PDFN8L_5.2x6.15mm_Dual.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

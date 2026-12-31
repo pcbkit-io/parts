@@ -1,0 +1,314 @@
+(footprint "Waveshare_ESP32-P4-WIFI6-Touch-LCD-4.3_114.4x66.8mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Waveshare_ESP32-P4-WIFI6-Touch-LCD-4.3_114.4x66.8mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Waveshare ESP32-P4-WIFI6-Touch-LCD-4.3")
+	(property "Reference" "REF**"
+		(at 0 -34.35 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Waveshare_ESP32-P4-WIFI6-Touch-LCD-4.3_114.4x66.8mm"
+		(at 0 34.35 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -59.45 -33.4)
+			(xy 54.95 -33.4)
+			(xy 54.95 33.4)
+			(xy -59.45 33.4)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -2.25 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -59.56 -33.51)
+		(end 55.06 -33.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 55.06 -33.51)
+		(end 55.06 33.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -59.56 33.51)
+		(end 55.06 33.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -59.56 -33.51)
+		(end -59.56 33.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -59.7 -33.65)
+			(xy 55.2 -33.65)
+			(xy 55.2 33.65)
+			(xy -59.7 33.65)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "J3.1" smd rect
+		(at -31.58 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.2" smd rect
+		(at -31.58 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.3" smd rect
+		(at -29.04 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.4" smd rect
+		(at -29.04 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.5" smd rect
+		(at -26.5 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.6" smd rect
+		(at -26.5 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.7" smd rect
+		(at -23.96 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.8" smd rect
+		(at -23.96 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.9" smd rect
+		(at -21.42 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.10" smd rect
+		(at -21.42 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.11" smd rect
+		(at -18.88 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.12" smd rect
+		(at -18.88 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.13" smd rect
+		(at -16.34 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.14" smd rect
+		(at -16.34 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.15" smd rect
+		(at -13.8 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.16" smd rect
+		(at -13.8 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.17" smd rect
+		(at -11.26 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.18" smd rect
+		(at -11.26 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.19" smd rect
+		(at -8.72 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.20" smd rect
+		(at -8.72 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.21" smd rect
+		(at -6.18 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.22" smd rect
+		(at -6.18 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.23" smd rect
+		(at -3.64 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.24" smd rect
+		(at -3.64 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.25" smd rect
+		(at -1.1 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.26" smd rect
+		(at -1.1 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.27" smd rect
+		(at 1.44 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.28" smd rect
+		(at 1.44 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.29" smd rect
+		(at 3.98 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.30" smd rect
+		(at 3.98 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.31" smd rect
+		(at 6.52 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.32" smd rect
+		(at 6.52 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.33" smd rect
+		(at 9.06 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.34" smd rect
+		(at 9.06 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.35" smd rect
+		(at 11.6 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.36" smd rect
+		(at 11.6 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.37" smd rect
+		(at 14.14 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.38" smd rect
+		(at 14.14 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.39" smd rect
+		(at 16.68 28.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3.40" smd rect
+		(at 16.68 22.75)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Waveshare_ESP32-P4-WIFI6-Touch-LCD-4.3_114.4x66.8mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

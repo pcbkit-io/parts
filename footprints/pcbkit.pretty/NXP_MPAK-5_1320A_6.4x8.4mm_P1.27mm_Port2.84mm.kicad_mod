@@ -1,0 +1,179 @@
+(footprint "NXP_MPAK-5_1320A_6.4x8.4mm_P1.27mm_Port2.84mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "NXP_MPAK-5_1320A_6.4x8.4mm_P1.27mm_Port2.84mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "SOT1673-1 case 1320A MPAK ported M-PAC ported")
+	(property "Reference" "REF**"
+		(at 0 -7.4 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NXP_MPAK-5_1320A_6.4x8.4mm_P1.27mm_Port2.84mm"
+		(at 0 7.4 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -3.66 -4.675)
+			(xy 3.66 -4.675)
+			(xy 3.66 4.675)
+			(xy -2.66 4.675)
+			(xy -3.66 3.675)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.77 -4.785)
+		(end -1.96 -4.785)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.96 -4.785)
+		(end 3.77 -4.785)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.77 -4.785)
+		(end 3.77 4.785)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.77 4.785)
+		(end -2.515 4.785)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.515 4.785)
+		(end 3.77 4.785)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.77 -4.785)
+		(end -3.77 4.785)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.755 4.735)
+			(xy -2.995 5.065)
+			(xy -2.515 5.065)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -3.91 -4.93)
+			(xy -2.51 -4.93)
+			(xy -2.51 -6.7)
+			(xy 2.51 -6.7)
+			(xy 2.51 -4.93)
+			(xy 3.91 -4.93)
+			(xy 3.91 4.93)
+			(xy 2.51 4.93)
+			(xy 2.51 6.7)
+			(xy -2.51 6.7)
+			(xy -2.51 4.93)
+			(xy -3.91 4.93)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -1.905 5.55)
+		(size 0.7 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -0.635 5.55)
+		(size 0.7 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 0.635 5.55)
+		(size 0.7 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 1.905 5.55)
+		(size 0.7 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "MP" smd rect
+		(at 0 -5.55)
+		(size 3.4 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/NXP_MPAK-5_1320A_6.4x8.4mm_P1.27mm_Port2.84mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

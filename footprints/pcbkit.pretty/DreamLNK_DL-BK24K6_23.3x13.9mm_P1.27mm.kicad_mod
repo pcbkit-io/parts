@@ -1,0 +1,191 @@
+(footprint "DreamLNK_DL-BK24K6_23.3x13.9mm_P1.27mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "DreamLNK_DL-BK24K6_23.3x13.9mm_P1.27mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "DreamLNK_DL-BK24K6_23.3x13.9mm_P1.27mm dreamlnk_bk24k6_castellated")
+	(property "Reference" "REF**"
+		(at 0 -7.9 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DreamLNK_DL-BK24K6_23.3x13.9mm_P1.27mm"
+		(at 0 7.9 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -11.65 -5.95)
+			(xy -10.65 -6.95)
+			(xy 11.65 -6.95)
+			(xy 11.65 6.95)
+			(xy -11.65 6.95)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -11.76 -7.06)
+		(end 11.76 -7.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 11.76 -7.06)
+		(end 11.76 7.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -11.76 7.06)
+		(end 11.76 7.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -11.76 -7.06)
+		(end -11.76 -6.685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -11.76 6.215)
+		(end -11.76 7.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -10.905 -7.01)
+			(xy -11.145 -7.34)
+			(xy -10.665 -7.34)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -12.73 -6.68)
+			(xy -11.9 -6.68)
+			(xy -11.9 -7.2)
+			(xy 11.9 -7.2)
+			(xy 11.9 7.2)
+			(xy -11.9 7.2)
+			(xy -11.9 6.21)
+			(xy -12.73 6.21)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -11.43 -5.95)
+		(size 2.1 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -11.43 -4.68)
+		(size 2.1 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -11.43 -3.41)
+		(size 2.1 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at -11.43 -2.14)
+		(size 2.1 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at -11.43 -0.87)
+		(size 2.1 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at -11.43 0.4)
+		(size 2.1 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at -11.43 1.67)
+		(size 2.1 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at -11.43 2.94)
+		(size 2.1 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at -11.43 4.21)
+		(size 2.1 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at -11.43 5.48)
+		(size 2.1 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/DreamLNK_DL-BK24K6_23.3x13.9mm_P1.27mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

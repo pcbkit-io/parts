@@ -1,0 +1,142 @@
+(footprint "Infineon_PG-SSO-4-1_Inline"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Infineon_PG-SSO-4-1_Inline. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "PG-SSO-4-1 SSO-4 P-SSO-4-1")
+	(property "Reference" "REF**"
+		(at 0 -1.7 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Infineon_PG-SSO-4-1_Inline"
+		(at 0 1.7 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -0.765 -0.13125)
+			(xy -0.52125 -0.375)
+			(xy 4.575 -0.375)
+			(xy 4.575 0.6)
+			(xy -0.765 0.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.905 0.1125 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.585 0.585)
+				(thickness 0.08775)
+			)
+		)
+	)
+	(fp_line
+		(start 4.685 -0.485)
+		(end 4.685 0.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.875 -0.485)
+		(end -0.875 0.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.025 -0.435)
+			(xy -1.265 -0.765)
+			(xy -0.785 -0.765)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.02 -0.63)
+			(xy -0.78 -0.63)
+			(xy -0.78 -1)
+			(xy 4.59 -1)
+			(xy 4.59 -0.63)
+			(xy 4.83 -0.63)
+			(xy 4.83 0.85)
+			(xy 4.59 0.85)
+			(xy 4.59 1)
+			(xy -0.78 1)
+			(xy -0.78 0.85)
+			(xy -1.02 0.85)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.05 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole oval
+		(at 1.27 0)
+		(size 1.05 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole oval
+		(at 2.54 0)
+		(size 1.05 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole oval
+		(at 3.81 0)
+		(size 1.05 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Infineon_PG-SSO-4-1_Inline.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

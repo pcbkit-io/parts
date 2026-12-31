@@ -1,0 +1,324 @@
+(footprint "Guition JC4880P443C_I_W_Y"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Guition JC4880P443C_I_W_Y. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "JC4880P443 JC4880P443C JC4880P443C_I_W_Y")
+	(property "Reference" "REF**"
+		(at 0 -59.46 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Guition JC4880P443C_I_W_Y"
+		(at 0 59.46 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -34.705 -58.505)
+			(xy 34.705 -58.505)
+			(xy 34.705 58.505)
+			(xy -34.705 58.505)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -34.815 -58.615)
+		(end 34.815 -58.615)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 34.815 -58.615)
+		(end 34.815 58.615)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -34.815 58.615)
+		(end 34.815 58.615)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -34.815 -58.615)
+		(end -34.815 58.615)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -34.96 -58.76)
+			(xy 34.96 -58.76)
+			(xy 34.96 58.76)
+			(xy -34.96 58.76)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "jp1.1" smd rect
+		(at 15.245 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.2" smd rect
+		(at 15.245 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.3" smd rect
+		(at 12.705 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.4" smd rect
+		(at 12.705 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.5" smd rect
+		(at 10.165 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.6" smd rect
+		(at 10.165 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.7" smd rect
+		(at 7.625 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.8" smd rect
+		(at 7.625 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.9" smd rect
+		(at 5.085 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.10" smd rect
+		(at 5.085 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.11" smd rect
+		(at 2.545 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.12" smd rect
+		(at 2.545 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.13" smd rect
+		(at 0.005 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.14" smd rect
+		(at 0.005 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.15" smd rect
+		(at -2.535 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.16" smd rect
+		(at -2.535 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.17" smd rect
+		(at -5.075 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.18" smd rect
+		(at -5.075 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.19" smd rect
+		(at -7.615 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.20" smd rect
+		(at -7.615 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.21" smd rect
+		(at -10.155 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.22" smd rect
+		(at -10.155 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.23" smd rect
+		(at -12.695 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.24" smd rect
+		(at -12.695 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.25" smd rect
+		(at -15.235 -42.935)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "jp1.26" smd rect
+		(at -15.235 -45.475)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn2.1" smd rect
+		(at -16.64 -35.115)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn2.2" smd rect
+		(at -15.39 -35.115)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn2.3" smd rect
+		(at -14.14 -35.115)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn2.4" smd rect
+		(at -12.89 -35.115)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j5.1" smd rect
+		(at -26.075 -9.59)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j5.2" smd rect
+		(at -26.075 -10.84)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j5.3" smd rect
+		(at -26.075 -12.09)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j5.4" smd rect
+		(at -26.075 -13.34)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j4.1" smd rect
+		(at -25.985 2.87)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j4.2" smd rect
+		(at -25.985 1.62)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j4.3" smd rect
+		(at -25.985 0.37)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j4.4" smd rect
+		(at -25.985 -0.88)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn3.1" smd rect
+		(at -26.235 18.845)
+		(size 1.55 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn3.2" smd rect
+		(at -26.235 17.845)
+		(size 1.55 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn3.3" smd rect
+		(at -26.235 16.845)
+		(size 1.55 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn3.4" smd rect
+		(at -26.235 15.845)
+		(size 1.55 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Guition JC4880P443C_I_W_Y.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

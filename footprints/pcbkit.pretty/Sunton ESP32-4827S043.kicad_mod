@@ -1,0 +1,194 @@
+(footprint "Sunton ESP32-4827S043"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Sunton ESP32-4827S043. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ESP32-4827S043 ESP32-4827S043C ESP32-4827S043R ESP32-4827S043N")
+	(property "Reference" "REF**"
+		(at 0 -37.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Sunton ESP32-4827S043"
+		(at 0 37.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -61.5 -37)
+			(xy 61.5 -37)
+			(xy 61.5 37)
+			(xy -61.5 37)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -61.61 -37.11)
+		(end 61.61 -37.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 61.61 -37.11)
+		(end 61.61 37.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -61.61 37.11)
+		(end 61.61 37.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -61.61 -37.11)
+		(end -61.61 37.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -61.75 -37.25)
+			(xy 61.75 -37.25)
+			(xy 61.75 37.25)
+			(xy -61.75 37.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "p1.1" smd rect
+		(at -56.3 15.675)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p1.2" smd rect
+		(at -56.3 14.425)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p1.3" smd rect
+		(at -56.3 13.175)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p1.4" smd rect
+		(at -56.3 11.925)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p2.1" smd rect
+		(at -10.425 31.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p2.2" smd rect
+		(at -11.675 31.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p2.3" smd rect
+		(at -12.925 31.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p2.4" smd rect
+		(at -14.175 31.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.1" smd rect
+		(at -29.725 31.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.2" smd rect
+		(at -30.975 31.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.3" smd rect
+		(at -32.225 31.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.4" smd rect
+		(at -33.475 31.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p4.1" smd rect
+		(at -44.7 32.35)
+		(size 0.5 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p4.2" smd rect
+		(at -45.7 32.35)
+		(size 0.5 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p4.3" smd rect
+		(at -46.7 32.35)
+		(size 0.5 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p4.4" smd rect
+		(at -47.7 32.35)
+		(size 0.5 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Sunton ESP32-4827S043.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

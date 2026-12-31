@@ -1,0 +1,166 @@
+(footprint "Knowles_SPH0645LM4H-B_LGA-6_3.5x2.65mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Knowles_SPH0645LM4H-B_LGA-6_3.5x2.65mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "SPH0645LM4H-B LGA-6 3.5x2.65 MEMS microphone")
+	(property "Reference" "REF**"
+		(at 0 -2.28 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Knowles_SPH0645LM4H-B_LGA-6_3.5x2.65mm"
+		(at 0 2.28 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -1.75 -1.325)
+			(xy 1.75 -1.325)
+			(xy 1.75 1.325)
+			(xy -1.0875 1.325)
+			(xy -1.75 0.6625)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.583333 0.583333)
+				(thickness 0.0875)
+			)
+		)
+	)
+	(fp_line
+		(start -0.021 -1.435)
+		(end 1.86 -1.435)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.86 -1.435)
+		(end 1.86 1.435)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.021 1.435)
+		(end 1.86 1.435)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.125 1.385)
+			(xy -2.365 1.715)
+			(xy -1.885 1.715)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2 -1.58)
+			(xy 2 -1.58)
+			(xy 2 1.58)
+			(xy -2 1.58)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "5" smd rect
+		(at -1.364 -0.9)
+		(size 0.522 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at -1.364 0)
+		(size 0.522 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "1" smd rect
+		(at -1.364 0.9)
+		(size 0.522 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at -0.542 -0.9)
+		(size 0.522 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -0.542 0.9)
+		(size 0.522 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd custom
+		(at 0.047 0)
+		(size 0.29 0.29)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy 1.476 0) (xy 1.448 0.21) (xy 1.367 0.406) (xy 1.238 0.575) (xy 1.069 0.704) (xy 0.873 0.785) (xy 0.663 0.812) (xy 0.453 0.785) (xy 0.257 0.704) (xy 0.088 0.575) (xy -0.041 0.406) (xy -0.122 0.21) (xy -0.15 0) (xy -0.122 -0.21) (xy -0.041 -0.406) (xy 0.088 -0.575) (xy 0.257 -0.704) (xy 0.453 -0.785) (xy 0.663 -0.812) (xy 0.873 -0.785) (xy 1.069 -0.704) (xy 1.238 -0.575) (xy 1.367 -0.406) (xy 1.448 -0.21) (xy 1.476 0) (xy 1.18 0) (xy 1.162 -0.134) (xy 1.111 -0.258) (xy 1.029 -0.366) (xy 0.921 -0.448) (xy 0.797 -0.499) (xy 0.663 -0.517) (xy 0.529 -0.499) (xy 0.405 -0.448) (xy 0.297 -0.366) (xy 0.215 -0.258) (xy 0.164 -0.134) (xy 0.146 0) (xy 0.164 0.134) (xy 0.215 0.258) (xy 0.297 0.366) (xy 0.405 0.448) (xy 0.529 0.499) (xy 0.663 0.517) (xy 0.797 0.499) (xy 0.921 0.448) (xy 1.029 0.366) (xy 1.111 0.258) (xy 1.162 0.134) (xy 1.18 0))
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0.71 0)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Knowles_SPH0645LM4H-B_LGA-6_3.5x2.65mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

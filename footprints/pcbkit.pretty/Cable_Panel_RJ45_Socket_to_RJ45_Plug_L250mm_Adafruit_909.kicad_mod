@@ -1,0 +1,114 @@
+(footprint "Cable_Panel_RJ45_Socket_to_RJ45_Plug_L250mm_Adafruit_909"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Cable_Panel_RJ45_Socket_to_RJ45_Plug_L250mm_Adafruit_909. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "panel mount Ethernet extension RJ45 panel mount cable Adafruit 909")
+	(property "Reference" "REF**"
+		(at 0 -17.45 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Cable_Panel_RJ45_Socket_to_RJ45_Plug_L250mm_Adafruit_909"
+		(at 0 17.45 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -0.3 -16.5)
+			(xy 28 -16.5)
+			(xy 28 16.5)
+			(xy -0.3 16.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 13.85 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -0.41 -16.61)
+		(end 28.11 -16.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 28.11 -16.61)
+		(end 28.11 16.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.41 16.61)
+		(end 28.11 16.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.41 -16.61)
+		(end -0.41 16.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -0.55 -16.75)
+			(xy 28.25 -16.75)
+			(xy 28.25 16.75)
+			(xy -0.55 16.75)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Cable_Panel_RJ45_Socket_to_RJ45_Plug_L250mm_Adafruit_909.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

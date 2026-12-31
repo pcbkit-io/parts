@@ -1,0 +1,152 @@
+(footprint "Fuseholder_Clip_XFCN_XF-003"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Fuseholder_Clip_XFCN_XF-003. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -4.23 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Fuseholder_Clip_XFCN_XF-003"
+		(at 0 4.23 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy 0.3 -3.275)
+			(xy 5.3 -3.275)
+			(xy 5.3 3.275)
+			(xy 0.3 3.275)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.8 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 0.19 -3.385)
+		(end 5.41 -3.385)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.41 -3.385)
+		(end 5.41 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.41 1.36)
+		(end 5.41 3.385)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.19 3.385)
+		(end 5.41 3.385)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.19 -3.385)
+		(end 0.19 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.19 1.36)
+		(end 0.19 3.385)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1 -1.35)
+			(xy 0.05 -1.35)
+			(xy 0.05 -3.53)
+			(xy 5.55 -3.53)
+			(xy 5.55 -1.35)
+			(xy 6.6 -1.35)
+			(xy 6.6 1.35)
+			(xy 5.55 1.35)
+			(xy 5.55 3.53)
+			(xy 0.05 3.53)
+			(xy 0.05 1.35)
+			(xy -1 1.35)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole oval
+		(at 0 0)
+		(size 1.5 2.2)
+		(drill oval 0.8 1.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "1" thru_hole oval
+		(at 5.6 0)
+		(size 1.5 2.2)
+		(drill oval 0.8 1.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Fuseholder_Clip_XFCN_XF-003.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

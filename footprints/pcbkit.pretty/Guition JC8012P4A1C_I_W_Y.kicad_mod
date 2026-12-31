@@ -1,0 +1,324 @@
+(footprint "Guition JC8012P4A1C_I_W_Y"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Guition JC8012P4A1C_I_W_Y. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "JC8012P4A1 JC8012P4A1C JC8012P4A1C_I_W_Y JC8012P4A1C_I_W_Y1")
+	(property "Reference" "REF**"
+		(at 0 -122.35 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Guition JC8012P4A1C_I_W_Y"
+		(at 0 122.35 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -79.35 -121.4)
+			(xy 79.35 -121.4)
+			(xy 79.35 121.4)
+			(xy -79.35 121.4)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -79.46 -121.51)
+		(end 79.46 -121.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 79.46 -121.51)
+		(end 79.46 121.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -79.46 121.51)
+		(end 79.46 121.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -79.46 -121.51)
+		(end -79.46 121.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -79.6 -121.65)
+			(xy 79.6 -121.65)
+			(xy 79.6 121.65)
+			(xy -79.6 121.65)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "cn2.1" smd rect
+		(at -34.325 -60.8)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn2.2" smd rect
+		(at -33.075 -60.8)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn2.3" smd rect
+		(at -31.825 -60.8)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn2.4" smd rect
+		(at -30.575 -60.8)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn4.1" smd rect
+		(at -34.85 41.9)
+		(size 1.7 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn4.2" smd rect
+		(at -34.85 40.9)
+		(size 1.7 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn4.3" smd rect
+		(at -34.85 39.9)
+		(size 1.7 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn4.4" smd rect
+		(at -34.85 38.9)
+		(size 1.7 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.1" smd rect
+		(at 33.25 20.75)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.2" smd rect
+		(at 33.25 21.25)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.3" smd rect
+		(at 33.25 21.75)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.4" smd rect
+		(at 33.25 22.25)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.5" smd rect
+		(at 33.25 22.75)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.6" smd rect
+		(at 33.25 23.25)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.7" smd rect
+		(at 33.25 23.75)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.8" smd rect
+		(at 33.25 24.25)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.9" smd rect
+		(at 33.25 24.75)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.10" smd rect
+		(at 33.25 25.25)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.11" smd rect
+		(at 33.25 25.75)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.12" smd rect
+		(at 33.25 26.25)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.13" smd rect
+		(at 33.25 26.75)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc3.14" smd rect
+		(at 33.25 27.25)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.1" smd rect
+		(at 33.25 -24.05)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.2" smd rect
+		(at 33.25 -23.55)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.3" smd rect
+		(at 33.25 -23.05)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.4" smd rect
+		(at 33.25 -22.55)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.5" smd rect
+		(at 33.25 -22.05)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.6" smd rect
+		(at 33.25 -21.55)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.7" smd rect
+		(at 33.25 -21.05)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.8" smd rect
+		(at 33.25 -20.55)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.9" smd rect
+		(at 33.25 -20.05)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.10" smd rect
+		(at 33.25 -19.55)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.11" smd rect
+		(at 33.25 -19.05)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.12" smd rect
+		(at 33.25 -18.55)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.13" smd rect
+		(at 33.25 -18.05)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "fpc4.14" smd rect
+		(at 33.25 -17.55)
+		(size 1.2 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn5.1" smd rect
+		(at -2.01 37.45)
+		(size 1 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn5.2" smd rect
+		(at -2.01 29.25)
+		(size 1 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn5.3" smd rect
+		(at -4.55 37.45)
+		(size 1 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn5.4" smd rect
+		(at -4.55 29.25)
+		(size 1 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn5.5" smd rect
+		(at -7.09 37.45)
+		(size 1 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn5.6" smd rect
+		(at -7.09 29.25)
+		(size 1 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Guition JC8012P4A1C_I_W_Y.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

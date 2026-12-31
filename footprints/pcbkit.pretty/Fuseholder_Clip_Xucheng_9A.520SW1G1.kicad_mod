@@ -1,0 +1,152 @@
+(footprint "Fuseholder_Clip_Xucheng_9A.520SW1G1"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Fuseholder_Clip_Xucheng_9A.520SW1G1. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "9A.520SW1G1 Xucheng stamped clip 4.8 mm fuse clip")
+	(property "Reference" "REF**"
+		(at 0 -3.3 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Fuseholder_Clip_Xucheng_9A.520SW1G1"
+		(at 0 3.3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -0.175 -2.35)
+			(xy 4.975 -2.35)
+			(xy 4.975 2.35)
+			(xy -0.175 2.35)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.4 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.858333 0.858333)
+				(thickness 0.12875)
+			)
+		)
+	)
+	(fp_line
+		(start -0.285 -2.46)
+		(end 5.085 -2.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.085 -2.46)
+		(end 5.085 -1.385)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.085 1.385)
+		(end 5.085 2.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.285 2.46)
+		(end 5.085 2.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.285 -2.46)
+		(end -0.285 -1.385)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.285 1.385)
+		(end -0.285 2.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.08 -1.38)
+			(xy -0.43 -1.38)
+			(xy -0.43 -2.6)
+			(xy 5.23 -2.6)
+			(xy 5.23 -1.38)
+			(xy 5.88 -1.38)
+			(xy 5.88 1.38)
+			(xy 5.23 1.38)
+			(xy 5.23 2.6)
+			(xy -0.43 2.6)
+			(xy -0.43 1.38)
+			(xy -1.08 1.38)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole oval
+		(at 0 0)
+		(size 1.65 2.25)
+		(drill oval 0.95 1.55)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "1" thru_hole oval
+		(at 4.8 0)
+		(size 1.65 2.25)
+		(drill oval 0.95 1.55)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Fuseholder_Clip_Xucheng_9A.520SW1G1.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

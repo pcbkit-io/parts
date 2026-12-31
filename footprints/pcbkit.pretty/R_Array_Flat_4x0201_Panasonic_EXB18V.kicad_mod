@@ -1,0 +1,140 @@
+(footprint "R_Array_Flat_4x0201_Panasonic_EXB18V"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "R_Array_Flat_4x0201_Panasonic_EXB18V. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "EXB18V 4x0201 resistor array")
+	(property "Reference" "REF**"
+		(at 0 -1.38 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_Array_Flat_4x0201_Panasonic_EXB18V"
+		(at 0 1.38 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -0.7 -0.3)
+			(xy 0.7 -0.3)
+			(xy 0.7 0.3)
+			(xy -0.55 0.3)
+			(xy -0.7 0.15)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.0375)
+			)
+		)
+	)
+	(fp_poly
+		(pts
+			(xy -1.1875 0.36)
+			(xy -1.4275 0.69)
+			(xy -0.9475 0.69)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -0.95 -0.55)
+			(xy -0.94 -0.55)
+			(xy -0.94 -0.68)
+			(xy 0.94 -0.68)
+			(xy 0.94 -0.55)
+			(xy 0.95 -0.55)
+			(xy 0.95 0.55)
+			(xy 0.94 0.55)
+			(xy 0.94 0.68)
+			(xy -0.94 0.68)
+			(xy -0.94 0.55)
+			(xy -0.95 0.55)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -0.6 0.275)
+		(size 0.175 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -0.2 0.275)
+		(size 0.175 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 0.2 0.275)
+		(size 0.175 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 0.6 0.275)
+		(size 0.175 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at -0.6 -0.275)
+		(size 0.175 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at -0.2 -0.275)
+		(size 0.175 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 0.2 -0.275)
+		(size 0.175 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 0.6 -0.275)
+		(size 0.175 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/R_Array_Flat_4x0201_Panasonic_EXB18V.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

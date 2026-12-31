@@ -1,0 +1,299 @@
+(footprint "Panlee_ZX4D30CE08S"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Panlee_ZX4D30CE08S. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ZX4D30CE08S ZX4D30CE08S-4827 WT32S3-43H")
+	(property "Reference" "REF**"
+		(at 0 -41.47 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Panlee_ZX4D30CE08S"
+		(at 0 41.47 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -58.6 -40.52)
+			(xy 57.6 -40.52)
+			(xy 58.6 -39.52)
+			(xy 58.6 40.52)
+			(xy -58.6 40.52)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -58.71 -40.63)
+		(end 58.71 -40.63)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 58.71 -40.63)
+		(end 58.71 40.63)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -58.71 40.63)
+		(end 58.71 40.63)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -58.71 -40.63)
+		(end -58.71 40.63)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 15.015 -40.58)
+			(xy 14.775 -40.91)
+			(xy 15.255 -40.91)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -58.85 -40.77)
+			(xy 58.85 -40.77)
+			(xy 58.85 40.77)
+			(xy -58.85 40.77)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole circle
+		(at 15.49 -18.84)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at 15.49 -21.38)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at 12.95 -18.84)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole circle
+		(at 12.95 -21.38)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "5" thru_hole circle
+		(at 10.41 -18.84)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "6" thru_hole circle
+		(at 10.41 -21.38)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "7" thru_hole circle
+		(at 7.87 -18.84)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "8" thru_hole circle
+		(at 7.87 -21.38)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "9" thru_hole circle
+		(at 5.33 -18.84)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "10" thru_hole circle
+		(at 5.33 -21.38)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "11" thru_hole circle
+		(at 2.79 -18.84)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "12" thru_hole circle
+		(at 2.79 -21.38)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "13" thru_hole circle
+		(at 0.25 -18.84)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "14" thru_hole circle
+		(at 0.25 -21.38)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "15" thru_hole circle
+		(at -2.29 -18.84)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "16" thru_hole circle
+		(at -2.29 -21.38)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "d7" smd rect
+		(at -34.4013 -10.5353)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d6" smd rect
+		(at -34.4013 -9.2853)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d5" smd rect
+		(at -34.4013 -8.0353)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d4" smd rect
+		(at -34.4013 -6.7853)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d3" smd rect
+		(at -34.4013 -5.5353)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d2" smd rect
+		(at -34.4013 -4.2853)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d1" smd rect
+		(at -34.4013 -3.0353)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "e1" smd rect
+		(at 50.1726 -20.7217)
+		(size 3.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "e2" smd rect
+		(at 50.1726 -18.7217)
+		(size 3.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "e3" smd rect
+		(at 50.1726 -16.7217)
+		(size 3.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "e4" smd rect
+		(at 50.1726 -14.7217)
+		(size 3.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "e5" smd rect
+		(at 50.1726 -12.7217)
+		(size 3.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "e6" smd rect
+		(at 50.1726 -10.7217)
+		(size 3.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "e7" smd rect
+		(at 50.1726 -8.7217)
+		(size 3.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "e8" smd rect
+		(at 50.1726 -6.7217)
+		(size 3.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Panlee_ZX4D30CE08S.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

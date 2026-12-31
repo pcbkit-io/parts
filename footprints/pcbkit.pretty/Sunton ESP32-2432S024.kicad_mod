@@ -1,0 +1,174 @@
+(footprint "Sunton ESP32-2432S024"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Sunton ESP32-2432S024. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ESP32-2432S024 ESP32-2432S024C ESP32-2432S024R ESP32-2432S024N")
+	(property "Reference" "REF**"
+		(at 0 -22.4 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Sunton ESP32-2432S024"
+		(at 0 22.4 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -37.2 -21.45)
+			(xy 37.2 -21.45)
+			(xy 37.2 21.45)
+			(xy -37.2 21.45)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -37.31 -21.56)
+		(end 37.31 -21.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 37.31 -21.56)
+		(end 37.31 21.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -37.31 21.56)
+		(end 37.31 21.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -37.31 -21.56)
+		(end -37.31 21.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -37.45 -21.7)
+			(xy 37.45 -21.7)
+			(xy 37.45 21.7)
+			(xy -37.45 21.7)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "cn1.1" smd rect
+		(at 23.675 -16.27)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn1.2" smd rect
+		(at 24.925 -16.27)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn1.3" smd rect
+		(at 26.175 -16.27)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "cn1.4" smd rect
+		(at 27.425 -16.27)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.1" smd rect
+		(at 12.325 -16.27)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.2" smd rect
+		(at 13.575 -16.27)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.3" smd rect
+		(at 14.825 -16.27)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.4" smd rect
+		(at 16.075 -16.27)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p1.1" smd rect
+		(at -32.05 11.525)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p1.2" smd rect
+		(at -32.05 10.275)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p1.3" smd rect
+		(at -32.05 9.025)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p1.4" smd rect
+		(at -32.05 7.775)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Sunton ESP32-2432S024.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

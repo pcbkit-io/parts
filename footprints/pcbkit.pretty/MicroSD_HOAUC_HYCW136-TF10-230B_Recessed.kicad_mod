@@ -1,0 +1,179 @@
+(footprint "MicroSD_HOAUC_HYCW136-TF10-230B_Recessed"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "MicroSD_HOAUC_HYCW136-TF10-230B_Recessed. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "HYCW136-TF10-230B")
+	(property "Reference" "REF**"
+		(at 0 -1.4 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MicroSD_HOAUC_HYCW136-TF10-230B_Recessed"
+		(at 0 15.4 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -7 -0.25)
+			(xy 6 -0.25)
+			(xy 7 0.75)
+			(xy 7 14.45)
+			(xy -7 14.45)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 7.1 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_poly
+		(pts
+			(xy -8.45 -0.7)
+			(xy 8.45 -0.7)
+			(xy 8.45 12.8)
+			(xy 7.25 12.8)
+			(xy 7.25 14.7)
+			(xy -7.25 14.7)
+			(xy -7.25 12.8)
+			(xy -8.45 12.8)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at 5.3 0)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 3.7 0)
+		(size 0.65 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 2.8 0)
+		(size 0.65 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 1.9 0)
+		(size 0.65 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 1 0)
+		(size 0.65 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 0.1 0)
+		(size 0.65 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at -0.8 0)
+		(size 0.65 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at -1.7 0)
+		(size 0.65 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at -2.6 0)
+		(size 0.65 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at -3.5 0)
+		(size 0.65 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "11" thru_hole oval
+		(at -7.775 11.7)
+		(size 0.85 1.7)
+		(drill oval 0.45 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "12" thru_hole oval
+		(at 7.775 10.85)
+		(size 0.85 1.7)
+		(drill oval 0.45 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(fp_poly
+		(pts
+			(xy -7.2 15.45)
+			(xy -7.2 -0.35)
+			(xy -7.162 -0.541)
+			(xy -7.054 -0.704)
+			(xy -6.891 -0.812)
+			(xy -6.7 -0.85)
+			(xy -4.575 -0.85)
+			(xy -4.384 -0.812)
+			(xy -4.221 -0.704)
+			(xy -4.113 -0.541)
+			(xy -4.075 -0.35)
+			(xy -4.075 0.5)
+			(xy 5.9 0.5)
+			(xy 6.093 0.261)
+			(xy 6.141 0.214)
+			(xy 6.197 0.179)
+			(xy 6.26 0.157)
+			(xy 6.327 0.15)
+			(xy 6.9 0.15)
+			(xy 7.015 0.173)
+			(xy 7.112 0.238)
+			(xy 7.177 0.335)
+			(xy 7.2 0.45)
+			(xy 7.2 15.45)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/MicroSD_HOAUC_HYCW136-TF10-230B_Recessed.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,137 @@
+(footprint "LED_Everlight_99-218_3.8x0.9mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "LED_Everlight_99-218_3.8x0.9mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -1.4 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_Everlight_99-218_3.8x0.9mm"
+		(at 0 1.4 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -1.9 -0.45)
+			(xy 1.9 -0.45)
+			(xy 1.9 0.45)
+			(xy -1.9 0.45)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.54 0.54)
+				(thickness 0.081)
+			)
+		)
+	)
+	(fp_line
+		(start -2.16 -0.56)
+		(end 2.01 -0.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.16 -0.56)
+		(end -2.16 0.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.16 0.56)
+		(end 2.01 0.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.15 -0.7)
+			(xy 2.15 -0.7)
+			(xy 2.15 0.7)
+			(xy -2.15 0.7)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd custom
+		(at -1.6 0)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy 0.3 -0.285) (xy -0.07 -0.285) (xy -0.07 -0.075) (xy -0.3 0.025) (xy -0.3 0.151) (xy -0.07 0.151) (xy -0.07 0.285) (xy 0.3 0.285))
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "2" smd custom
+		(at 1.6 0)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy -0.3 -0.285) (xy 0.07 -0.285) (xy 0.07 -0.075) (xy 0.3 0.025) (xy 0.3 0.151) (xy 0.07 0.151) (xy 0.07 0.285) (xy -0.3 0.285))
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/LED_Everlight_99-218_3.8x0.9mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

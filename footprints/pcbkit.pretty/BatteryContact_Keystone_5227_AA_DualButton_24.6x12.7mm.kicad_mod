@@ -1,0 +1,114 @@
+(footprint "BatteryContact_Keystone_5227_AA_DualButton_24.6x12.7mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "BatteryContact_Keystone_5227_AA_DualButton_24.6x12.7mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Keystone 5227")
+	(property "Reference" "REF**"
+		(at 0 -1.46 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BatteryContact_Keystone_5227_AA_DualButton_24.6x12.7mm"
+		(at 0 1.85 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -12.3 -0.51)
+			(xy 12.3 -0.51)
+			(xy 12.3 0.9)
+			(xy -12.3 0.9)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0.195 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.846 0.846)
+				(thickness 0.1269)
+			)
+		)
+	)
+	(fp_line
+		(start -12.41 -0.62)
+		(end 12.41 -0.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 12.41 -0.62)
+		(end 12.41 1.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.41 1.01)
+		(end 12.41 1.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.41 -0.62)
+		(end -12.41 1.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -12.55 -0.76)
+			(xy 12.55 -0.76)
+			(xy 12.55 1.15)
+			(xy -12.55 1.15)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/BatteryContact_Keystone_5227_AA_DualButton_24.6x12.7mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

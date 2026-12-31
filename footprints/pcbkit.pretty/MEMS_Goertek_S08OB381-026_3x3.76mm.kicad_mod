@@ -1,0 +1,175 @@
+(footprint "MEMS_Goertek_S08OB381-026_3x3.76mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "MEMS_Goertek_S08OB381-026_3x3.76mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -2.83 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MEMS_Goertek_S08OB381-026_3x3.76mm"
+		(at 0 2.83 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -1.5 -1.13)
+			(xy -0.75 -1.88)
+			(xy 1.5 -1.88)
+			(xy 1.5 1.88)
+			(xy -1.5 1.88)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.626667 0.626667)
+				(thickness 0.094)
+			)
+		)
+	)
+	(fp_line
+		(start -1.61 -1.99)
+		(end 1.61 -1.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.61 -1.99)
+		(end 1.61 1.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.61 1.99)
+		(end 1.61 1.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.61 -1.99)
+		(end -1.61 1.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.825 -1.94)
+			(xy -2.065 -2.27)
+			(xy -1.585 -2.27)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.75 -2.13)
+			(xy 1.75 -2.13)
+			(xy 1.75 2.13)
+			(xy -1.75 2.13)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd circle
+		(at -0.965 -1.35)
+		(size 0.72 0.72)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd circle
+		(at -1.02 1.39)
+		(size 0.56 0.56)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd circle
+		(at 1.02 1.39)
+		(size 0.56 0.56)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd circle
+		(at 0.965 -1.35)
+		(size 0.72 0.72)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd circle
+		(at 0 -1.35)
+		(size 0.61 0.61)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd custom
+		(at 0 0.248)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy 0 1.112) (xy -0.158 1.091) (xy -0.305 1.03) (xy -0.431 0.933) (xy -0.528 0.807) (xy -0.589 0.66) (xy -0.61 0.502) (xy -0.589 0.344) (xy -0.528 0.197) (xy -0.431 0.071) (xy -0.305 -0.026) (xy -0.158 -0.087) (xy 0 -0.108) (xy 0.158 -0.087) (xy 0.305 -0.026) (xy 0.431 0.071) (xy 0.528 0.197) (xy 0.589 0.344) (xy 0.61 0.502) (xy 0.589 0.66) (xy 0.528 0.807) (xy 0.431 0.933) (xy 0.305 1.03) (xy 0.158 1.091) (xy 0 1.112) (xy 0 0.9) (xy 0.103 0.887) (xy 0.199 0.847) (xy 0.282 0.784) (xy 0.345 0.701) (xy 0.385 0.605) (xy 0.398 0.502) (xy 0.385 0.399) (xy 0.345 0.303) (xy 0.282 0.22) (xy 0.199 0.157) (xy 0.103 0.117) (xy 0 0.104) (xy -0.103 0.117) (xy -0.199 0.157) (xy -0.282 0.22) (xy -0.345 0.303) (xy -0.385 0.399) (xy -0.398 0.502) (xy -0.385 0.605) (xy -0.345 0.701) (xy -0.282 0.784) (xy -0.199 0.847) (xy -0.103 0.887) (xy 0 0.9))
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0.75)
+		(size 0.35 0.35)
+		(drill 0.35)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/MEMS_Goertek_S08OB381-026_3x3.76mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

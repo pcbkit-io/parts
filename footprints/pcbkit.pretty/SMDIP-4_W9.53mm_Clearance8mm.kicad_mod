@@ -1,0 +1,160 @@
+(footprint "SMDIP-4_W9.53mm_Clearance8mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "SMDIP-4_W9.53mm_Clearance8mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "SMDIP-4 option 7 SFH617A X007 surface-mount optocoupler 8mm clearance")
+	(property "Reference" "REF**"
+		(at 0 -3.24 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SMDIP-4_W9.53mm_Clearance8mm"
+		(at 0 3.24 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -3.25 -1.29)
+			(xy -2.25 -2.29)
+			(xy 3.25 -2.29)
+			(xy 3.25 2.29)
+			(xy -3.25 2.29)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.36 -2.4)
+		(end 3.36 -2.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.36 -2.4)
+		(end 3.36 2.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.36 2.4)
+		(end 3.36 2.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.36 -2.4)
+		(end -3.36 2.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -6.025 -2.35)
+			(xy -6.265 -2.68)
+			(xy -5.785 -2.68)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -5.78 -2.41)
+			(xy -3.5 -2.41)
+			(xy -3.5 -2.54)
+			(xy 3.5 -2.54)
+			(xy 3.5 -2.41)
+			(xy 5.78 -2.41)
+			(xy 5.78 2.41)
+			(xy 3.5 2.41)
+			(xy 3.5 2.54)
+			(xy -3.5 2.54)
+			(xy -3.5 2.41)
+			(xy -5.78 2.41)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd roundrect
+		(at -4.765 -1.27)
+		(size 1.52 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.164474)
+	)
+	(pad "2" smd roundrect
+		(at -4.765 1.27)
+		(size 1.52 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.164474)
+	)
+	(pad "3" smd roundrect
+		(at 4.765 1.27)
+		(size 1.52 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.164474)
+	)
+	(pad "4" smd roundrect
+		(at 4.765 -1.27)
+		(size 1.52 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.164474)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SMDIP-4_W9.53mm_Clearance8mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

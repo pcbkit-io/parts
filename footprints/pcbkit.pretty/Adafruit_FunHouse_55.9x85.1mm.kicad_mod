@@ -1,0 +1,320 @@
+(footprint "Adafruit_FunHouse_55.9x85.1mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Adafruit_FunHouse_55.9x85.1mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Limor Fried/Ladyada for Adafruit Industries, CC-BY-SA-3.0, https://github.com/adafruit/Adafruit-FT232H-Breakout-PCB. Drawn after a design by Limor Fried/Ladyada for Adafruit Industries, CC-BY-SA-3.0, https://github.com/adafruit/Adafruit-FunHouse-PCB.")
+	(tags "Adafruit 4985 Adafruit FunHouse ESP32-S2")
+	(property "Reference" "REF**"
+		(at 0 -43.53 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Adafruit_FunHouse_55.9x85.1mm"
+		(at 0 43.53 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -28.5 -41.575)
+			(xy -27.5 -42.575)
+			(xy 28.9136 -42.575)
+			(xy 28.9136 42.575)
+			(xy -28.5 42.575)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.2068 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -28.61 -42.685)
+		(end 29.0236 -42.685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 29.0236 -42.685)
+		(end 29.0236 42.685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -28.61 42.685)
+		(end 29.0236 42.685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -28.61 -42.685)
+		(end -28.61 5.0234)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -28.61 6.5434)
+		(end -28.61 7.0234)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -28.61 8.5434)
+		(end -28.61 9.0234)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -28.61 10.5434)
+		(end -28.61 15.9534)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -28.61 17.4734)
+		(end -28.61 17.9534)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -28.61 19.4734)
+		(end -28.61 19.9534)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -28.61 21.4734)
+		(end -28.61 27.0104)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -28.61 28.5304)
+		(end -28.61 29.0104)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -28.61 30.5304)
+		(end -28.61 31.0104)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -28.61 32.5304)
+		(end -28.61 42.685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.0955 -42.635)
+			(xy -2.3355 -42.965)
+			(xy -1.8555 -42.965)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -28.75 -42.83)
+			(xy 29.17 -42.83)
+			(xy 29.17 42.83)
+			(xy -28.75 42.83)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "a0.1" smd rect
+		(at -27.698 9.7834)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "a0.2" smd rect
+		(at -27.698 7.7834)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "a0.3" smd rect
+		(at -27.698 5.7834)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "a1.1" smd rect
+		(at -27.698 20.7134)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "a1.2" smd rect
+		(at -27.698 18.7134)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "a1.3" smd rect
+		(at -27.698 16.7134)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "a2.1" smd rect
+		(at -27.698 31.7704)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "a2.2" smd rect
+		(at -27.698 29.7704)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "a2.3" smd rect
+		(at -27.698 27.7704)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "qwiic.1" smd rect
+		(at -27.1943 0.1822)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "qwiic.2" smd rect
+		(at -27.1943 -0.8178)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "qwiic.3" smd rect
+		(at -27.1943 -1.8178)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "qwiic.4" smd rect
+		(at -27.1943 -2.8178)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" thru_hole circle
+		(at -2.54 -31.0866)
+		(size 1.778 1.778)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole circle
+		(at 0 -31.0866)
+		(size 1.778 1.778)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "6" thru_hole circle
+		(at 2.54 -31.0866)
+		(size 1.778 1.778)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "1" thru_hole circle
+		(at -2.54 -33.6266)
+		(size 1.778 1.778)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -33.6266)
+		(size 1.778 1.778)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "5" thru_hole circle
+		(at 2.54 -33.6266)
+		(size 1.778 1.778)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "7" smd circle
+		(at 9.144 29.1749)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd circle
+		(at 7.493 30.0639)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Adafruit_FunHouse_55.9x85.1mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,312 @@
+(footprint "DFRobot UNIHIKER K10"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "DFRobot UNIHIKER K10. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "DFR0992-EN DFR0992 UNIHIKER K10")
+	(property "Reference" "REF**"
+		(at 0 -42.45 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DFRobot UNIHIKER K10"
+		(at 0 42.45 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -25.7 -41.5)
+			(xy 25.7 -41.5)
+			(xy 25.7 41.5)
+			(xy -25.7 41.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -25.81 -41.61)
+		(end 25.81 -41.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 25.81 -41.61)
+		(end 25.81 41.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -25.81 41.61)
+		(end -24.3236 41.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 24.31325 41.61)
+		(end 25.81 41.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -25.81 -41.61)
+		(end -25.81 41.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -25.95 -41.75)
+			(xy 25.95 -41.75)
+			(xy 25.95 41.75)
+			(xy -25.95 41.75)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_poly
+		(pts
+			(xy -20.49 -10.76)
+			(xy 20.51 -10.76)
+			(xy 20.51 6.75)
+			(xy -20.49 6.75)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+	)
+	(pad "edge.1" smd rect
+		(at -24.9564 38.7161)
+		(size 0.8641 4.2982)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.2" smd rect
+		(at -21.7538 38.654)
+		(size 4.6196 5.6919)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.6" smd rect
+		(at -18.5917 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.7" smd rect
+		(at -17.3052 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.8" smd rect
+		(at -16.0187 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.9" smd rect
+		(at -14.7322 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.10" smd rect
+		(at -11.4762 38.654)
+		(size 4.6196 5.6919)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.14" smd rect
+		(at -8.314 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.15" smd rect
+		(at -7.0275 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.16" smd rect
+		(at -5.7411 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.17" smd rect
+		(at -4.4546 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.18" smd rect
+		(at -3.1681 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.19" smd rect
+		(at -0.0002 38.654)
+		(size 4.6196 5.6919)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.23" smd rect
+		(at 3.1679 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.24" smd rect
+		(at 4.4543 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.25" smd rect
+		(at 5.7408 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.26" smd rect
+		(at 7.0273 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.27" smd rect
+		(at 8.3137 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.28" smd rect
+		(at 11.4759 38.654)
+		(size 4.6196 5.6919)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.32" smd rect
+		(at 14.7318 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.33" smd rect
+		(at 16.0183 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.34" smd rect
+		(at 17.3048 39.0132)
+		(size 0.8032 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.35" smd rect
+		(at 18.5912 39.0132)
+		(size 0.8031 4.9736)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.36" smd rect
+		(at 21.7434 38.654)
+		(size 4.6197 5.6919)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "edge.40" smd rect
+		(at 24.956 38.7161)
+		(size 0.8641 4.2982)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.1" smd rect
+		(at 18.509 -6.5)
+		(size 3.5 1)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "i2c.2" smd rect
+		(at 18.509 -4.5)
+		(size 3.5 1)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "i2c.3" smd rect
+		(at 18.509 -2.5)
+		(size 3.5 1)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "i2c.4" smd rect
+		(at 18.509 -0.5)
+		(size 3.5 1)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "p0.1" smd rect
+		(at -18.481 -6.01)
+		(size 3.5 1)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "p0.2" smd rect
+		(at -18.481 -8.01)
+		(size 3.5 1)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "p0.3" smd rect
+		(at -18.481 -10.01)
+		(size 3.5 1)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "p1.1" smd rect
+		(at -18.481 6)
+		(size 3.5 1)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "p1.2" smd rect
+		(at -18.481 4)
+		(size 3.5 1)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "p1.3" smd rect
+		(at -18.481 2)
+		(size 3.5 1)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/DFRobot UNIHIKER K10.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,208 @@
+(footprint "Waveshare_ESP32-S3-Touch-LCD-5_127.7x87.45mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Waveshare_ESP32-S3-Touch-LCD-5_127.7x87.45mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Waveshare ESP32-S3-Touch-LCD-5")
+	(property "Reference" "REF**"
+		(at 0 -44.68 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Waveshare_ESP32-S3-Touch-LCD-5_127.7x87.45mm"
+		(at 0 44.68 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -63.85 -43.725)
+			(xy 63.85 -43.725)
+			(xy 63.85 42.725)
+			(xy 62.85 43.725)
+			(xy -63.85 43.725)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -63.96 -43.835)
+		(end 63.96 -43.835)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 63.96 -43.835)
+		(end 63.96 43.835)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -63.96 43.835)
+		(end 63.96 43.835)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -63.96 -43.835)
+		(end -63.96 43.835)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 25.645 43.785)
+			(xy 25.405 44.115)
+			(xy 25.885 44.115)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -64.1 -43.98)
+			(xy 64.1 -43.98)
+			(xy 64.1 43.98)
+			(xy -64.1 43.98)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd circle
+		(at 26.245 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd circle
+		(at 22.745 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd circle
+		(at 19.245 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd circle
+		(at 15.745 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd circle
+		(at 12.245 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd circle
+		(at 8.745 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd circle
+		(at 5.245 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd circle
+		(at 1.745 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd circle
+		(at -1.755 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd circle
+		(at -5.255 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "11" smd circle
+		(at -8.755 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "12" smd circle
+		(at -12.255 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "13" smd circle
+		(at -15.755 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "14" smd circle
+		(at -19.255 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "15" smd circle
+		(at -22.755 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "16" smd circle
+		(at -26.255 17.93)
+		(size 2.4 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Waveshare_ESP32-S3-Touch-LCD-5_127.7x87.45mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

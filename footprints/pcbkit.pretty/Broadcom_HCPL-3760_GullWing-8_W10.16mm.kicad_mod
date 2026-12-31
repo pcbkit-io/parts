@@ -1,0 +1,256 @@
+(footprint "Broadcom_HCPL-3760_GullWing-8_W10.16mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Broadcom_HCPL-3760_GullWing-8_W10.16mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Broadcom optocoupler option 300 HCPL-3760-500E 2.54 mm gull-wing optocoupler")
+	(property "Reference" "REF**"
+		(at 0 -5.78 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Broadcom_HCPL-3760_GullWing-8_W10.16mm"
+		(at 0 5.78 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -3.175 -3.825)
+			(xy -2.175 -4.825)
+			(xy 3.175 -4.825)
+			(xy 3.175 4.825)
+			(xy -3.175 4.825)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.285 -4.935)
+		(end 3.285 -4.935)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.285 -4.935)
+		(end 3.285 -4.578)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.285 -3.042)
+		(end 3.285 -2.038)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.285 -0.502)
+		(end 3.285 0.502)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.285 2.038)
+		(end 3.285 3.042)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.285 4.578)
+		(end 3.285 4.935)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.285 4.935)
+		(end 3.285 4.935)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.285 -4.935)
+		(end -3.285 -4.578)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.285 -3.042)
+		(end -3.285 -2.038)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.285 -0.502)
+		(end -3.285 0.502)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.285 2.038)
+		(end -3.285 3.042)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.285 4.578)
+		(end -3.285 4.935)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -3.95 -4.885)
+			(xy -4.19 -5.215)
+			(xy -3.71 -5.215)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -5.7 -4.57)
+			(xy -3.43 -4.57)
+			(xy -3.43 -5.08)
+			(xy 3.43 -5.08)
+			(xy 3.43 -4.57)
+			(xy 5.7 -4.57)
+			(xy 5.7 4.57)
+			(xy 3.43 4.57)
+			(xy 3.43 5.08)
+			(xy -3.43 5.08)
+			(xy -3.43 4.57)
+			(xy -5.7 4.57)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd roundrect
+		(at -4.45 -3.81)
+		(size 2 1.016)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.246063)
+	)
+	(pad "2" smd roundrect
+		(at -4.45 -1.27)
+		(size 2 1.016)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.246063)
+	)
+	(pad "3" smd roundrect
+		(at -4.45 1.27)
+		(size 2 1.016)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.246063)
+	)
+	(pad "4" smd roundrect
+		(at -4.45 3.81)
+		(size 2 1.016)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.246063)
+	)
+	(pad "5" smd roundrect
+		(at 4.45 3.81)
+		(size 2 1.016)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.246063)
+	)
+	(pad "6" smd roundrect
+		(at 4.45 1.27)
+		(size 2 1.016)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.246063)
+	)
+	(pad "7" smd roundrect
+		(at 4.45 -1.27)
+		(size 2 1.016)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.246063)
+	)
+	(pad "8" smd roundrect
+		(at 4.45 -3.81)
+		(size 2 1.016)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.246063)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Broadcom_HCPL-3760_GullWing-8_W10.16mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

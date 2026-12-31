@@ -1,0 +1,186 @@
+(footprint "SW_Push_ts35ca"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "SW_Push_ts35ca. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -2.31 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_Push_ts35ca"
+		(at 0 2.52 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -2.225 -1.355)
+			(xy 2.225 -1.355)
+			(xy 2.225 1.195)
+			(xy -1.5875 1.195)
+			(xy -2.225 0.5575)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.08 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.741667 0.741667)
+				(thickness 0.11125)
+			)
+		)
+	)
+	(fp_line
+		(start -2.335 -1.465)
+		(end 2.335 -1.465)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.335 -1.465)
+		(end 2.335 -1.04)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.335 0.83)
+		(end 2.335 1.305)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.335 1.305)
+		(end -1.86 1.305)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.86 1.305)
+		(end 2.335 1.305)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.335 -1.465)
+		(end -2.335 -1.04)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.335 0.83)
+		(end -2.335 1.305)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.1 1.255)
+			(xy -2.34 1.585)
+			(xy -1.86 1.585)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.8 -1.03)
+			(xy -2.48 -1.03)
+			(xy -2.48 -1.61)
+			(xy 2.48 -1.61)
+			(xy 2.48 -1.03)
+			(xy 2.8 -1.03)
+			(xy 2.8 1.82)
+			(xy -2.8 1.82)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -1.125 0.72)
+		(size 0.95 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 0 0.72)
+		(size 0.9 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "1" smd rect
+		(at 1.125 0.72)
+		(size 0.95 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "" thru_hole rect
+		(at -2.2 -0.105)
+		(size 0.7 1.35)
+		(drill oval 0.4 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" thru_hole rect
+		(at 2.2 -0.105)
+		(size 0.7 1.35)
+		(drill oval 0.4 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SW_Push_ts35ca.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

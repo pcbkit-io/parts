@@ -1,0 +1,455 @@
+(footprint "Adafruit_MatrixPortal_S3_63.5x44.5mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Adafruit_MatrixPortal_S3_63.5x44.5mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Limor Fried/Ladyada for Adafruit Industries, CC-BY-SA-3.0, https://github.com/adafruit/Adafruit-FT232H-Breakout-PCB. Drawn after a design by Limor Fried/Ladyada for Adafruit Industries, CC-BY-SA-3.0, https://github.com/adafruit/Adafruit-MatrixPortal-S3-PCB.")
+	(tags "Adafruit 5778 Adafruit MatrixPortal ESP32-S3")
+	(property "Reference" "REF**"
+		(at 0 -23.18 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Adafruit_MatrixPortal_S3_63.5x44.5mm"
+		(at 0 23.93 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -32.15 -22.225)
+			(xy 31.75 -22.225)
+			(xy 31.75 21.225)
+			(xy 30.75 22.225)
+			(xy -32.15 22.225)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.2 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -32.26 -22.335)
+		(end 31.86 -22.335)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 31.86 -22.335)
+		(end 31.86 22.335)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -32.26 22.335)
+		(end -22.38 22.335)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -18.26 22.335)
+		(end 14.385 22.335)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 15.905 22.335)
+		(end 16.385 22.335)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 17.905 22.335)
+		(end 18.385 22.335)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 19.905 22.335)
+		(end 31.86 22.335)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -32.26 -22.335)
+		(end -32.26 22.335)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 9.7409 22.285)
+			(xy 9.5009 22.615)
+			(xy 9.9809 22.615)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -32.4 -22.48)
+			(xy 32 -22.48)
+			(xy 32 22.48)
+			(xy 31.15 22.48)
+			(xy 31.15 23.23)
+			(xy -22.37 23.23)
+			(xy -22.37 22.48)
+			(xy -32.4 22.48)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_poly
+		(pts
+			(xy 19.65 -9.65)
+			(xy 31.15 -9.65)
+			(xy 31.15 9.65)
+			(xy 19.65 9.65)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+	)
+	(pad "a0.1" smd rect
+		(at 15.145 22.1735)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "a0.2" smd rect
+		(at 17.145 22.1735)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "a0.3" smd rect
+		(at 19.145 22.1735)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "qwiic.1" smd rect
+		(at -21.82 21.746)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "qwiic.2" smd rect
+		(at -20.82 21.746)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "qwiic.3" smd rect
+		(at -19.82 21.746)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "qwiic.4" smd rect
+		(at -18.82 21.746)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "1" thru_hole circle
+		(at 10.16 20.32)
+		(size 1.6764 1.6764)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at 7.62 20.32)
+		(size 1.6764 1.6764)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 20.32)
+		(size 1.6764 1.6764)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole circle
+		(at 2.54 20.32)
+		(size 1.6764 1.6764)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "5" thru_hole circle
+		(at 0 20.32)
+		(size 1.6764 1.6764)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "6" thru_hole circle
+		(at -2.54 20.32)
+		(size 1.6764 1.6764)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "7" thru_hole circle
+		(at -5.08 20.32)
+		(size 1.6764 1.6764)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "8" thru_hole circle
+		(at -7.62 20.32)
+		(size 1.6764 1.6764)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "9" thru_hole circle
+		(at -10.16 20.32)
+		(size 1.6764 1.6764)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "10" thru_hole circle
+		(at -12.7 20.32)
+		(size 1.6764 1.6764)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "11" thru_hole circle
+		(at -15.24 20.32)
+		(size 1.6764 1.6764)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "TP1" thru_hole circle
+		(at 26.67 17.78)
+		(size 4.57 4.57)
+		(drill 4.25)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "TP2" thru_hole circle
+		(at 26.67 -17.907)
+		(size 4.57 4.57)
+		(drill 4.25)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "hub75.1" smd rect
+		(at 22.4 -8.89)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.2" smd rect
+		(at 28.4 -8.89)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.3" smd rect
+		(at 22.4 -6.35)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.4" smd rect
+		(at 28.4 -6.35)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.5" smd rect
+		(at 22.4 -3.81)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.6" smd rect
+		(at 28.4 -3.81)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.7" smd rect
+		(at 22.4 -1.27)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.8" smd rect
+		(at 28.4 -1.27)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.9" smd rect
+		(at 22.4 1.27)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.10" smd rect
+		(at 28.4 1.27)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.11" smd rect
+		(at 22.4 3.81)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.12" smd rect
+		(at 28.4 3.81)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.13" smd rect
+		(at 22.4 6.35)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.14" smd rect
+		(at 28.4 6.35)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.15" smd rect
+		(at 22.4 8.89)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "hub75.16" smd rect
+		(at 28.4 8.89)
+		(size 5 1.02)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "panel.2" smd rect
+		(at 28.4 -8.89)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.1" smd rect
+		(at 22.4 -8.89)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.4" smd rect
+		(at 28.4 -6.35)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.3" smd rect
+		(at 22.4 -6.35)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.6" smd rect
+		(at 28.4 -3.81)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.5" smd rect
+		(at 22.4 -3.81)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.8" smd rect
+		(at 28.4 -1.27)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.7" smd rect
+		(at 22.4 -1.27)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.10" smd rect
+		(at 28.4 1.27)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.9" smd rect
+		(at 22.4 1.27)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.12" smd rect
+		(at 28.4 3.81)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.11" smd rect
+		(at 22.4 3.81)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.14" smd rect
+		(at 28.4 6.35)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.13" smd rect
+		(at 22.4 6.35)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.16" smd rect
+		(at 28.4 8.89)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "panel.15" smd rect
+		(at 22.4 8.89)
+		(size 5 1.02)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Adafruit_MatrixPortal_S3_63.5x44.5mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

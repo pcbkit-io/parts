@@ -1,0 +1,150 @@
+(footprint "Hanxia_HX-PZ2.54_1x02_TP-YQ_TypeA_Vertical_SMD"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Hanxia_HX-PZ2.54_1x02_TP-YQ_TypeA_Vertical_SMD. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "HX PZ2.54-1xNP TP-YQ 2 contacts")
+	(property "Reference" "REF**"
+		(at 0 -4.15 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Hanxia_HX-PZ2.54_1x02_TP-YQ_TypeA_Vertical_SMD"
+		(at 0 4.15 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -2.44 -1.25)
+			(xy 2.44 -1.25)
+			(xy 2.44 1.25)
+			(xy -2.44 1.25)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.813333 0.813333)
+				(thickness 0.122)
+			)
+		)
+	)
+	(fp_line
+		(start -2.55 -1.36)
+		(end -2.04 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.5 -1.36)
+		(end 2.55 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.55 -1.36)
+		(end 2.55 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.55 1.36)
+		(end 0.5 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.04 1.36)
+		(end 2.55 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.55 -1.36)
+		(end -2.55 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.69 -1.5)
+			(xy -2.03 -1.5)
+			(xy -2.03 -3.45)
+			(xy 2.03 -3.45)
+			(xy 2.03 -1.5)
+			(xy 2.69 -1.5)
+			(xy 2.69 1.5)
+			(xy 2.03 1.5)
+			(xy 2.03 3.45)
+			(xy -2.03 3.45)
+			(xy -2.03 1.5)
+			(xy -2.69 1.5)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -1.27 -1.6)
+		(size 1.02 3.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 1.27 1.6)
+		(size 1.02 3.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Hanxia_HX-PZ2.54_1x02_TP-YQ_TypeA_Vertical_SMD.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

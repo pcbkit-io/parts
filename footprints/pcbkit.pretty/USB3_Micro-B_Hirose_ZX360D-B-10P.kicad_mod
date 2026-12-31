@@ -1,0 +1,239 @@
+(footprint "USB3_Micro-B_Hirose_ZX360D-B-10P"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "USB3_Micro-B_Hirose_ZX360D-B-10P. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ZX360D-B-10P(30) ZX360D-B-10P")
+	(property "Reference" "REF**"
+		(at 0 -1.63 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "USB3_Micro-B_Hirose_ZX360D-B-10P"
+		(at 0 6.38 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -4.085 0.825)
+			(xy -3.085 -0.175)
+			(xy 9.415 -0.175)
+			(xy 9.415 5.425)
+			(xy -4.085 5.425)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.665 2.625 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 1.76 -0.285)
+		(end 4.94 -0.285)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.525 1.185)
+		(end 9.525 1.465)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.195 1.185)
+		(end -4.195 1.465)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.3 -0.935)
+			(xy -1.54 -1.265)
+			(xy -1.06 -1.265)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -4.49 -0.93)
+			(xy 10 -0.93)
+			(xy 10 3.88)
+			(xy 9.67 3.88)
+			(xy 9.67 5.68)
+			(xy -4.34 5.68)
+			(xy -4.34 3.88)
+			(xy -4.49 3.88)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -1.3 0)
+		(size 0.4 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -0.65 0)
+		(size 0.4 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 0 0)
+		(size 0.4 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 0.65 0)
+		(size 0.4 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 1.3 0)
+		(size 0.4 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 5.4 0)
+		(size 0.4 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at 6.05 0)
+		(size 0.4 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at 6.7 0)
+		(size 0.4 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at 7.35 0)
+		(size 0.4 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at 8 0)
+		(size 0.4 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at -3.1 0.125)
+		(size 2.1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at 9.25 0.125)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" thru_hole oval
+		(at -3.5275 2.675)
+		(size 1.335 1.9)
+		(drill oval 0.835 1.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole oval
+		(at 8.8575 2.675)
+		(size 1.335 1.9)
+		(drill oval 0.835 1.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" smd rect
+		(at -3.47 2.675)
+		(size 1.54 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at 8.835 2.675)
+		(size 1.47 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at -1.2 2.675)
+		(size 1.9 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at 1.2 2.675)
+		(size 1.9 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at 4 2.675)
+		(size 1.8 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at 6.5 2.675)
+		(size 1.8 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(fp_poly
+		(pts
+			(xy -4.3 4.125)
+			(xy 9.6 4.125)
+			(xy 9.6 5.75)
+			(xy -4.3 5.75)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/USB3_Micro-B_Hirose_ZX360D-B-10P.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,160 @@
+(footprint "Everlight_IRM-H6xxT"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Everlight_IRM-H6xxT. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "IRM-H638T footprint Everlight IRM-H6XXT SMD IR receiver 4-pin IR receiver module SMD 5x4mm")
+	(property "Reference" "REF**"
+		(at 0 -2.18 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Everlight_IRM-H6xxT"
+		(at 0 4.72 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy 1.15 -0.23)
+			(xy 2.15 -1.23)
+			(xy 5.15 -1.23)
+			(xy 5.15 3.77)
+			(xy 1.15 3.77)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.15 1.27 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.833333 0.833333)
+				(thickness 0.125)
+			)
+		)
+	)
+	(fp_line
+		(start 1.04 -1.34)
+		(end 5.26 -1.34)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.26 -1.34)
+		(end 5.26 3.88)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.04 3.88)
+		(end 5.26 3.88)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.04 -1.34)
+		(end 1.04 3.88)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 0.375 -1.29)
+			(xy 0.135 -1.62)
+			(xy 0.615 -1.62)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1 -0.8)
+			(xy 0.9 -0.8)
+			(xy 0.9 -1.48)
+			(xy 5.4 -1.48)
+			(xy 5.4 -0.8)
+			(xy 7.3 -0.8)
+			(xy 7.3 3.34)
+			(xy 5.4 3.34)
+			(xy 5.4 4.02)
+			(xy 0.9 4.02)
+			(xy 0.9 3.34)
+			(xy -1 3.34)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 1.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "2" smd roundrect
+		(at 0 2.54)
+		(size 1.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "3" smd roundrect
+		(at 6.3 2.54)
+		(size 1.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "4" smd roundrect
+		(at 6.3 0)
+		(size 1.5 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Everlight_IRM-H6xxT.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

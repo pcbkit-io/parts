@@ -1,0 +1,212 @@
+(footprint "USB_A_SHOUHAN_AF-SS-JB17.6_Stacked_Horizontal"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "USB_A_SHOUHAN_AF-SS-JB17.6_Stacked_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "AF SS-JB17.6")
+	(property "Reference" "REF**"
+		(at 0 -0.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "USB_A_SHOUHAN_AF-SS-JB17.6_Stacked_Horizontal"
+		(at 0 18.45 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -7.63 0)
+			(xy 7.63 0)
+			(xy 7.63 17.5)
+			(xy -7.63 17.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 8.75 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -7.74 -0.11)
+		(end 7.74 -0.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.74 -0.11)
+		(end 7.74 8.29)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.74 11.91)
+		(end 7.74 14.09)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.76 17.61)
+		(end 4.76 17.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.74 -0.11)
+		(end -7.74 8.29)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.74 11.91)
+		(end -7.74 14.09)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -8.37 8.3)
+			(xy -7.88 8.3)
+			(xy -7.88 -0.25)
+			(xy 7.88 -0.25)
+			(xy 7.88 8.3)
+			(xy 8.37 8.3)
+			(xy 8.37 17.7)
+			(xy 7.88 17.7)
+			(xy 7.88 17.75)
+			(xy -7.88 17.75)
+			(xy -7.88 17.7)
+			(xy -8.37 17.7)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "UP1" thru_hole circle
+		(at 3.5 15.37)
+		(size 1.62 1.62)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "UP2" thru_hole circle
+		(at 1 15.37)
+		(size 1.62 1.62)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "UP3" thru_hole circle
+		(at -1 15.37)
+		(size 1.62 1.62)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "UP4" thru_hole circle
+		(at -3.5 15.37)
+		(size 1.62 1.62)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "LO1" thru_hole circle
+		(at 3.5 12.75)
+		(size 1.62 1.62)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "LO2" thru_hole circle
+		(at 1 12.75)
+		(size 1.62 1.62)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "LO3" thru_hole circle
+		(at -1 12.75)
+		(size 1.62 1.62)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "LO4" thru_hole circle
+		(at -3.5 12.75)
+		(size 1.62 1.62)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole circle
+		(at -6.57 10.1)
+		(size 3.1 3.1)
+		(drill 2.3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole circle
+		(at -6.57 15.9)
+		(size 3.1 3.1)
+		(drill 2.3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole circle
+		(at 6.57 10.1)
+		(size 3.1 3.1)
+		(drill 2.3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole circle
+		(at 6.57 15.9)
+		(size 3.1 3.1)
+		(drill 2.3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/USB_A_SHOUHAN_AF-SS-JB17.6_Stacked_Horizontal.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

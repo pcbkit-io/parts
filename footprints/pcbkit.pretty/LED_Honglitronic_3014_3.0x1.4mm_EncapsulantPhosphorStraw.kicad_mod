@@ -1,0 +1,123 @@
+(footprint "LED_Honglitronic_3014_3.0x1.4mm_EncapsulantPhosphorStraw"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "LED_Honglitronic_3014_3.0x1.4mm_EncapsulantPhosphorStraw. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "3014 LED PLCC-2 3014")
+	(property "Reference" "REF**"
+		(at 0 -1.65 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_Honglitronic_3014_3.0x1.4mm_EncapsulantPhosphorStraw"
+		(at 0 1.65 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -1.5 -0.7)
+			(xy 1.5 -0.7)
+			(xy 1.5 0.7)
+			(xy -1.5 0.7)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(fp_line
+		(start -1.99 -0.81)
+		(end 1.61 -0.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.99 -0.81)
+		(end -1.99 0.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.99 0.81)
+		(end 1.61 0.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.98 -0.71)
+			(xy -1.75 -0.71)
+			(xy -1.75 -0.95)
+			(xy 1.75 -0.95)
+			(xy 1.75 -0.71)
+			(xy 1.89 -0.71)
+			(xy 1.89 0.71)
+			(xy 1.75 0.71)
+			(xy 1.75 0.95)
+			(xy -1.75 0.95)
+			(xy -1.75 0.71)
+			(xy -1.98 0.71)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -0.775 0)
+		(size 1.91 0.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 1.185 0)
+		(size 0.91 0.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/LED_Honglitronic_3014_3.0x1.4mm_EncapsulantPhosphorStraw.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

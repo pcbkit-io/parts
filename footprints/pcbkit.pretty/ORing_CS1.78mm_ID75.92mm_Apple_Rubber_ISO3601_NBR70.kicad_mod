@@ -1,0 +1,114 @@
+(footprint "ORing_CS1.78mm_ID75.92mm_Apple_Rubber_ISO3601_NBR70"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "ORing_CS1.78mm_ID75.92mm_Apple_Rubber_ISO3601_NBR70. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "O-ring 75.92 x 1.78 mm O-ring 75.92 mm inside 1.78 mm section nitrile")
+	(property "Reference" "REF**"
+		(at 0 -40.69 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ORing_CS1.78mm_ID75.92mm_Apple_Rubber_ISO3601_NBR70"
+		(at 0 40.69 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -39.74 -39.74)
+			(xy 39.74 -39.74)
+			(xy 39.74 39.74)
+			(xy -39.74 39.74)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -39.85 -39.85)
+		(end 39.85 -39.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 39.85 -39.85)
+		(end 39.85 39.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -39.85 39.85)
+		(end 39.85 39.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -39.85 -39.85)
+		(end -39.85 39.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -39.99 -39.99)
+			(xy 39.99 -39.99)
+			(xy 39.99 39.99)
+			(xy -39.99 39.99)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/ORing_CS1.78mm_ID75.92mm_Apple_Rubber_ISO3601_NBR70.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

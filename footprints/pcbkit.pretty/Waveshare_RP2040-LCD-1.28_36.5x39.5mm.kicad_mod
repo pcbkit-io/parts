@@ -1,0 +1,328 @@
+(footprint "Waveshare_RP2040-LCD-1.28_36.5x39.5mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Waveshare_RP2040-LCD-1.28_36.5x39.5mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Waveshare RP2040-LCD-1.28")
+	(property "Reference" "REF**"
+		(at 0 -20.71 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Waveshare_RP2040-LCD-1.28_36.5x39.5mm"
+		(at 0 20.71 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -18.26 -19.755)
+			(xy 18.26 -19.755)
+			(xy 18.26 19.755)
+			(xy -18.26 19.755)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -18.37 -19.865)
+		(end 18.37 -19.865)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 18.37 -19.865)
+		(end 18.37 19.865)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -18.37 19.865)
+		(end 18.37 19.865)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -18.37 -19.865)
+		(end -18.37 19.865)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -18.51 -20.01)
+			(xy 18.51 -20.01)
+			(xy 18.51 20.01)
+			(xy -18.51 20.01)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_poly
+		(pts
+			(xy -16.45 -7.89)
+			(xy 16.45 -7.89)
+			(xy 16.45 4.8)
+			(xy -16.45 4.8)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+	)
+	(pad "h1.1" smd rect
+		(at -15.45 4.17)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.3" smd rect
+		(at -15.45 2.9)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.5" smd rect
+		(at -15.45 1.63)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.7" smd rect
+		(at -15.45 0.36)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.9" smd rect
+		(at -15.45 -0.91)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.11" smd rect
+		(at -15.45 -2.18)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.13" smd rect
+		(at -15.45 -3.45)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.15" smd rect
+		(at -15.45 -4.72)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.17" smd rect
+		(at -15.45 -5.99)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.19" smd rect
+		(at -15.45 -7.26)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.2" smd rect
+		(at -11.55 4.17)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.4" smd rect
+		(at -11.55 2.9)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.6" smd rect
+		(at -11.55 1.63)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.8" smd rect
+		(at -11.55 0.36)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.10" smd rect
+		(at -11.55 -0.91)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.12" smd rect
+		(at -11.55 -2.18)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.14" smd rect
+		(at -11.55 -3.45)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.16" smd rect
+		(at -11.55 -4.72)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.18" smd rect
+		(at -11.55 -5.99)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h1.20" smd rect
+		(at -11.55 -7.26)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.1" smd rect
+		(at 15.45 -7.26)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.3" smd rect
+		(at 15.45 -5.99)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.5" smd rect
+		(at 15.45 -4.72)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.7" smd rect
+		(at 15.45 -3.45)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.9" smd rect
+		(at 15.45 -2.18)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.11" smd rect
+		(at 15.45 -0.91)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.13" smd rect
+		(at 15.45 0.36)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.15" smd rect
+		(at 15.45 1.63)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.17" smd rect
+		(at 15.45 2.9)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.19" smd rect
+		(at 15.45 4.17)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.2" smd rect
+		(at 11.55 -7.26)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.4" smd rect
+		(at 11.55 -5.99)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.6" smd rect
+		(at 11.55 -4.72)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.8" smd rect
+		(at 11.55 -3.45)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.10" smd rect
+		(at 11.55 -2.18)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.12" smd rect
+		(at 11.55 -0.91)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.14" smd rect
+		(at 11.55 0.36)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.16" smd rect
+		(at 11.55 1.63)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.18" smd rect
+		(at 11.55 2.9)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(pad "h2.20" smd rect
+		(at 11.55 4.17)
+		(size 1.5 0.76)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Waveshare_RP2040-LCD-1.28_36.5x39.5mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
