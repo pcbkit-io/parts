@@ -19,7 +19,19 @@ that follow a published design are listed with their authors in [BOARDS.md](BOAR
 Look through the parts and download single ones at [pcbkit-io.github.io/parts](https://pcbkit-io.github.io/parts/).
 Their ratings and pinouts are at [pcbkit.io/parts](https://pcbkit.io/parts).
 
-## Install
+## Download a single KiCad part
+
+| Part | KiCad files and dimensioned preview | Pinout and electrical specifications |
+| --- | --- | --- |
+| ESP32-S3-WROOM-1 | [Module footprints and symbols](https://pcbkit-io.github.io/parts/p/esp32_s3_wroom_1/) | [Check antenna and pin assignments](https://pcbkit.io/parts/esp32_s3_wroom_1?utm_source=parts_library) |
+| RP2040 | [QFN-56 footprint and STEP model](https://pcbkit-io.github.io/parts/p/rp2040/) | [Check the RP2040 pinout](https://pcbkit.io/parts/rp2040?utm_source=parts_library) |
+| BME280 | [LGA-8 footprint and symbol](https://pcbkit-io.github.io/parts/p/bme280/) | [Check sensor ratings](https://pcbkit.io/parts/bme280?utm_source=parts_library) |
+
+Select the package that matches your exact part before downloading. A symbol file
+(`.kicad_sym`) can contain several variants. For automatic footprint and model
+links, install the full library below.
+
+## Install in KiCad 10
 
 You need KiCad 10 and about 4 GB of free disk space; the download is 1.9 GB.
 
