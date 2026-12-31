@@ -234,7 +234,7 @@
 		(size 0.3 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/OV5640_Camera_Module_C_24P_0.5mm_FPC.stpZ"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/OV5640_Camera_Module_C_24P_0.5mm_FPC.flat.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

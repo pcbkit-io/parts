@@ -179,7 +179,7 @@
 		(size 0.15 0.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Sensor_Bosch_BMV080_Flex20x4.4mm.stpZ"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Sensor_Bosch_BMV080_Flex20x4.4mm.flat.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

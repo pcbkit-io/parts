@@ -164,7 +164,7 @@
 		(size 0.35 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/EastRising_ER-TFT0.99-4_FPC.stpZ"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/EastRising_ER-TFT0.99-4_FPC.flat.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -7,7 +7,7 @@
     "name": "PCBKit"
   },
   "description": "KiCad symbols, footprints and 3D models for components, modules and development boards",
-  "description_full": "29852 symbols, 11285 footprints and 11174 3D models. Symbols link to footprints and datasheets. Manufacturer and LCSC part numbers are included where available.\n\nPCBKit library content is CC BY-SA 4.0 with an exception for electronic designs. Third-party board designs retain their own terms. See LICENSE.md and BOARDS.md in resources.",
+  "description_full": "29864 symbols, 11398 footprints and 11423 3D models. Symbols link to footprints and datasheets. Manufacturer and LCSC part numbers are included where available.\n\nPCBKit library content is CC BY-SA 4.0 with an exception for electronic designs. Third-party board designs retain their own terms. See LICENSE.md and BOARDS.md in resources.",
   "identifier": "io.pcbkit.library",
   "license": "CC-BY-SA-4.0",
   "name": "PCBKit Parts",
@@ -20,7 +20,7 @@
     {
       "kicad_version": "10.0",
       "status": "stable",
-      "version": "0.1.0"
+      "version": "0.2.0"
     }
   ]
 }

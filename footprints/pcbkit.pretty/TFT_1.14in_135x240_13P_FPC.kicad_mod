@@ -179,7 +179,7 @@
 		(size 0.35 1.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/TFT_1.14in_135x240_13P_FPC.stpZ"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/TFT_1.14in_135x240_13P_FPC.flat.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -184,7 +184,7 @@
 		(size 0.32 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Wisevision_X087_2832TSWIG02_H14_Flex.stpZ"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Wisevision_X087_2832TSWIG02_H14_Flex.flat.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

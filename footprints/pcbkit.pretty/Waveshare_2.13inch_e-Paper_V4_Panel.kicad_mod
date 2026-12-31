@@ -234,7 +234,7 @@
 		(size 0.25 3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Waveshare_2.13inch_e-Paper_V4_Panel.stpZ"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Waveshare_2.13inch_e-Paper_V4_Panel.flat.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

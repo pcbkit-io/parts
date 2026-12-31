@@ -100,7 +100,7 @@
 		(fill no)
 		(layer "F.CrtYd")
 	)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/VIEWE_UEDX46460015-MD50ET.stpZ"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/VIEWE_UEDX46460015-MD50ET.flat.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

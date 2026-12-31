@@ -100,7 +100,7 @@
 		(fill no)
 		(layer "F.CrtYd")
 	)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Keypad_Membrane_4x4_69x76mm_Tail88mm_1x08_P2.54mm.stpZ"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Keypad_Membrane_4x4_69x76mm_Tail88mm_1x08_P2.54mm.flat.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

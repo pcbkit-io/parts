@@ -174,7 +174,7 @@
 		(size 0.23 0.85)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/AZ_ATM0154B1_FPC.stpZ"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/AZ_ATM0154B1_FPC.flat.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

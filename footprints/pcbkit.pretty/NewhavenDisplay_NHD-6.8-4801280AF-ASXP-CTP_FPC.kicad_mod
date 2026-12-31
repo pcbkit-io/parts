@@ -344,7 +344,7 @@
 		(size 0.7 2.85)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/NewhavenDisplay_NHD-6.8-4801280AF-ASXP-CTP_FPC.stpZ"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/NewhavenDisplay_NHD-6.8-4801280AF-ASXP-CTP_FPC.flat.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

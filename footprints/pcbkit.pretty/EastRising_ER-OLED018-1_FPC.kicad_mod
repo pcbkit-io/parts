@@ -244,7 +244,7 @@
 		(size 0.28 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/EastRising_ER-OLED018-1_FPC.stpZ"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/EastRising_ER-OLED018-1_FPC.flat.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)
