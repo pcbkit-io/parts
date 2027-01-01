@@ -4,7 +4,7 @@ labels: [new part]
 body:
   - type: markdown
     attributes:
-      value: Please [search the catalogue](https://pcbkit-io.github.io/parts/) first. The part may be there under another number of its series.
+      value: Please [search the catalogue](https://parts.pcbkit.io/) first. The part may be there under another number of its series.
   - type: input
     id: part
     attributes:

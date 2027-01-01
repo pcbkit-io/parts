@@ -16,16 +16,16 @@ that follow a published design are listed with their authors in [BOARDS.md](BOAR
 | Footprints | 11,398 |
 | 3D models | 11,423 STEP models with colours, compressed (`.stpZ`), which KiCad reads as they are |
 
-Look through the parts and download single ones at [pcbkit-io.github.io/parts](https://pcbkit-io.github.io/parts/).
+Look through the parts and download single ones at [parts.pcbkit.io](https://parts.pcbkit.io/).
 Their ratings and pinouts are at [pcbkit.io/parts](https://pcbkit.io/parts).
 
 ## Download a single KiCad part
 
 | Part | KiCad files and dimensioned preview | Pinout and electrical specifications |
 | --- | --- | --- |
-| ESP32-S3-WROOM-1 | [Module footprints and symbols](https://pcbkit-io.github.io/parts/p/esp32_s3_wroom_1/) | [Check antenna and pin assignments](https://pcbkit.io/parts/esp32_s3_wroom_1?utm_source=parts_library) |
-| RP2040 | [QFN-56 footprint and STEP model](https://pcbkit-io.github.io/parts/p/rp2040/) | [Check the RP2040 pinout](https://pcbkit.io/parts/rp2040?utm_source=parts_library) |
-| BME280 | [LGA-8 footprint and symbol](https://pcbkit-io.github.io/parts/p/bme280/) | [Check sensor ratings](https://pcbkit.io/parts/bme280?utm_source=parts_library) |
+| ESP32-S3-WROOM-1 | [Module footprints and symbols](https://parts.pcbkit.io/p/esp32_s3_wroom_1/) | [Check antenna and pin assignments](https://pcbkit.io/parts/esp32_s3_wroom_1?utm_source=parts_library) |
+| RP2040 | [QFN-56 footprint and STEP model](https://parts.pcbkit.io/p/rp2040/) | [Check the RP2040 pinout](https://pcbkit.io/parts/rp2040?utm_source=parts_library) |
+| BME280 | [LGA-8 footprint and symbol](https://parts.pcbkit.io/p/bme280/) | [Check sensor ratings](https://pcbkit.io/parts/bme280?utm_source=parts_library) |
 
 Select the package that matches your exact part before downloading. A symbol file
 (`.kicad_sym`) can contain several variants. For automatic footprint and model
