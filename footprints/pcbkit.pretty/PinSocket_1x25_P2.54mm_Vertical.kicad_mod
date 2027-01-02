@@ -6,7 +6,7 @@
 	(descr "PinSocket_1x25_P2.54mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "1x25 pin socket 1x25 female header 25 pin female header 2.54 mm")
 	(property "Reference" "REF**"
-		(at 0 -32.7 0)
+		(at 0 -32.96 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_1x25_P2.54mm_Vertical"
-		(at 0 32.7 0)
+		(at 0 32.96 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.27 -31.115)
-			(xy -0.635 -31.75)
-			(xy 1.27 -31.75)
-			(xy 1.27 31.75)
-			(xy -1.27 31.75)
+			(xy -1.27 -31.369)
+			(xy -0.635 -32.004)
+			(xy 1.27 -32.004)
+			(xy 1.27 32.004)
+			(xy -1.27 32.004)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.38 -31.86)
-		(end 1.38 -31.86)
+		(start -1.38 -32.114)
+		(end 1.38 -32.114)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -31.86)
-		(end 1.38 31.86)
+		(start 1.38 -32.114)
+		(end 1.38 32.114)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 31.86)
-		(end 1.38 31.86)
+		(start -1.38 32.114)
+		(end 1.38 32.114)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 -31.86)
-		(end -1.38 31.86)
+		(start -1.38 -32.114)
+		(end -1.38 32.114)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.425 -31.81)
-			(xy -0.665 -32.14)
-			(xy -0.185 -32.14)
+			(xy -0.425 -32.064)
+			(xy -0.665 -32.394)
+			(xy -0.185 -32.394)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.52 -32)
-			(xy 1.52 -32)
-			(xy 1.52 32)
-			(xy -1.52 32)
+			(xy -1.52 -32.26)
+			(xy 1.52 -32.26)
+			(xy 1.52 32.26)
+			(xy -1.52 32.26)
 		)
 		(stroke
 			(width 0.05)

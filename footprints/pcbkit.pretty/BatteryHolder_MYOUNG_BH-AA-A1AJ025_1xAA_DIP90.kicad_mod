@@ -131,13 +131,13 @@
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at -23.05 -5.91)
+		(at -23 -5.91)
 		(size 3 3)
 		(drill 3)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at 22.85 5.91)
+		(at 23 5.91)
 		(size 3 3)
 		(drill 3)
 		(layers "*.Cu" "*.Mask")

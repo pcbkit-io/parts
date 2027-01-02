@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "XUNPU_WAFER-GH1.25-6PWB_1x06-1MP_P1.25mm_Horizontal"
-		(at 0 5.7 0)
+		(at 0 5.5 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -5.375 1.44)
-			(xy -4.375 0.44)
-			(xy 5.375 0.44)
-			(xy 5.375 4.75)
-			(xy -5.375 4.75)
+			(xy -5.375 0.36)
+			(xy -3.625 0.36)
+			(xy -3.125 0.86)
+			(xy -2.625 0.36)
+			(xy 5.375 0.36)
+			(xy 5.375 4.41)
+			(xy -5.375 4.41)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.595 0)
+		(at 0 2.385 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -5.485 0.33)
-		(end -3.685 0.33)
+		(start -5.485 0.25)
+		(end -3.685 0.25)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.685 0.33)
-		(end 5.485 0.33)
+		(start 3.685 0.25)
+		(end 5.485 0.25)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +72,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.485 0.33)
+		(start 5.485 0.25)
 		(end 5.485 1.49)
 		(stroke
 			(width 0.12)
@@ -79,8 +81,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.485 4.86)
-		(end 5.485 4.86)
+		(start -4.215 4.52)
+		(end 4.215 4.52)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +90,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.485 0.33)
+		(start -5.485 0.25)
 		(end -5.485 1.49)
 		(stroke
 			(width 0.12)
@@ -98,9 +100,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.925 0.38)
-			(xy -4.165 0.05)
-			(xy -3.685 0.05)
+			(xy -3.925 0.3)
+			(xy -4.165 -0.03)
+			(xy -3.685 -0.03)
 		)
 		(stroke
 			(width 0.12)
@@ -114,10 +116,6 @@
 			(xy -5.73 -1.1)
 			(xy 5.73 -1.1)
 			(xy 5.73 4.8)
-			(xy 5.63 4.8)
-			(xy 5.63 5)
-			(xy -5.63 5)
-			(xy -5.63 4.8)
 			(xy -5.73 4.8)
 		)
 		(stroke

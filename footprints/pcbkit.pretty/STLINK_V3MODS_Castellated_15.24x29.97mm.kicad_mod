@@ -6,7 +6,7 @@
 	(descr "STLINK_V3MODS_Castellated_15.24x29.97mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "MB1467 STLINK-V3MODS STLINK module STLINK 32-pad PCB")
 	(property "Reference" "REF**"
-		(at 0 -15.94 0)
+		(at 0 -18.61 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "STLINK_V3MODS_Castellated_15.24x29.97mm"
-		(at 0 15.94 0)
+		(at 0 13.27 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -7.62 -13.985)
-			(xy -6.62 -14.985)
-			(xy 7.62 -14.985)
-			(xy 7.62 14.985)
-			(xy -7.62 14.985)
+			(xy -7.62 -16.655)
+			(xy -6.62 -17.655)
+			(xy 7.62 -17.655)
+			(xy 7.62 12.315)
+			(xy -7.62 12.315)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 90)
+		(at 0 -2.67 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -7.73 -15.095)
-		(end 7.73 -15.095)
+		(start -7.73 -17.765)
+		(end 7.73 -17.765)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,7 +61,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.73 -15.095)
+		(start 7.73 -17.765)
 		(end 7.73 -8.42)
 		(stroke
 			(width 0.12)
@@ -71,7 +71,7 @@
 	)
 	(fp_line
 		(start 7.73 11.97)
-		(end 7.73 15.095)
+		(end 7.73 12.425)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.73 15.095)
-		(end 7.73 15.095)
+		(start -7.73 12.425)
+		(end 7.73 12.425)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.73 -15.095)
+		(start -7.73 -17.765)
 		(end -7.73 -8.42)
 		(stroke
 			(width 0.12)
@@ -98,7 +98,7 @@
 	)
 	(fp_line
 		(start -7.73 11.97)
-		(end -7.73 15.095)
+		(end -7.73 12.425)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -7.23 -15.045)
-			(xy -7.47 -15.375)
-			(xy -6.99 -15.375)
+			(xy -8.9 -8.42)
+			(xy -9.14 -8.75)
+			(xy -8.66 -8.75)
 		)
 		(stroke
 			(width 0.12)
@@ -122,14 +122,14 @@
 		(pts
 			(xy -8.65 -8.41)
 			(xy -7.87 -8.41)
-			(xy -7.87 -15.24)
-			(xy 7.87 -15.24)
+			(xy -7.87 -17.91)
+			(xy 7.87 -17.91)
 			(xy 7.87 -8.41)
 			(xy 8.65 -8.41)
 			(xy 8.65 11.96)
 			(xy 7.87 11.96)
-			(xy 7.87 15.24)
-			(xy -7.87 15.24)
+			(xy 7.87 12.57)
+			(xy -7.87 12.57)
 			(xy -7.87 11.96)
 			(xy -8.65 11.96)
 		)

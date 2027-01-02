@@ -6,7 +6,7 @@
 	(descr "Osram_IRL81A_Radial_Sidelooker_P2.54mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "IRL 81 A IRL81A radial side looking IR LED")
 	(property "Reference" "REF**"
-		(at 0 -2.4 0)
+		(at 0 -1.85 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Osram_IRL81A_Radial_Sidelooker_P2.54mm"
-		(at 0 1.85 0)
+		(at 0 2.5 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -0.9525 -1.4425)
-			(xy 3.4925 -1.4425)
-			(xy 3.4925 0.8425)
-			(xy -0.9525 0.8425)
+			(xy -0.955 -0.782)
+			(xy 3.495 -0.782)
+			(xy 3.495 1.548)
+			(xy -0.955 1.548)
 		)
 		(stroke
 			(width 0.1)
@@ -41,18 +41,18 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 1.27 -0.3 0)
+		(at 1.27 0.383 0)
 		(layer "F.Fab")
 		(effects
 			(font
-				(size 0.740833 0.740833)
-				(thickness 0.111125)
+				(size 0.741667 0.741667)
+				(thickness 0.11125)
 			)
 		)
 	)
 	(fp_line
-		(start -1.16 -1.5525)
-		(end 3.6025 -1.5525)
+		(start -1.16 -1.16)
+		(end 3.605 -1.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.16 -1.5525)
-		(end -1.16 1.16)
+		(start -1.16 -1.16)
+		(end -1.16 1.658)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.16 1.16)
-		(end 3.6025 1.16)
+		(start -1.16 1.658)
+		(end 3.605 1.658)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,14 +79,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.21 -1.7)
-			(xy 3.75 -1.7)
-			(xy 3.75 1.1)
-			(xy 3.69 1.1)
-			(xy 3.69 1.15)
-			(xy -1.15 1.15)
-			(xy -1.15 1.1)
-			(xy -1.21 1.1)
+			(xy -1.21 -1.04)
+			(xy -1.15 -1.04)
+			(xy -1.15 -1.15)
+			(xy 3.69 -1.15)
+			(xy 3.69 -1.04)
+			(xy 3.75 -1.04)
+			(xy 3.75 1.8)
+			(xy -1.21 1.8)
 		)
 		(stroke
 			(width 0.05)

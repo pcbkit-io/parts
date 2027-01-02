@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Hirose_TF31-18S-0.5SH_1x18-1MP_P0.50mm_Horizontal"
-		(at 0 5.93 0)
+		(at 0 6.65 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -6.65 1.125)
-			(xy -5.65 0.125)
-			(xy 6.65 0.125)
-			(xy 6.65 4.975)
-			(xy -6.65 4.975)
+			(xy -6.65 0.85)
+			(xy -4.75 0.85)
+			(xy -4.25 1.35)
+			(xy -3.75 0.85)
+			(xy 6.65 0.85)
+			(xy 6.65 5.7)
+			(xy -6.65 5.7)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.55 0)
+		(at 0 3.275 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -6.76 0.015)
-		(end -4.66 0.015)
+		(start -6.76 0.74)
+		(end -4.66 0.74)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.66 0.015)
-		(end 6.76 0.015)
+		(start 4.66 0.74)
+		(end 6.76 0.74)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +72,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.76 0.015)
+		(start 6.76 0.74)
 		(end 6.76 1.89)
 		(stroke
 			(width 0.12)
@@ -80,7 +82,7 @@
 	)
 	(fp_line
 		(start 6.76 4.61)
-		(end 6.76 5.085)
+		(end 6.76 5.81)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +90,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.76 5.085)
-		(end 6.76 5.085)
+		(start -6.76 5.81)
+		(end 6.76 5.81)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,7 +99,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.76 0.015)
+		(start -6.76 0.74)
 		(end -6.76 1.89)
 		(stroke
 			(width 0.12)
@@ -107,7 +109,7 @@
 	)
 	(fp_line
 		(start -6.76 4.61)
-		(end -6.76 5.085)
+		(end -6.76 5.81)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,9 +118,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.9 0.065)
-			(xy -5.14 -0.265)
-			(xy -4.66 -0.265)
+			(xy -4.9 0.79)
+			(xy -5.14 0.46)
+			(xy -4.66 0.46)
 		)
 		(stroke
 			(width 0.12)
@@ -133,8 +135,8 @@
 			(xy 7.4 -0.9)
 			(xy 7.4 4.6)
 			(xy 6.9 4.6)
-			(xy 6.9 5.23)
-			(xy -6.9 5.23)
+			(xy 6.9 5.95)
+			(xy -6.9 5.95)
 			(xy -6.9 4.6)
 			(xy -7.4 4.6)
 		)

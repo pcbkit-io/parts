@@ -71,9 +71,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.21 -0.52)
-			(xy -1.45 -0.85)
-			(xy -0.97 -0.85)
+			(xy -1.205 -0.52)
+			(xy -1.445 -0.85)
+			(xy -0.965 -0.85)
 		)
 		(stroke
 			(width 0.12)
@@ -98,42 +98,42 @@
 	)
 	(pad "A1" smd circle
 		(at -0.6 -0.2)
-		(size 0.22 0.22)
+		(size 0.21 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A2" smd circle
 		(at -0.2 -0.2)
-		(size 0.22 0.22)
+		(size 0.21 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A3" smd circle
 		(at 0.2 -0.2)
-		(size 0.22 0.22)
+		(size 0.21 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A4" smd circle
 		(at 0.6 -0.2)
-		(size 0.22 0.22)
+		(size 0.21 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B1" smd circle
 		(at -0.6 0.2)
-		(size 0.22 0.22)
+		(size 0.21 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B2" smd circle
 		(at -0.2 0.2)
-		(size 0.22 0.22)
+		(size 0.21 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B3" smd circle
 		(at 0.2 0.2)
-		(size 0.22 0.22)
+		(size 0.21 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B4" smd circle
 		(at 0.6 0.2)
-		(size 0.22 0.22)
+		(size 0.21 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Semtech_WLCSP-8_1.69x0.92mm_Layout4x2_P0.4mm.stpZ"

@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "CJT_A1257H-6P_1x06_P1.25mm_Plug"
-		(at 0 7.65 0)
+		(at 0 6.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -30,8 +30,8 @@
 		(pts
 			(xy -4.275 0)
 			(xy 4.275 0)
-			(xy 4.275 6.7)
-			(xy -4.275 6.7)
+			(xy 4.275 6)
+			(xy -4.275 6)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 3.35 0)
+		(at 0 3 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start 4.385 -0.11)
-		(end 4.385 6.81)
+		(end 4.385 6.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.385 6.81)
-		(end 4.385 6.81)
+		(start -4.385 6.11)
+		(end 4.385 6.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,7 +79,7 @@
 	)
 	(fp_line
 		(start -4.385 -0.11)
-		(end -4.385 6.81)
+		(end -4.385 6.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -90,8 +90,8 @@
 		(pts
 			(xy -4.53 -0.25)
 			(xy 4.53 -0.25)
-			(xy 4.53 6.95)
-			(xy -4.53 6.95)
+			(xy 4.53 6.25)
+			(xy -4.53 6.25)
 		)
 		(stroke
 			(width 0.05)

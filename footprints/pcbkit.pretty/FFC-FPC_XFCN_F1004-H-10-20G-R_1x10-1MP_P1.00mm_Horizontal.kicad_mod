@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "FFC-FPC_XFCN_F1004-H-10-20G-R_1x10-1MP_P1.00mm_Horizontal"
-		(at 0 5.94 0)
+		(at 0 6.07 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -7.3 1.09)
-			(xy -6.3 0.09)
-			(xy 7.3 0.09)
-			(xy 7.3 4.99)
-			(xy -7.3 4.99)
+			(xy -7.3 0.22)
+			(xy -5 0.22)
+			(xy -4.5 0.72)
+			(xy -4 0.22)
+			(xy 7.3 0.22)
+			(xy 7.3 5.12)
+			(xy -7.3 5.12)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.54 0)
+		(at 0 2.67 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -7.41 -0.02)
-		(end -4.91 -0.02)
+		(start -7.41 0.11)
+		(end -4.91 0.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.91 -0.02)
-		(end 7.41 -0.02)
+		(start 4.91 0.11)
+		(end 7.41 0.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +72,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.41 -0.02)
+		(start 7.41 0.11)
 		(end 7.41 1.42)
 		(stroke
 			(width 0.12)
@@ -80,7 +82,7 @@
 	)
 	(fp_line
 		(start 7.41 4.74)
-		(end 7.41 5.1)
+		(end 7.41 5.23)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +90,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.41 5.1)
-		(end 7.41 5.1)
+		(start -7.41 5.23)
+		(end 7.41 5.23)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,7 +99,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.41 -0.02)
+		(start -7.41 0.11)
 		(end -7.41 1.42)
 		(stroke
 			(width 0.12)
@@ -107,7 +109,7 @@
 	)
 	(fp_line
 		(start -7.41 4.74)
-		(end -7.41 5.1)
+		(end -7.41 5.23)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,9 +118,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.15 0.03)
-			(xy -5.39 -0.3)
-			(xy -4.91 -0.3)
+			(xy -5.15 0.16)
+			(xy -5.39 -0.17)
+			(xy -4.91 -0.17)
 		)
 		(stroke
 			(width 0.12)
@@ -133,8 +135,8 @@
 			(xy 8.05 -0.9)
 			(xy 8.05 4.73)
 			(xy 7.55 4.73)
-			(xy 7.55 5.24)
-			(xy -7.55 5.24)
+			(xy 7.55 5.37)
+			(xy -7.55 5.37)
 			(xy -7.55 4.73)
 			(xy -8.05 4.73)
 		)

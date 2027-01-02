@@ -6,7 +6,7 @@
 	(descr "TerminalBlock_DORABO_DB2EVC-2.54-8P_1x08_P2.54mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "DB2EVC-2.54-8P DB2EVC 8 pin KF2EDGV-2.54 8 pin 2.54 mm pluggable header")
 	(property "Reference" "REF**"
-		(at 0 -4.85 0)
+		(at 0 -5.15 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "TerminalBlock_DORABO_DB2EVC-2.54-8P_1x08_P2.54mm_Vertical"
-		(at 0 5.15 0)
+		(at 0 4.85 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -2.2 -2.9)
-			(xy -1.2 -3.9)
-			(xy 19.98 -3.9)
-			(xy 19.98 4.2)
-			(xy -2.2 4.2)
+			(xy -2.2 -4.2)
+			(xy 19.98 -4.2)
+			(xy 19.98 3.9)
+			(xy -1.2 3.9)
+			(xy -2.2 2.9)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 8.89 0.15 0)
+		(at 8.89 -0.15 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -2.31 -4.01)
-		(end 20.09 -4.01)
+		(start -2.31 -4.31)
+		(end 20.09 -4.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 20.09 -4.01)
-		(end 20.09 4.31)
+		(start 20.09 -4.31)
+		(end 20.09 4.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.31 4.31)
-		(end 20.09 4.31)
+		(start -2.31 4.01)
+		(end 20.09 4.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.31 -4.01)
-		(end -2.31 4.31)
+		(start -2.31 -4.31)
+		(end -2.31 4.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.5 -3.96)
-			(xy 0.26 -4.29)
-			(xy 0.74 -4.29)
+			(xy 0.5 3.96)
+			(xy 0.26 4.29)
+			(xy 0.74 4.29)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.45 -4.15)
-			(xy 20.23 -4.15)
-			(xy 20.23 4.45)
-			(xy -2.45 4.45)
+			(xy -2.45 -4.45)
+			(xy 20.23 -4.45)
+			(xy 20.23 4.15)
+			(xy -2.45 4.15)
 		)
 		(stroke
 			(width 0.05)

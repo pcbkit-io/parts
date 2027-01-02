@@ -89,6 +89,19 @@
 	)
 	(fp_poly
 		(pts
+			(xy -1.615 -1.75)
+			(xy -1.285 -1.99)
+			(xy -1.285 -1.51)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
 			(xy -2.83 -2.55)
 			(xy 2.83 -2.55)
 			(xy 2.83 2.55)

@@ -29,8 +29,10 @@
 	(fp_poly
 		(pts
 			(xy -1.6 -1.6)
-			(xy 0.8 -1.6)
-			(xy 1.6 -0.8)
+			(xy 1.6 -1.6)
+			(xy 1.6 -1.2)
+			(xy 1.2 -0.8)
+			(xy 1.6 -0.4)
 			(xy 1.6 1.6)
 			(xy -1.6 1.6)
 		)
@@ -89,9 +91,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 1.06625 -1.66)
-			(xy 0.82625 -1.99)
-			(xy 1.30625 -1.99)
+			(xy 1.66 -0.8)
+			(xy 1.99 -1.04)
+			(xy 1.99 -0.56)
 		)
 		(stroke
 			(width 0.12)
@@ -115,32 +117,32 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at 1.19 -0.8)
+		(at 1.075 -0.8)
 		(size 0.495 0.495)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at -1.19 -0.8)
+		(at -1.075 -0.8)
 		(size 0.495 0.495)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at -1.19 0)
+		(at -1.075 0)
 		(size 0.495 0.495)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "5" smd rect
-		(at 1.19 0.8)
+		(at 1.075 0.8)
 		(size 0.495 0.495)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "6" smd rect
-		(at -1.19 0.8)
+		(at -1.075 0.8)
 		(size 0.495 0.495)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd custom
-		(at -0.223 0)
+		(at -0.1075 0)
 		(size 0.99 0.99)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(options
@@ -149,7 +151,7 @@
 		)
 		(primitives
 			(gr_poly
-				(pts (xy -0.495 -1.38) (xy 0.495 -1.38) (xy 0.495 -0.1795) (xy 1.661 -0.1795) (xy 1.661 0.1795) (xy 0.495 0.1795) (xy 0.495 1.38) (xy -0.495 1.38))
+				(pts (xy -0.495 -1.4) (xy 0.495 -1.4) (xy 0.495 -0.2) (xy 1.43 -0.2) (xy 1.43 0.2) (xy 0.495 0.2) (xy 0.495 1.4) (xy -0.495 1.4))
 				(width 0)
 				(fill yes)
 			)

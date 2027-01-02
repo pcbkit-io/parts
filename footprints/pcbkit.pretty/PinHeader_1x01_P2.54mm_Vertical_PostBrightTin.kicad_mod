@@ -28,10 +28,14 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.27 -1.27)
-			(xy 1.27 -1.27)
-			(xy 1.27 1.27)
-			(xy -1.27 1.27)
+			(xy -1.27 -1)
+			(xy -1.02 -1.25)
+			(xy 1.02 -1.25)
+			(xy 1.27 -1)
+			(xy 1.27 1)
+			(xy 1.02 1.25)
+			(xy -1.02 1.25)
+			(xy -1.27 1)
 		)
 		(stroke
 			(width 0.1)
@@ -51,8 +55,8 @@
 		)
 	)
 	(fp_line
-		(start -1.38 -1.38)
-		(end 1.38 -1.38)
+		(start 1.38 -1.045563)
+		(end 1.38 1.045563)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +64,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -1.38)
-		(end 1.38 1.38)
+		(start 1.38 1.045563)
+		(end 1.065563 1.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +73,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 1.38)
-		(end 1.38 1.38)
+		(start 1.065563 1.36)
+		(end -1.065563 1.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +82,44 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 -1.38)
-		(end -1.38 1.38)
+		(start -1.065563 1.36)
+		(end -1.38 1.045563)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.38 1.045563)
+		(end -1.38 -1.045563)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.38 -1.045563)
+		(end -1.065563 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.065563 -1.36)
+		(end 1.065563 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.065563 -1.36)
+		(end 1.38 -1.045563)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,10 +128,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.52 -1.52)
-			(xy 1.52 -1.52)
-			(xy 1.52 1.52)
-			(xy -1.52 1.52)
+			(xy 1.52 -1.103553)
+			(xy 1.52 1.103553)
+			(xy 1.123553 1.5)
+			(xy -1.123553 1.5)
+			(xy -1.52 1.103553)
+			(xy -1.52 -1.103553)
+			(xy -1.123553 -1.5)
+			(xy 1.123553 -1.5)
 		)
 		(stroke
 			(width 0.05)

@@ -4,9 +4,9 @@
 	(generator_version "1")
 	(layer "F.Cu")
 	(descr "Resonator_YXC_F11_11.3x3.8mm_3Pin_P2.54mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
-	(tags "F-11 F11 D-11 SAW resonator F11 11.3x3.8 resonator R433 resonator")
+	(tags "Resonator_JYJE_D11_8.36x3.5mm F-11 F11 D-11 SAW resonator F11 11.3x3.8 resonator R433 resonator")
 	(property "Reference" "REF**"
-		(at 0 -2.85 0)
+		(at 0 -2.7 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Resonator_YXC_F11_11.3x3.8mm_3Pin_P2.54mm"
-		(at 0 2.85 0)
+		(at 0 2.7 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -5.65 -0.95)
-			(xy -4.7 -1.9)
-			(xy 5.65 -1.9)
-			(xy 5.65 1.9)
-			(xy -5.65 1.9)
+			(xy -4.18 -0.875)
+			(xy -3.305 -1.75)
+			(xy 4.18 -1.75)
+			(xy 4.18 1.75)
+			(xy -4.18 1.75)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -5.76 -2.01)
-		(end 5.76 -2.01)
+		(start -4.29 -1.86)
+		(end 4.29 -1.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.76 -2.01)
-		(end 5.76 2.01)
+		(start 4.29 -1.86)
+		(end 4.29 1.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.76 2.01)
-		(end 5.76 2.01)
+		(start -4.29 1.86)
+		(end 4.29 1.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.76 -2.01)
-		(end -5.76 2.01)
+		(start -4.29 -1.86)
+		(end -4.29 1.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.14 -2.06)
-			(xy -2.38 -1.73)
-			(xy -1.9 -1.73)
+			(xy -4.64 1.06)
+			(xy -4.88 1.39)
+			(xy -4.4 1.39)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.9 -2.15)
-			(xy 5.9 -2.15)
-			(xy 5.9 2.15)
-			(xy -5.9 2.15)
+			(xy -4.43 -2)
+			(xy 4.43 -2)
+			(xy 4.43 2)
+			(xy -4.43 2)
 		)
 		(stroke
 			(width 0.05)

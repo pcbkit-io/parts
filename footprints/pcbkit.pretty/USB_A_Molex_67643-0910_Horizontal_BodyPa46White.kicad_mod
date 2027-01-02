@@ -6,7 +6,7 @@
 	(descr "USB_A_Molex_67643-0910_Horizontal_BodyPa46White. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "67643-0910 Molex right angle USB A USB-A 13.14 mm stake span")
 	(property "Reference" "REF**"
-		(at 0 -1.78 0)
+		(at 0 -3.22 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_A_Molex_67643-0910_Horizontal_BodyPa46White"
-		(at 0 14.83 0)
+		(at 0 13.94 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -7.2 0.48)
-			(xy -6.2 -0.52)
-			(xy 7.2 -0.52)
-			(xy 7.2 13.88)
-			(xy -7.2 13.88)
+			(xy -7.2 -1.27)
+			(xy -6.2 -2.27)
+			(xy 7.2 -2.27)
+			(xy 7.2 12.99)
+			(xy -7.2 12.99)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 6.68 0)
+		(at 0 5.36 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -7.31 -0.63)
-		(end -4.585 -0.63)
+		(start -7.31 -2.38)
+		(end 7.31 -2.38)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,34 +61,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.415 -0.63)
-		(end -2.085 -0.63)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 2.085 -0.63)
-		(end 2.415 -0.63)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 4.585 -0.63)
-		(end 7.31 -0.63)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 7.31 -0.63)
+		(start 7.31 -2.38)
 		(end 7.31 0.8)
 		(stroke
 			(width 0.12)
@@ -98,7 +71,7 @@
 	)
 	(fp_line
 		(start 7.31 4.62)
-		(end 7.31 13.99)
+		(end 7.31 13.1)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.31 13.99)
-		(end 7.31 13.99)
+		(start -7.31 13.1)
+		(end 7.31 13.1)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -115,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.31 -0.63)
+		(start -7.31 -2.38)
 		(end -7.31 0.8)
 		(stroke
 			(width 0.12)
@@ -125,7 +98,7 @@
 	)
 	(fp_line
 		(start -7.31 4.62)
-		(end -7.31 13.99)
+		(end -7.31 13.1)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -134,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.825 -0.58)
-			(xy -5.065 -0.91)
-			(xy -4.585 -0.91)
+			(xy -3.0875 -2.33)
+			(xy -3.3275 -2.66)
+			(xy -2.8475 -2.66)
 		)
 		(stroke
 			(width 0.12)
@@ -148,11 +121,15 @@
 	(fp_poly
 		(pts
 			(xy -8.47 -1.08)
+			(xy -7.45 -1.08)
+			(xy -7.45 -2.52)
+			(xy 7.45 -2.52)
+			(xy 7.45 -1.08)
 			(xy 8.47 -1.08)
 			(xy 8.47 4.61)
 			(xy 7.45 4.61)
-			(xy 7.45 14.13)
-			(xy -7.45 14.13)
+			(xy 7.45 13.24)
+			(xy -7.45 13.24)
 			(xy -7.45 4.61)
 			(xy -8.47 4.61)
 		)

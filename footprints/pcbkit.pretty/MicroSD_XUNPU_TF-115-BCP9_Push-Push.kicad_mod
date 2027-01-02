@@ -29,8 +29,10 @@
 	(fp_poly
 		(pts
 			(xy -5.225 0.32)
-			(xy 8.525 0.32)
-			(xy 9.525 1.32)
+			(xy 3.9 0.32)
+			(xy 4.4 0.82)
+			(xy 4.9 0.32)
+			(xy 9.525 0.32)
 			(xy 9.525 14.82)
 			(xy -5.225 14.82)
 		)
@@ -53,7 +55,7 @@
 	)
 	(fp_line
 		(start 5.01 0.21)
-		(end 8.09 0.21)
+		(end 7.94 0.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -121,8 +123,8 @@
 	(fp_poly
 		(pts
 			(xy -6.45 -1.05)
-			(xy 10.9 -1.05)
-			(xy 10.9 12)
+			(xy 10.75 -1.05)
+			(xy 10.75 12)
 			(xy 9.78 12)
 			(xy 9.78 15.07)
 			(xy -5.48 15.07)
@@ -187,7 +189,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "SH" smd rect
-		(at 9.15 1)
+		(at 9 1)
 		(size 1.6 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
@@ -197,7 +199,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "SH" smd rect
-		(at 10.05 10.65)
+		(at 9.9 10.65)
 		(size 1.2 2.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

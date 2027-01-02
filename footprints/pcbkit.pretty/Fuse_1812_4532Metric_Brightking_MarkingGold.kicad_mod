@@ -6,7 +6,7 @@
 	(descr "Fuse_1812_4532Metric_Brightking_MarkingGold. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "1812 4532 metric PTC 1812 polyfuse 1812")
 	(property "Reference" "REF**"
-		(at 0 -2.68 0)
+		(at 0 -2.57 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Fuse_1812_4532Metric_Brightking_MarkingGold"
-		(at 0 2.68 0)
+		(at 0 2.57 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -0.94 -1.73)
-		(end 0.94 -1.73)
+		(start -1.465 -1.73)
+		(end 1.465 -1.73)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.94 1.73)
-		(end 0.94 1.73)
+		(start -1.465 1.73)
+		(end 1.465 1.73)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,10 +70,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.98 -1.98)
-			(xy 2.98 -1.98)
-			(xy 2.98 1.98)
-			(xy -2.98 1.98)
+			(xy -3.76 -1.83)
+			(xy -2.53 -1.83)
+			(xy -2.53 -1.87)
+			(xy 2.53 -1.87)
+			(xy 2.53 -1.83)
+			(xy 3.76 -1.83)
+			(xy 3.76 1.83)
+			(xy 2.53 1.83)
+			(xy 2.53 1.87)
+			(xy -2.53 1.87)
+			(xy -2.53 1.83)
+			(xy -3.76 1.83)
 		)
 		(stroke
 			(width 0.05)
@@ -83,16 +91,16 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd roundrect
-		(at -1.9625 0)
-		(size 1.525 3.45)
+		(at -2.615 0)
+		(size 1.78 3.15)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.163934)
+		(roundrect_rratio 0.140449)
 	)
 	(pad "2" smd roundrect
-		(at 1.9625 0)
-		(size 1.525 3.45)
+		(at 2.615 0)
+		(size 1.78 3.15)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.163934)
+		(roundrect_rratio 0.140449)
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Fuse_1812_4532Metric_Brightking_MarkingGold.stpZ"
 		(offset

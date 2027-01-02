@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Connector_Battery_atom_ba20004_a290202"
-		(at 0 3.43 0)
+		(at 0 3.48 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -71,6 +71,42 @@
 	)
 	(fp_line
 		(start -4.81 2.585)
+		(end -3.81 2.585)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.19 2.585)
+		(end -1.81 2.585)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.19 2.585)
+		(end 0.19 2.585)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.81 2.585)
+		(end 2.19 2.585)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.81 2.585)
 		(end 4.81 2.585)
 		(stroke
 			(width 0.12)
@@ -105,6 +141,10 @@
 			(xy -4.95 -2.73)
 			(xy 4.95 -2.73)
 			(xy 4.95 2.73)
+			(xy 3.8 2.73)
+			(xy 3.8 2.78)
+			(xy -3.8 2.78)
+			(xy -3.8 2.73)
 			(xy -4.95 2.73)
 		)
 		(stroke
@@ -115,33 +155,33 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at -3 0.5)
+		(at -3 0.7)
 		(size 1.1 3.65)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at -1 0.5)
+		(at -1 0.7)
 		(size 1.1 3.65)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
-		(at 1 0.5)
+		(at 1 0.7)
 		(size 1.1 3.65)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at 3 0.5)
+		(at 3 0.7)
 		(size 1.1 3.65)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "" np_thru_hole circle
-		(at -3 -1.725)
+		(at -3 -1.875)
 		(size 0.7 0.7)
 		(drill 0.7)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at 3 -1.725)
+		(at 3 -1.875)
 		(size 0.7 0.7)
 		(drill 0.7)
 		(layers "*.Cu" "*.Mask")

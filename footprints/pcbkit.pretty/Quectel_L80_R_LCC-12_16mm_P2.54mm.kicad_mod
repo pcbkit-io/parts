@@ -6,7 +6,7 @@
 	(descr "Quectel_L80_R_LCC-12_16mm_P2.54mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "L80RE-M37 castellated module Quectel 16 mm patch LCC12")
 	(property "Reference" "REF**"
-		(at 0 -8.95 0)
+		(at 0 -9.45 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Quectel_L80_R_LCC-12_16mm_P2.54mm"
-		(at 0 8.95 0)
+		(at 0 8.45 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -8 -7)
-			(xy -7 -8)
-			(xy 8 -8)
-			(xy 8 8)
-			(xy -8 8)
+			(xy -8 -7.5)
+			(xy -7 -8.5)
+			(xy 8 -8.5)
+			(xy 8 7.5)
+			(xy -8 7.5)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -0.5 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -8.11 -8.11)
-		(end 8.11 -8.11)
+		(start -8.11 -8.61)
+		(end 8.11 -8.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,7 +61,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.11 -8.11)
+		(start 8.11 -8.61)
 		(end 8.11 -7.11)
 		(stroke
 			(width 0.12)
@@ -116,7 +116,7 @@
 	)
 	(fp_line
 		(start 8.11 7.11)
-		(end 8.11 8.11)
+		(end 8.11 7.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -124,8 +124,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.11 8.11)
-		(end 8.11 8.11)
+		(start -8.11 7.61)
+		(end 8.11 7.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -133,7 +133,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.11 -8.11)
+		(start -8.11 -8.61)
 		(end -8.11 -7.11)
 		(stroke
 			(width 0.12)
@@ -188,7 +188,7 @@
 	)
 	(fp_line
 		(start -8.11 7.11)
-		(end -8.11 8.11)
+		(end -8.11 7.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -197,9 +197,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -7.125 -8.06)
-			(xy -7.365 -8.39)
-			(xy -6.885 -8.39)
+			(xy -7.125 -8.56)
+			(xy -7.365 -8.89)
+			(xy -6.885 -8.89)
 		)
 		(stroke
 			(width 0.12)
@@ -212,14 +212,14 @@
 		(pts
 			(xy -9.25 -7.1)
 			(xy -8.25 -7.1)
-			(xy -8.25 -8.25)
-			(xy 8.25 -8.25)
+			(xy -8.25 -8.75)
+			(xy 8.25 -8.75)
 			(xy 8.25 -7.1)
 			(xy 9.25 -7.1)
 			(xy 9.25 7.1)
 			(xy 8.25 7.1)
-			(xy 8.25 8.25)
-			(xy -8.25 8.25)
+			(xy 8.25 7.75)
+			(xy -8.25 7.75)
 			(xy -8.25 7.1)
 			(xy -9.25 7.1)
 		)

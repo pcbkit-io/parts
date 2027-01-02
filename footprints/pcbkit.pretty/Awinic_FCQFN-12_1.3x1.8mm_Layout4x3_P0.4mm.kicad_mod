@@ -52,25 +52,7 @@
 		)
 	)
 	(fp_line
-		(start -1.01 -0.76)
-		(end 1.01 -0.76)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
 		(start 1.01 -0.76)
-		(end 1.01 0.76)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -1.01 0.76)
 		(end 1.01 0.76)
 		(stroke
 			(width 0.12)
@@ -89,9 +71,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.2 -0.71)
-			(xy -1.44 -1.04)
-			(xy -0.96 -1.04)
+			(xy -1.215 -0.71)
+			(xy -1.455 -1.04)
+			(xy -0.975 -1.04)
 		)
 		(stroke
 			(width 0.12)
@@ -116,62 +98,62 @@
 	)
 	(pad "A1" smd circle
 		(at -0.6 -0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A2" smd circle
 		(at -0.2 -0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A3" smd circle
 		(at 0.2 -0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A4" smd circle
 		(at 0.6 -0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B1" smd circle
 		(at -0.6 0)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B2" smd circle
 		(at -0.2 0)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B3" smd circle
 		(at 0.2 0)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B4" smd circle
 		(at 0.6 0)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "C1" smd circle
 		(at -0.6 0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "C2" smd circle
 		(at -0.2 0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "C3" smd circle
 		(at 0.2 0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "C4" smd circle
 		(at 0.6 0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Awinic_FCQFN-12_1.3x1.8mm_Layout4x3_P0.4mm.stpZ"

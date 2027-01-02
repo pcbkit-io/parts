@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start 2.883848 2.883848)
-		(end 3.183848 2.883848)
+		(start 2.783848 2.633848)
+		(end 3.083848 2.633848)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.183848 2.883848)
-		(end 3.583848 2.483848)
+		(start 3.083848 2.633848)
+		(end 3.483848 2.233848)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.583848 2.483848)
-		(end 3.583848 2.183848)
+		(start 3.483848 2.233848)
+		(end 3.483848 1.933848)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.44 -2.61)
-		(end 1.44 -2.61)
+		(start -2.61 -2.61)
+		(end 2.61 -2.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.61 -1.14)
-		(end 2.61 1.14)
+		(start 2.61 -0.79)
+		(end 2.61 0.79)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.44 2.61)
-		(end 1.44 2.61)
+		(start -2.61 2.61)
+		(end 1.79 2.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,8 +106,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.61 -1.14)
-		(end -2.61 1.14)
+		(start -2.61 -0.79)
+		(end -2.61 0.79)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,10 +116,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.45 -2.75)
-			(xy 3.45 -2.75)
-			(xy 3.45 2.75)
-			(xy -3.45 2.75)
+			(xy -3.45 -2.4)
+			(xy -2.75 -2.4)
+			(xy -2.75 -2.75)
+			(xy 2.75 -2.75)
+			(xy 2.75 -2.4)
+			(xy 3.45 -2.4)
+			(xy 3.45 2.4)
+			(xy 2.75 2.4)
+			(xy 2.75 2.75)
+			(xy -2.75 2.75)
+			(xy -2.75 2.4)
+			(xy -3.45 2.4)
 		)
 		(stroke
 			(width 0.05)
@@ -129,22 +137,22 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at -2.45 -1.95)
+		(at -2.45 -1.6)
 		(size 1.5 1.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at -2.45 1.95)
+		(at -2.45 1.6)
 		(size 1.5 1.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
-		(at 2.45 1.95)
+		(at 2.45 1.6)
 		(size 1.5 1.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at 2.45 -1.95)
+		(at 2.45 -1.6)
 		(size 1.5 1.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

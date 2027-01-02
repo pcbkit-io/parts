@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "ShouHan_12502_6PWTDK_1x06-1MP_P1.25mm_Horizontal"
-		(at 0 6.3 0)
+		(at 0 5.35 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -5.375 1.55)
-			(xy -4.375 0.55)
-			(xy 5.375 0.55)
-			(xy 5.375 5.35)
-			(xy -5.375 5.35)
+			(xy -5.375 1.26)
+			(xy -4.375 0.26)
+			(xy 5.375 0.26)
+			(xy 5.375 4.31)
+			(xy -5.375 4.31)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.95 0)
+		(at 0 2.285 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -5.485 0.44)
-		(end -3.735 0.44)
+		(start -5.485 0.15)
+		(end -3.735 0.15)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.735 0.44)
-		(end 5.485 0.44)
+		(start 3.735 0.15)
+		(end 5.485 0.15)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +70,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.485 0.44)
+		(start 5.485 0.15)
 		(end 5.485 1.64)
 		(stroke
 			(width 0.12)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.485 4.66)
-		(end 5.485 5.46)
+		(start -4.165 4.42)
+		(end 4.165 4.42)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,26 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.485 5.46)
-		(end 5.485 5.46)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -5.485 0.44)
+		(start -5.485 0.15)
 		(end -5.485 1.64)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -5.485 4.66)
-		(end -5.485 5.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,9 +98,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.975 0.49)
-			(xy -4.215 0.16)
-			(xy -3.735 0.16)
+			(xy -3.975 0.2)
+			(xy -4.215 -0.13)
+			(xy -3.735 -0.13)
 		)
 		(stroke
 			(width 0.12)
@@ -132,10 +114,6 @@
 			(xy -5.68 -1.15)
 			(xy 5.68 -1.15)
 			(xy 5.68 4.65)
-			(xy 5.63 4.65)
-			(xy 5.63 5.6)
-			(xy -5.63 5.6)
-			(xy -5.63 4.65)
 			(xy -5.68 4.65)
 		)
 		(stroke

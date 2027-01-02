@@ -6,7 +6,7 @@
 	(descr "TE FASTON 187 63823-1 vertical PCB tab. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -1.94 0)
+		(at 0 -2.35 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "TE FASTON 187 63823-1 vertical PCB tab"
-		(at 0 1.94 0)
+		(at 0 2.35 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -4.915 -0.57)
-			(xy 4.915 -0.57)
-			(xy 4.915 0.57)
-			(xy -4.915 0.57)
+			(xy -3.96 -1.395)
+			(xy 3.96 -1.395)
+			(xy 3.96 1.395)
+			(xy -3.96 1.395)
 		)
 		(stroke
 			(width 0.1)
@@ -45,14 +45,14 @@
 		(layer "F.Fab")
 		(effects
 			(font
-				(size 0.684 0.684)
-				(thickness 0.1026)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
 	(fp_line
-		(start -5.025 -0.68)
-		(end -3.785 -0.68)
+		(start -4.07 -1.505)
+		(end 4.07 -1.505)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.295 -0.68)
-		(end 1.295 -0.68)
+		(start 4.07 -1.505)
+		(end 4.07 1.505)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.785 -0.68)
-		(end 5.025 -0.68)
+		(start -4.07 1.505)
+		(end 4.07 1.505)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,44 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.025 -0.68)
-		(end 5.025 0.68)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -5.025 0.68)
-		(end -3.785 0.68)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -1.295 0.68)
-		(end 1.295 0.68)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 3.785 0.68)
-		(end 5.025 0.68)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -5.025 -0.68)
-		(end -5.025 0.68)
+		(start -4.07 -1.505)
+		(end -4.07 1.505)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -124,18 +88,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.17 -0.82)
-			(xy -3.78 -0.82)
-			(xy -3.78 -1.24)
-			(xy 3.78 -1.24)
-			(xy 3.78 -0.82)
-			(xy 5.17 -0.82)
-			(xy 5.17 0.82)
-			(xy 3.78 0.82)
-			(xy 3.78 1.24)
-			(xy -3.78 1.24)
-			(xy -3.78 0.82)
-			(xy -5.17 0.82)
+			(xy -4.21 -1.65)
+			(xy 4.21 -1.65)
+			(xy 4.21 1.65)
+			(xy -4.21 1.65)
 		)
 		(stroke
 			(width 0.05)

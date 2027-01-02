@@ -6,7 +6,7 @@
 	(descr "PinSocket_2x18_P2.54mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "2x18 pin socket 2x18 female header")
 	(property "Reference" "REF**"
-		(at 0 -23.81 0)
+		(at 0 -24.07 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_2x18_P2.54mm_Vertical"
-		(at 0 23.81 0)
+		(at 0 24.07 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -2.54 -22.86)
-			(xy 1.54 -22.86)
-			(xy 2.54 -21.86)
-			(xy 2.54 22.86)
-			(xy -2.54 22.86)
+			(xy -2.54 -23.114)
+			(xy 1.54 -23.114)
+			(xy 2.54 -22.114)
+			(xy 2.54 23.114)
+			(xy -2.54 23.114)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -2.65 -22.97)
-		(end 2.65 -22.97)
+		(start -2.65 -23.224)
+		(end 2.65 -23.224)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.65 -22.97)
-		(end 2.65 22.97)
+		(start 2.65 -23.224)
+		(end 2.65 23.224)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.65 22.97)
-		(end 2.65 22.97)
+		(start -2.65 23.224)
+		(end 2.65 23.224)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.65 -22.97)
-		(end -2.65 22.97)
+		(start -2.65 -23.224)
+		(end -2.65 23.224)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.845 -22.92)
-			(xy 0.605 -23.25)
-			(xy 1.085 -23.25)
+			(xy 0.845 -23.174)
+			(xy 0.605 -23.504)
+			(xy 1.085 -23.504)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.79 -23.11)
-			(xy 2.79 -23.11)
-			(xy 2.79 23.11)
-			(xy -2.79 23.11)
+			(xy -2.79 -23.37)
+			(xy 2.79 -23.37)
+			(xy 2.79 23.37)
+			(xy -2.79 23.37)
 		)
 		(stroke
 			(width 0.05)

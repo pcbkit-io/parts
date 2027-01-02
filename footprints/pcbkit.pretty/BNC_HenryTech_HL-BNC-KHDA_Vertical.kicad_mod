@@ -28,11 +28,13 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -6 -5)
-			(xy -5 -6)
+			(xy -6 -6)
 			(xy 6 -6)
 			(xy 6 6)
 			(xy -6 6)
+			(xy -6 0.5)
+			(xy -5.5 0)
+			(xy -6 -0.5)
 		)
 		(stroke
 			(width 0.1)
@@ -89,9 +91,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.6 -6.16)
-			(xy -0.84 -5.83)
-			(xy -0.36 -5.83)
+			(xy -1.46 0)
+			(xy -1.79 -0.24)
+			(xy -1.79 0.24)
 		)
 		(stroke
 			(width 0.12)

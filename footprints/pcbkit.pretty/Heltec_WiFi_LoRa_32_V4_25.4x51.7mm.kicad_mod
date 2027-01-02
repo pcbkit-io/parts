@@ -330,13 +330,13 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
-	(pad "38" thru_hole circle
+	(pad "37" thru_hole circle
 		(at 23.304 -3.302)
 		(size 1.65 1.65)
 		(drill 0.9)
 		(layers "*.Cu" "*.Mask")
 	)
-	(pad "37" thru_hole circle
+	(pad "38" thru_hole circle
 		(at 23.304 -5.842)
 		(size 1.65 1.65)
 		(drill 0.9)

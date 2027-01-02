@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "HCTL_HC-1.25-5PWT_1x05-1MP_P1.25mm_Horizontal"
-		(at 0 4.78 0)
+		(at 0 5.61 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -4.4 0.4)
-			(xy -3.4 -0.6)
-			(xy 4.4 -0.6)
-			(xy 4.4 3.7)
-			(xy -4.4 3.7)
+			(xy -4.1 1.37)
+			(xy -3.1 0.37)
+			(xy 4.1 0.37)
+			(xy 4.1 4.66)
+			(xy -4.1 4.66)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 1.55 0)
+		(at 0 2.515 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -4.51 -0.71)
-		(end -3.16 -0.71)
+		(start -4.21 0.26)
+		(end -3.16 0.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.16 -0.71)
-		(end 4.51 -0.71)
+		(start 3.16 0.26)
+		(end 4.21 0.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.51 -0.71)
-		(end 4.51 1.07)
+		(start 4.21 0.26)
+		(end 4.21 1.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.41 3.81)
-		(end 3.41 3.81)
+		(start 4.21 4.13)
+		(end 4.21 4.77)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,26 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.51 -0.71)
-		(end -4.51 1.07)
+		(start -4.21 4.77)
+		(end 4.21 4.77)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.21 0.26)
+		(end -4.21 1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.21 4.13)
+		(end -4.21 4.77)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +116,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.4 -0.66)
-			(xy -3.64 -0.99)
-			(xy -3.16 -0.99)
+			(xy -3.4 0.31)
+			(xy -3.64 -0.02)
+			(xy -3.16 -0.02)
 		)
 		(stroke
 			(width 0.12)
@@ -111,10 +129,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -6.27 -1.18)
-			(xy 6.27 -1.18)
-			(xy 6.27 4.08)
-			(xy -6.27 4.08)
+			(xy -6.31 -1.18)
+			(xy 6.31 -1.18)
+			(xy 6.31 4.12)
+			(xy 4.35 4.12)
+			(xy 4.35 4.91)
+			(xy -4.35 4.91)
+			(xy -4.35 4.12)
+			(xy -6.31 4.12)
 		)
 		(stroke
 			(width 0.05)
@@ -154,13 +176,13 @@
 		(roundrect_rratio 0.25)
 	)
 	(pad "MP" smd roundrect
-		(at -4.845 2.58)
+		(at -4.88 2.62)
 		(size 2.35 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.1)
 	)
 	(pad "MP" smd roundrect
-		(at 4.845 2.58)
+		(at 4.88 2.62)
 		(size 2.35 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.1)

@@ -6,7 +6,7 @@
 	(descr "TE_AMP_CT_292161-2_1x02_P2.00mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -2.55 0)
+		(at 0 -2.95 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "TE_AMP_CT_292161-2_1x02_P2.00mm_Vertical"
-		(at 0 2.95 0)
+		(at 0 2.55 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.9 -1.6)
-			(xy 3.9 -1.6)
-			(xy 3.9 2)
-			(xy -1.9 2)
+			(xy -2.2 -2)
+			(xy 3.6 -2)
+			(xy 3.6 1.6)
+			(xy -2.2 1.6)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 1 0.2 0)
+		(at 0.7 -0.2 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -2.01 -1.71)
-		(end 4.01 -1.71)
+		(start -2.31 -2.11)
+		(end 3.71 -2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.01 -1.71)
-		(end 4.01 2.11)
+		(start 3.71 -2.11)
+		(end 3.71 1.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.01 2.11)
-		(end 4.01 2.11)
+		(start -2.31 1.71)
+		(end 3.71 1.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.01 -1.71)
-		(end -2.01 2.11)
+		(start -2.31 -2.11)
+		(end -2.31 1.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,10 +88,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.15 -1.85)
-			(xy 4.15 -1.85)
-			(xy 4.15 2.25)
-			(xy -2.15 2.25)
+			(xy -2.45 -2.25)
+			(xy 3.85 -2.25)
+			(xy 3.85 1.85)
+			(xy -2.45 1.85)
 		)
 		(stroke
 			(width 0.05)

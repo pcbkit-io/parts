@@ -6,7 +6,7 @@
 	(descr "SGX_MiCS-5524_LGA-10_7x5mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "mics_5524 SGX_MiCS-5524_LGA-10_7x5mm")
 	(property "Reference" "REF**"
-		(at 0 -3.45 0)
+		(at 0 -3.95 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "SGX_MiCS-5524_LGA-10_7x5mm"
-		(at 0 3.45 0)
+		(at 0 3.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -142,10 +142,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.75 -2.75)
-			(xy 3.75 -2.75)
-			(xy 3.75 2.75)
-			(xy -3.75 2.75)
+			(xy -4.25 -3.25)
+			(xy 4.25 -3.25)
+			(xy 4.25 3.25)
+			(xy -4.25 3.25)
 		)
 		(stroke
 			(width 0.05)
@@ -155,53 +155,53 @@
 		(layer "F.CrtYd")
 	)
 	(pad "J" smd rect
-		(at -3 -1.27)
-		(size 1 0.6)
+		(at -3.25 -1.27)
+		(size 1.5 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "K" smd rect
-		(at -3 1.27)
-		(size 1 0.6)
+		(at -3.25 1.27)
+		(size 1.5 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "H" smd rect
-		(at -1.27 -2)
-		(size 0.6 1)
+		(at -1.27 -2.25)
+		(size 0.6 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A" smd rect
-		(at -1.27 2)
-		(size 0.6 1)
+		(at -1.27 2.25)
+		(size 0.6 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "G" smd rect
-		(at 0 -2)
-		(size 0.6 1)
+		(at 0 -2.25)
+		(size 0.6 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B" smd rect
-		(at 0 2)
-		(size 0.6 1)
+		(at 0 2.25)
+		(size 0.6 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "F" smd rect
-		(at 1.27 -2)
-		(size 0.6 1)
+		(at 1.27 -2.25)
+		(size 0.6 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "C" smd rect
-		(at 1.27 2)
-		(size 0.6 1)
+		(at 1.27 2.25)
+		(size 0.6 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "E" smd rect
-		(at 3 -1.27)
-		(size 1 0.6)
+		(at 3.25 -1.27)
+		(size 1.5 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "D" smd rect
-		(at 3 1.27)
-		(size 1 0.6)
+		(at 3.25 1.27)
+		(size 1.5 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SGX_MiCS-5524_LGA-10_7x5mm.stpZ"

@@ -100,13 +100,13 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at 4.47 0)
-		(size 2 2)
+		(at 4.27 0)
+		(size 2.4 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at -4.47 0)
-		(size 2 2)
+		(at -4.27 0)
+		(size 2.4 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Buzzer_Huaneng_MLT-9650B_9.6x9.6mm_SMD.stpZ"

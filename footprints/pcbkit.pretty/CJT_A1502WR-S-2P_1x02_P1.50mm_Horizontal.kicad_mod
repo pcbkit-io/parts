@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "CJT_A1502WR-S-2P_1x02_P1.50mm_Horizontal"
-		(at 0 6.65 0)
+		(at 0 5.7 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -2.15 1.25)
-			(xy 2.15 1.25)
-			(xy 2.15 5.7)
-			(xy -2.15 5.7)
+			(xy -2.15 -1)
+			(xy 2.15 -1)
+			(xy 2.15 4.75)
+			(xy -2.15 4.75)
 		)
 		(stroke
 			(width 0.1)
@@ -41,18 +41,18 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 3.475 90)
+		(at 0 1.875 90)
 		(layer "F.Fab")
 		(effects
 			(font
-				(size 0.741667 0.741667)
-				(thickness 0.11125)
+				(size 0.958333 0.958333)
+				(thickness 0.14375)
 			)
 		)
 	)
 	(fp_line
-		(start -2.26 1.14)
-		(end -1.435 1.14)
+		(start -2.26 -1.11)
+		(end -1.435 -1.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.435 1.14)
-		(end 2.26 1.14)
+		(start 1.435 -1.11)
+		(end 2.26 -1.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.26 1.14)
-		(end 2.26 5.81)
+		(start 2.26 -1.11)
+		(end 2.26 4.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.26 5.81)
-		(end 2.26 5.81)
+		(start -2.26 4.86)
+		(end 2.26 4.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -87,8 +87,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.26 1.14)
-		(end -2.26 5.81)
+		(start -2.26 -1.11)
+		(end -2.26 4.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,14 +97,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.4 1)
-			(xy -1.43 1)
+			(xy -2.4 -1.25)
+			(xy -1.43 -1.25)
 			(xy -1.43 -3.75)
 			(xy 1.43 -3.75)
-			(xy 1.43 1)
-			(xy 2.4 1)
-			(xy 2.4 5.95)
-			(xy -2.4 5.95)
+			(xy 1.43 -1.25)
+			(xy 2.4 -1.25)
+			(xy 2.4 5)
+			(xy -2.4 5)
 		)
 		(stroke
 			(width 0.05)

@@ -90,17 +90,15 @@
 		(fill no)
 		(layer "F.CrtYd")
 	)
-	(pad "1" smd roundrect
+	(pad "1" smd rect
 		(at -1.25 0)
 		(size 1 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "2" smd roundrect
+	(pad "2" smd rect
 		(at 1.25 0)
 		(size 1 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/L_1008_2520Metric_TDK_NLV25.stpZ"
 		(offset

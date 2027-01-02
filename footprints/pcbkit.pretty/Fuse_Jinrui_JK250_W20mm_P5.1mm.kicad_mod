@@ -6,7 +6,7 @@
 	(descr "Fuse_Jinrui_JK250_W20mm_P5.1mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -3 0)
+		(at 0 -3.45 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Fuse_Jinrui_JK250_W20mm_P5.1mm"
-		(at 0 3 0)
+		(at 0 3.45 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,6 +52,15 @@
 	)
 	(fp_line
 		(start -10.11 -2.16)
+		(end -3.81 -2.16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.29 -2.16)
 		(end 10.11 -2.16)
 		(stroke
 			(width 0.12)
@@ -70,6 +79,15 @@
 	)
 	(fp_line
 		(start -10.11 2.16)
+		(end 1.29 2.16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.81 2.16)
 		(end 10.11 2.16)
 		(stroke
 			(width 0.12)
@@ -89,8 +107,16 @@
 	(fp_poly
 		(pts
 			(xy -10.25 -2.3)
+			(xy -3.8 -2.3)
+			(xy -3.8 -2.75)
+			(xy 3.8 -2.75)
+			(xy 3.8 -2.3)
 			(xy 10.25 -2.3)
 			(xy 10.25 2.3)
+			(xy 3.8 2.3)
+			(xy 3.8 2.75)
+			(xy -3.8 2.75)
+			(xy -3.8 2.3)
 			(xy -10.25 2.3)
 		)
 		(stroke
@@ -101,13 +127,13 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" thru_hole circle
-		(at -2.55 0)
+		(at -2.55 -1.5)
 		(size 2 2)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "2" thru_hole circle
-		(at 2.55 0)
+		(at 2.55 1.5)
 		(size 2 2)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")

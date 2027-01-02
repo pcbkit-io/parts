@@ -61,26 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.71 -0.14)
-		(end 1.71 0.14)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
 		(start -0.54 1.36)
 		(end 0.54 1.36)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -1.71 -0.14)
-		(end -1.71 0.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -115,23 +97,23 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at -1.5 -1.075)
-		(size 1.4 1.35)
+		(at -1.5 -1.025)
+		(size 1.4 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at 1.5 -1.075)
-		(size 1.4 1.35)
+		(at 1.5 -1.025)
+		(size 1.4 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at -1.5 1.075)
-		(size 1.4 1.35)
+		(at -1.5 1.025)
+		(size 1.4 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
-		(at 1.5 1.075)
-		(size 1.4 1.35)
+		(at 1.5 1.025)
+		(size 1.4 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/CMC_TAI_TECH_WCM3225_3.2x2.5mm.stpZ"

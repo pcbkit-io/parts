@@ -6,7 +6,7 @@
 	(descr "LED_Kingbright_APFA3010_RightAngle. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -1.7 0)
+		(at 0 -2.2 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -1.5 -0.375)
-			(xy -1.125 -0.75)
-			(xy 1.5 -0.75)
-			(xy 1.5 0.75)
-			(xy -1.5 0.75)
+			(xy -1.5 -1.25)
+			(xy 1.5 -1.25)
+			(xy 1.5 0.26)
+			(xy -1.1225 0.26)
+			(xy -1.5 -0.1175)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -0.495 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.61 -0.86)
-		(end 1.61 -0.86)
+		(start -1.61 -1.36)
+		(end 1.61 -1.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.61 0.86)
-		(end -0.86 0.86)
+		(start 1.61 -1.36)
+		(end 1.61 -0.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 0.86 0.86)
-		(end 1.61 0.86)
+		(start -1.61 -1.36)
+		(end -1.61 -0.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -80,9 +80,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.5 -0.91)
-			(xy -2.74 -0.58)
-			(xy -2.26 -0.58)
+			(xy -2.5 0.32)
+			(xy -2.74 0.65)
+			(xy -2.26 0.65)
 		)
 		(stroke
 			(width 0.12)
@@ -95,8 +95,8 @@
 		(pts
 			(xy -2.25 -0.7)
 			(xy -1.75 -0.7)
-			(xy -1.75 -1)
-			(xy 1.75 -1)
+			(xy -1.75 -1.5)
+			(xy 1.75 -1.5)
 			(xy 1.75 -0.7)
 			(xy 2.25 -0.7)
 			(xy 2.25 1.1)

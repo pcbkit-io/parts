@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "JST_XHP-8_1x08_P2.50mm_Plug"
-		(at 0 8.45 0)
+		(at 0 8.7 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,12 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -11.15 0)
-			(xy 11.15 0)
-			(xy 11.15 7.5)
-			(xy -11.15 7.5)
+			(xy -11.15 6.9)
+			(xy -10.35 0)
+			(xy 10.35 0)
+			(xy 11.15 6.9)
+			(xy 11.15 7.75)
+			(xy -11.15 7.75)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +43,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 3.75 0)
+		(at 0 3.875 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +53,8 @@
 		)
 	)
 	(fp_line
-		(start -11.26 -0.11)
-		(end 11.26 -0.11)
+		(start 11.26 7.86)
+		(end -11.26 7.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +62,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.26 -0.11)
-		(end 11.26 7.61)
+		(start -11.26 7.86)
+		(end -11.26 6.893644)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +71,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.26 7.61)
-		(end 11.26 7.61)
+		(start -11.26 6.893644)
+		(end -10.447983 -0.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +80,26 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.26 -0.11)
-		(end -11.26 7.61)
+		(start -10.447983 -0.11)
+		(end 10.447983 -0.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.447983 -0.11)
+		(end 11.26 6.893644)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 11.26 6.893644)
+		(end 11.26 7.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,10 +108,12 @@
 	)
 	(fp_poly
 		(pts
-			(xy -11.4 -0.25)
-			(xy 11.4 -0.25)
-			(xy 11.4 7.75)
-			(xy -11.4 7.75)
+			(xy 11.4 6.885556)
+			(xy 11.4 8)
+			(xy -11.4 8)
+			(xy -11.4 6.885556)
+			(xy -10.572689 -0.25)
+			(xy 10.572689 -0.25)
 		)
 		(stroke
 			(width 0.05)

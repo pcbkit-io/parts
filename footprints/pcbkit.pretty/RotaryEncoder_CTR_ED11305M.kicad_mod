@@ -79,7 +79,7 @@
 	)
 	(fp_line
 		(start 5.96 -6.11)
-		(end 5.96 -2.06)
+		(end 5.96 -2.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -87,7 +87,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.96 2.06)
+		(start 5.96 2.16)
 		(end 5.96 6.11)
 		(stroke
 			(width 0.12)
@@ -106,7 +106,7 @@
 	)
 	(fp_line
 		(start -5.96 -6.11)
-		(end -5.96 -2.06)
+		(end -5.96 -2.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -114,7 +114,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.96 2.06)
+		(start -5.96 2.16)
 		(end -5.96 6.11)
 		(stroke
 			(width 0.12)
@@ -168,14 +168,14 @@
 	)
 	(pad "MP" thru_hole oval
 		(at -5.55 0)
-		(size 2.55 3.6)
-		(drill oval 1.8 2.1)
+		(size 2.55 3.8)
+		(drill oval 1.8 2.3)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "MP" thru_hole oval
 		(at 5.55 0)
-		(size 2.55 3.6)
-		(drill oval 1.8 2.1)
+		(size 2.55 3.8)
+		(drill oval 1.8 2.3)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/RotaryEncoder_CTR_ED11305M.stpZ"

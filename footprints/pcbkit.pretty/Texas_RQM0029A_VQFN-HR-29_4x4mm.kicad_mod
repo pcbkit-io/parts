@@ -210,18 +210,18 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "17" smd rect
-		(at 1.9 1.2)
-		(size 0.6 0.2)
+		(at 1.85 1.2)
+		(size 0.7 0.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "18" smd rect
-		(at 1.9 0.8)
-		(size 0.6 0.2)
+		(at 1.875 0.8)
+		(size 0.65 0.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "19" smd rect
-		(at 1.9 0.4)
-		(size 0.6 0.2)
+		(at 1.86 0.4)
+		(size 0.68 0.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "20" smd rect
@@ -275,8 +275,8 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "29" smd rect
-		(at -0.9 -1.7)
-		(size 0.2 1)
+		(at -0.9 -1.725)
+		(size 0.2 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Texas_RQM0029A_VQFN-HR-29_4x4mm.stpZ"

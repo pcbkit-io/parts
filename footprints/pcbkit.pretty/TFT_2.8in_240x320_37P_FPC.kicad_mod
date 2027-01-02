@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "TFT_2.8in_240x320_37P_FPC"
-		(at 0 77.15 0)
+		(at 0 98.57 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -25 7)
-			(xy 24 7)
-			(xy 25 8)
-			(xy 25 76.2)
-			(xy -25 76.2)
+			(xy -25 28.42)
+			(xy 24 28.42)
+			(xy 25 29.42)
+			(xy 25 97.62)
+			(xy -25 97.62)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 41.6 90)
+		(at 0 63.02 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -25.11 6.89)
-		(end 25.11 6.89)
+		(start -25.11 28.31)
+		(end 25.11 28.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 25.11 6.89)
-		(end 25.11 76.31)
+		(start 25.11 28.31)
+		(end 25.11 97.73)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -25.11 76.31)
-		(end 25.11 76.31)
+		(start -25.11 97.73)
+		(end 25.11 97.73)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -25.11 6.89)
-		(end -25.11 76.31)
+		(start -25.11 28.31)
+		(end -25.11 97.73)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 17.875 6.94)
-			(xy 17.635 6.61)
-			(xy 18.115 6.61)
+			(xy 18 -1.26)
+			(xy 17.76 -1.59)
+			(xy 18.24 -1.59)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -25.25 6.75)
-			(xy 25.25 6.75)
-			(xy 25.25 76.45)
-			(xy -25.25 76.45)
+			(xy -25.25 28.17)
+			(xy 25.25 28.17)
+			(xy 25.25 97.87)
+			(xy -25.25 97.87)
 		)
 		(stroke
 			(width 0.05)

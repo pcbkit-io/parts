@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start 2.51 -2.06)
-		(end 2.51 -1.215)
+		(end 2.51 -1.415)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,7 +69,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.51 0.255)
+		(start 2.51 0.055)
 		(end 2.51 2.06)
 		(stroke
 			(width 0.12)
@@ -106,7 +106,7 @@
 	)
 	(fp_line
 		(start -2.51 -2.06)
-		(end -2.51 -1.215)
+		(end -2.51 -1.415)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -114,7 +114,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.51 0.255)
+		(start -2.51 0.055)
 		(end -2.51 2.06)
 		(stroke
 			(width 0.12)
@@ -124,12 +124,12 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.25 -1.21)
-			(xy -2.65 -1.21)
+			(xy -3.25 -1.41)
+			(xy -2.65 -1.41)
 			(xy -2.65 -2.2)
 			(xy 2.65 -2.2)
-			(xy 2.65 -1.21)
-			(xy 3.25 -1.21)
+			(xy 2.65 -1.41)
+			(xy 3.25 -1.41)
 			(xy 3.25 3.55)
 			(xy -3.25 3.55)
 		)
@@ -166,12 +166,12 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at -2.6 -0.48)
+		(at -2.6 -0.68)
 		(size 0.8 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at 2.6 -0.48)
+		(at 2.6 -0.68)
 		(size 0.8 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

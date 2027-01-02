@@ -6,7 +6,7 @@
 	(descr "USB_A_Receptacle_Ckmtw_U-USBAS04P-F001. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -4.55 0)
+		(at 0 -5.75 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_A_Receptacle_Ckmtw_U-USBAS04P-F001"
-		(at 0 4.55 0)
+		(at 0 3.35 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -7.3 -2.6)
-			(xy -6.3 -3.6)
-			(xy 7.3 -3.6)
-			(xy 7.3 3.6)
-			(xy -7.3 3.6)
+			(xy -7.3 -3.8)
+			(xy -6.3 -4.8)
+			(xy 7.3 -4.8)
+			(xy 7.3 2.4)
+			(xy -7.3 2.4)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -1.2 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -7.41 -3.71)
-		(end 7.41 -3.71)
+		(start -7.41 -4.91)
+		(end 7.41 -4.91)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,7 +61,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.41 -3.71)
+		(start 7.41 -4.91)
 		(end 7.41 -1.86)
 		(stroke
 			(width 0.12)
@@ -71,7 +71,7 @@
 	)
 	(fp_line
 		(start 7.41 1.86)
-		(end 7.41 3.71)
+		(end 7.41 2.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.41 3.71)
-		(end 7.41 3.71)
+		(start -7.41 2.51)
+		(end 7.41 2.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.41 -3.71)
+		(start -7.41 -4.91)
 		(end -7.41 -1.86)
 		(stroke
 			(width 0.12)
@@ -98,7 +98,7 @@
 	)
 	(fp_line
 		(start -7.41 1.86)
-		(end -7.41 3.71)
+		(end -7.41 2.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.09 -3.66)
-			(xy -3.33 -3.99)
-			(xy -2.85 -3.99)
+			(xy -3.09 -4.86)
+			(xy -3.33 -5.19)
+			(xy -2.85 -5.19)
 		)
 		(stroke
 			(width 0.12)
@@ -122,14 +122,14 @@
 		(pts
 			(xy -8.42 -3.57)
 			(xy -7.55 -3.57)
-			(xy -7.55 -3.85)
-			(xy 7.55 -3.85)
+			(xy -7.55 -5.05)
+			(xy 7.55 -5.05)
 			(xy 7.55 -3.57)
 			(xy 8.42 -3.57)
 			(xy 8.42 1.85)
 			(xy 7.55 1.85)
-			(xy 7.55 3.85)
-			(xy -7.55 3.85)
+			(xy 7.55 2.65)
+			(xy -7.55 2.65)
 			(xy -7.55 1.85)
 			(xy -8.42 1.85)
 		)

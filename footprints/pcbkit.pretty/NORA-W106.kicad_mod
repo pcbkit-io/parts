@@ -6,7 +6,7 @@
 	(descr "NORA-W106. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "NORA-W106-10B NORA-W10 u-blox NORA-W106 NORA-W106-Footprint-1")
 	(property "Reference" "REF**"
-		(at 0 -8.65 0)
+		(at 0 -9 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "NORA-W106"
-		(at 0 8.1 0)
+		(at 0 7.2 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -5.2 -7.15)
-			(xy 5.2 -7.15)
-			(xy 5.2 6.15)
-			(xy 4.2 7.15)
-			(xy -5.2 7.15)
+			(xy -5.2 -8.05)
+			(xy 5.2 -8.05)
+			(xy 5.2 5.25)
+			(xy 4.2 6.25)
+			(xy -5.2 6.25)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 90)
+		(at 0 -0.9 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -5.31 -7.26)
-		(end -4.96 -7.26)
+		(start -5.31 -8.16)
+		(end 5.31 -8.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.74 -7.26)
-		(end 2.74 -7.26)
+		(start 5.31 -8.16)
+		(end 5.31 6.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.96 -7.26)
-		(end 5.31 -7.26)
+		(start -5.31 6.36)
+		(end 5.31 6.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,26 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.31 -7.26)
-		(end 5.31 7.26)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -5.31 7.26)
-		(end 5.31 7.26)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -5.31 -7.26)
-		(end -5.31 7.26)
+		(start -5.31 -8.16)
+		(end -5.31 6.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 4.25 7.21)
-			(xy 4.01 7.54)
-			(xy 4.49 7.54)
+			(xy 4.25 6.31)
+			(xy 4.01 6.64)
+			(xy 4.49 6.64)
 		)
 		(stroke
 			(width 0.12)
@@ -120,14 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.45 -7.4)
-			(xy -4.95 -7.4)
-			(xy -4.95 -7.95)
-			(xy 4.95 -7.95)
-			(xy 4.95 -7.4)
-			(xy 5.45 -7.4)
-			(xy 5.45 7.4)
-			(xy -5.45 7.4)
+			(xy -5.45 -8.3)
+			(xy 5.45 -8.3)
+			(xy 5.45 6.5)
+			(xy -5.45 6.5)
 		)
 		(stroke
 			(width 0.05)

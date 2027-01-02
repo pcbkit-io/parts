@@ -30,9 +30,23 @@
 		(pts
 			(xy -20 -20)
 			(xy 20 -20)
-			(xy 20 24.23)
-			(xy -19 24.23)
-			(xy -20 23.23)
+			(xy 20 20)
+			(xy 7.45 24.23)
+			(xy -3.55 24.23)
+			(xy -20 20)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -2.041345 24.23)
+			(xy -2.484264 23.733269)
+			(xy -3.041345 24.23)
 		)
 		(stroke
 			(width 0.1)
@@ -52,6 +66,42 @@
 		)
 	)
 	(fp_line
+		(start 20.11 20.079004)
+		(end 7.524814 24.320864)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.671537 24.34)
+		(end 1.212601 24.34)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.621972 24.325071)
+		(end -20.11 20.085293)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -20.11 20.085293)
+		(end -20.11 -20.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
 		(start -20.11 -20.11)
 		(end 20.11 -20.11)
 		(stroke
@@ -62,43 +112,7 @@
 	)
 	(fp_line
 		(start 20.11 -20.11)
-		(end 20.11 24.34)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -20.11 24.34)
-		(end -3.61 24.34)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 1.21 24.34)
-		(end 2.69 24.34)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 7.51 24.34)
-		(end 20.11 24.34)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -20.11 -20.11)
-		(end -20.11 24.34)
+		(end 20.11 20.079004)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -120,14 +134,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -20.25 -20.25)
-			(xy 20.25 -20.25)
-			(xy 20.25 24.48)
-			(xy 7.5 24.48)
+			(xy 20.25 20.179556)
+			(xy 7.5 24.476965)
 			(xy 7.5 24.75)
 			(xy -3.6 24.75)
-			(xy -3.6 24.48)
-			(xy -20.25 24.48)
+			(xy -3.6 24.475275)
+			(xy -20.25 20.193847)
+			(xy -20.25 -20.25)
+			(xy 20.25 -20.25)
 		)
 		(stroke
 			(width 0.05)

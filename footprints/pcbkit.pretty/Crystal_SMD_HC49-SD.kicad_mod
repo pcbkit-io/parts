@@ -6,7 +6,7 @@
 	(descr "Crystal_SMD_HC49-SD. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "HC-49S-SMD HC49S SMD HC-49SMD HC-49/S SMD crystal")
 	(property "Reference" "REF**"
-		(at 0 -3.55 0)
+		(at 0 -3.35 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Crystal_SMD_HC49-SD"
-		(at 0 3.55 0)
+		(at 0 3.35 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -6.3 -2.6)
-			(xy 6.3 -2.6)
-			(xy 6.3 2.6)
-			(xy -6.3 2.6)
+			(xy -6.3 -2.4)
+			(xy 6.3 -2.4)
+			(xy 6.3 2.4)
+			(xy -6.3 2.4)
 		)
 		(stroke
 			(width 0.1)
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -6.41 -2.71)
-		(end 6.41 -2.71)
+		(start -6.41 -2.51)
+		(end 6.41 -2.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,7 +60,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.41 -2.71)
+		(start 6.41 -2.51)
 		(end 6.41 -1.26)
 		(stroke
 			(width 0.12)
@@ -70,7 +70,7 @@
 	)
 	(fp_line
 		(start 6.41 1.26)
-		(end 6.41 2.71)
+		(end 6.41 2.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.41 2.71)
-		(end 6.41 2.71)
+		(start -6.41 2.51)
+		(end 6.41 2.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -87,7 +87,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.41 -2.71)
+		(start -6.41 -2.51)
 		(end -6.41 -1.26)
 		(stroke
 			(width 0.12)
@@ -97,7 +97,7 @@
 	)
 	(fp_line
 		(start -6.41 1.26)
-		(end -6.41 2.71)
+		(end -6.41 2.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -108,14 +108,14 @@
 		(pts
 			(xy -7.75 -1.25)
 			(xy -6.55 -1.25)
-			(xy -6.55 -2.85)
-			(xy 6.55 -2.85)
+			(xy -6.55 -2.65)
+			(xy 6.55 -2.65)
 			(xy 6.55 -1.25)
 			(xy 7.75 -1.25)
 			(xy 7.75 1.25)
 			(xy 6.55 1.25)
-			(xy 6.55 2.85)
-			(xy -6.55 2.85)
+			(xy 6.55 2.65)
+			(xy -6.55 2.65)
 			(xy -6.55 1.25)
 			(xy -7.75 1.25)
 		)

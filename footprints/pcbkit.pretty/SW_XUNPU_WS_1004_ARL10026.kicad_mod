@@ -62,7 +62,7 @@
 	)
 	(fp_line
 		(start 5.21 -5.21)
-		(end 5.21 -4.335)
+		(end 5.21 -4.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.21 -2.165)
-		(end 5.21 -1.535)
+		(start 5.21 -2.04)
+		(end 5.21 -1.66)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.21 0.635)
-		(end 5.21 2.165)
+		(start 5.21 0.76)
+		(end 5.21 2.04)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.21 4.335)
+		(start 5.21 4.46)
 		(end 5.21 5.21)
 		(stroke
 			(width 0.12)
@@ -107,7 +107,7 @@
 	)
 	(fp_line
 		(start -5.21 -5.21)
-		(end -5.21 -4.335)
+		(end -5.21 -4.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -115,8 +115,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.21 -2.165)
-		(end -5.21 -1.535)
+		(start -5.21 -2.04)
+		(end -5.21 -1.66)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -124,8 +124,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.21 0.635)
-		(end -5.21 2.165)
+		(start -5.21 0.76)
+		(end -5.21 2.04)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -133,7 +133,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.21 4.335)
+		(start -5.21 4.46)
 		(end -5.21 5.21)
 		(stroke
 			(width 0.12)
@@ -143,9 +143,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.8375 -5.16)
-			(xy -5.0775 -5.49)
-			(xy -4.5975 -5.49)
+			(xy -4.775 -5.16)
+			(xy -5.015 -5.49)
+			(xy -4.535 -5.49)
 		)
 		(stroke
 			(width 0.12)
@@ -156,18 +156,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -6.33 -4.33)
-			(xy -5.35 -4.33)
+			(xy -6.45 -4.45)
+			(xy -5.35 -4.45)
 			(xy -5.35 -5.35)
 			(xy 5.35 -5.35)
-			(xy 5.35 -4.33)
-			(xy 6.33 -4.33)
-			(xy 6.33 4.33)
-			(xy 5.35 4.33)
+			(xy 5.35 -4.45)
+			(xy 6.45 -4.45)
+			(xy 6.45 4.45)
+			(xy 5.35 4.45)
 			(xy 5.35 5.35)
 			(xy -5.35 5.35)
-			(xy -5.35 4.33)
-			(xy -6.33 4.33)
+			(xy -5.35 4.45)
+			(xy -6.45 4.45)
 		)
 		(stroke
 			(width 0.05)
@@ -178,38 +178,38 @@
 	)
 	(pad "1" thru_hole circle
 		(at -5.25 -3.25)
-		(size 1.65 1.65)
-		(drill 1)
+		(size 1.9 1.9)
+		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "2" thru_hole circle
 		(at -5.25 -0.45)
-		(size 1.65 1.65)
-		(drill 1)
+		(size 1.9 1.9)
+		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "3" thru_hole circle
 		(at -5.25 3.25)
-		(size 1.65 1.65)
-		(drill 1)
+		(size 1.9 1.9)
+		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "4" thru_hole circle
 		(at 5.25 -3.25)
-		(size 1.65 1.65)
-		(drill 1)
+		(size 1.9 1.9)
+		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "5" thru_hole circle
 		(at 5.25 -0.45)
-		(size 1.65 1.65)
-		(drill 1)
+		(size 1.9 1.9)
+		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "6" thru_hole circle
 		(at 5.25 3.25)
-		(size 1.65 1.65)
-		(drill 1)
+		(size 1.9 1.9)
+		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SW_XUNPU_WS_1004_ARL10026.stpZ"

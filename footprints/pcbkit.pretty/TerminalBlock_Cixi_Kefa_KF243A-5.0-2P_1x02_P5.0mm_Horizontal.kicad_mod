@@ -6,7 +6,7 @@
 	(descr "TerminalBlock_Cixi_Kefa_KF243A-5.0-2P_1x02_P5.0mm_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "KF243A-5.0-2P")
 	(property "Reference" "REF**"
-		(at 0 -4.95 0)
+		(at 0 -4.93 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -3.45 -3)
-			(xy -2.45 -4)
-			(xy 8.65 -4)
-			(xy 8.65 10)
-			(xy -3.45 10)
+			(xy -2.85 -2.98)
+			(xy -1.85 -3.98)
+			(xy 8.15 -3.98)
+			(xy 8.15 10)
+			(xy -2.85 10)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 2.6 3 90)
+		(at 2.65 3.01 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -3.56 -4.11)
-		(end 8.76 -4.11)
+		(start -2.96 -4.09)
+		(end 8.26 -4.09)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.76 -4.11)
-		(end 8.76 10.11)
+		(start 8.26 -4.09)
+		(end 8.26 10.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.56 10.11)
-		(end 8.76 10.11)
+		(start -2.96 10.11)
+		(end 8.26 10.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.56 -4.11)
-		(end -3.56 10.11)
+		(start -2.96 -4.09)
+		(end -2.96 10.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.575 -4.06)
-			(xy 0.335 -4.39)
-			(xy 0.815 -4.39)
+			(xy 0.575 -4.04)
+			(xy 0.335 -4.37)
+			(xy 0.815 -4.37)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.7 -4.25)
-			(xy 8.9 -4.25)
-			(xy 8.9 10.25)
-			(xy -3.7 10.25)
+			(xy -3.1 -4.23)
+			(xy 8.4 -4.23)
+			(xy 8.4 10.25)
+			(xy -3.1 10.25)
 		)
 		(stroke
 			(width 0.05)

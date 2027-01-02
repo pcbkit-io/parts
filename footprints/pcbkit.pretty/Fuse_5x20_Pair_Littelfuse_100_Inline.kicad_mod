@@ -6,7 +6,7 @@
 	(descr "Fuse_5x20_Pair_Littelfuse_100_Inline. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -3.92 0)
+		(at 0 -3.9 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Fuse_5x20_Pair_Littelfuse_100_Inline"
-		(at 0 3.92 0)
+		(at 0 3.9 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -10.25 -1.97)
-			(xy -9.25 -2.97)
-			(xy 10.25 -2.97)
-			(xy 10.25 2.97)
-			(xy -10.25 2.97)
+			(xy -10.55 -1.95)
+			(xy -9.55 -2.95)
+			(xy 10.55 -2.95)
+			(xy 10.55 2.95)
+			(xy -10.55 2.95)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -10.36 -3.08)
-		(end 10.36 -3.08)
+		(start -10.66 -3.06)
+		(end 10.66 -3.06)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 10.36 -3.08)
-		(end 10.36 -1.41)
+		(start 10.66 -3.06)
+		(end 10.66 -1.41)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 10.36 1.41)
-		(end 10.36 3.08)
+		(start 10.66 1.41)
+		(end 10.66 3.06)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -10.36 3.08)
-		(end 10.36 3.08)
+		(start -10.66 3.06)
+		(end 10.66 3.06)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -10.36 -3.08)
-		(end -10.36 -1.41)
+		(start -10.66 -3.06)
+		(end -10.66 -1.41)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -10.36 1.41)
-		(end -10.36 3.08)
+		(start -10.66 1.41)
+		(end -10.66 3.06)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -9.675 -3.13)
-			(xy -9.915 -2.8)
-			(xy -9.435 -2.8)
+			(xy -11.9 -3.11)
+			(xy -12.14 -2.78)
+			(xy -11.66 -2.78)
 		)
 		(stroke
 			(width 0.12)
@@ -121,16 +121,16 @@
 	(fp_poly
 		(pts
 			(xy -11.65 -1.4)
-			(xy -10.5 -1.4)
-			(xy -10.5 -3.22)
-			(xy 10.5 -3.22)
-			(xy 10.5 -1.4)
+			(xy -10.8 -1.4)
+			(xy -10.8 -3.2)
+			(xy 10.8 -3.2)
+			(xy 10.8 -1.4)
 			(xy 11.65 -1.4)
 			(xy 11.65 1.4)
-			(xy 10.5 1.4)
-			(xy 10.5 3.22)
-			(xy -10.5 3.22)
-			(xy -10.5 1.4)
+			(xy 10.8 1.4)
+			(xy 10.8 3.2)
+			(xy -10.8 3.2)
+			(xy -10.8 1.4)
 			(xy -11.65 1.4)
 		)
 		(stroke

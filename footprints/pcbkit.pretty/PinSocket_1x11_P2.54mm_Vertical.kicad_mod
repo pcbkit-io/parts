@@ -6,7 +6,7 @@
 	(descr "PinSocket_1x11_P2.54mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "1x11 pin socket 1x11 female header 11 pin female header 2.54 mm")
 	(property "Reference" "REF**"
-		(at 0 -14.92 0)
+		(at 0 -15.18 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_1x11_P2.54mm_Vertical"
-		(at 0 14.92 0)
+		(at 0 15.18 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.27 -13.335)
-			(xy -0.635 -13.97)
-			(xy 1.27 -13.97)
-			(xy 1.27 13.97)
-			(xy -1.27 13.97)
+			(xy -1.27 -13.589)
+			(xy -0.635 -14.224)
+			(xy 1.27 -14.224)
+			(xy 1.27 14.224)
+			(xy -1.27 14.224)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.38 -14.08)
-		(end 1.38 -14.08)
+		(start -1.38 -14.334)
+		(end 1.38 -14.334)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -14.08)
-		(end 1.38 14.08)
+		(start 1.38 -14.334)
+		(end 1.38 14.334)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 14.08)
-		(end 1.38 14.08)
+		(start -1.38 14.334)
+		(end 1.38 14.334)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 -14.08)
-		(end -1.38 14.08)
+		(start -1.38 -14.334)
+		(end -1.38 14.334)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.425 -14.03)
-			(xy -0.665 -14.36)
-			(xy -0.185 -14.36)
+			(xy -0.425 -14.284)
+			(xy -0.665 -14.614)
+			(xy -0.185 -14.614)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.52 -14.22)
-			(xy 1.52 -14.22)
-			(xy 1.52 14.22)
-			(xy -1.52 14.22)
+			(xy -1.52 -14.48)
+			(xy 1.52 -14.48)
+			(xy 1.52 14.48)
+			(xy -1.52 14.48)
 		)
 		(stroke
 			(width 0.05)

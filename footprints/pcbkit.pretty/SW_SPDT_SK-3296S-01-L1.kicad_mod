@@ -6,7 +6,7 @@
 	(descr "SW_SPDT_SK-3296S-01-L1. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "SK-3296S-01-L1")
 	(property "Reference" "REF**"
-		(at 0 -4.13 0)
+		(at 0 -4.44 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,8 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -3.35 -0.375)
-			(xy -2.35 -1.375)
+			(xy -3.35 -1.375)
+			(xy -2.75 -1.375)
+			(xy -2.25 -0.875)
+			(xy -1.75 -1.375)
 			(xy 3.35 -1.375)
 			(xy 3.35 2.875)
 			(xy -3.35 2.875)
@@ -107,9 +109,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.25 -3.435)
-			(xy -2.49 -3.765)
-			(xy -2.01 -3.765)
+			(xy -2.25 -3.75)
+			(xy -2.49 -4.08)
+			(xy -2.01 -4.08)
 		)
 		(stroke
 			(width 0.12)
@@ -120,8 +122,8 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.6 -3.43)
-			(xy 4.6 -3.43)
+			(xy -4.6 -3.74)
+			(xy 4.6 -3.74)
 			(xy 4.6 1.95)
 			(xy 3.6 1.95)
 			(xy 3.6 3.13)
@@ -137,17 +139,17 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at -2.25 -2.175)
+		(at -2.25 -2.49)
 		(size 0.8 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at 0.75 -2.175)
+		(at 0.75 -2.49)
 		(size 0.8 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
-		(at 2.25 -2.175)
+		(at 2.25 -2.49)
 		(size 0.8 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
@@ -173,14 +175,14 @@
 	)
 	(pad "" np_thru_hole circle
 		(at -1.5 0)
-		(size 0.8 0.8)
-		(drill 0.8)
+		(size 0.9 0.9)
+		(drill 0.9)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
 		(at 1.5 0)
-		(size 0.8 0.8)
-		(drill 0.8)
+		(size 0.9 0.9)
+		(drill 0.9)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SW_SPDT_SK-3296S-01-L1.stpZ"

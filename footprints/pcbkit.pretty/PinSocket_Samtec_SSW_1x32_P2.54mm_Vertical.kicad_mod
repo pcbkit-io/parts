@@ -6,7 +6,7 @@
 	(descr "PinSocket_Samtec_SSW_1x32_P2.54mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Samtec SSW 1x32 32-position Tiger Buy socket")
 	(property "Reference" "REF**"
-		(at 0 -41.59 0)
+		(at 0 -41.85 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_Samtec_SSW_1x32_P2.54mm_Vertical"
-		(at 0 41.59 0)
+		(at 0 41.85 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.27 -40.005)
-			(xy -0.635 -40.64)
-			(xy 1.27 -40.64)
-			(xy 1.27 40.64)
-			(xy -1.27 40.64)
+			(xy -1.27 -40.259)
+			(xy -0.635 -40.894)
+			(xy 1.27 -40.894)
+			(xy 1.27 40.894)
+			(xy -1.27 40.894)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.38 -40.75)
-		(end 1.38 -40.75)
+		(start -1.38 -41.004)
+		(end 1.38 -41.004)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -40.75)
-		(end 1.38 40.75)
+		(start 1.38 -41.004)
+		(end 1.38 41.004)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 40.75)
-		(end 1.38 40.75)
+		(start -1.38 41.004)
+		(end 1.38 41.004)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 -40.75)
-		(end -1.38 40.75)
+		(start -1.38 -41.004)
+		(end -1.38 41.004)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.425 -40.7)
-			(xy -0.665 -41.03)
-			(xy -0.185 -41.03)
+			(xy -0.425 -40.954)
+			(xy -0.665 -41.284)
+			(xy -0.185 -41.284)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.52 -40.89)
-			(xy 1.52 -40.89)
-			(xy 1.52 40.89)
-			(xy -1.52 40.89)
+			(xy -1.52 -41.15)
+			(xy 1.52 -41.15)
+			(xy 1.52 41.15)
+			(xy -1.52 41.15)
 		)
 		(stroke
 			(width 0.05)

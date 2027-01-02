@@ -6,7 +6,7 @@
 	(descr "TerminalBlock_DB2EVC_5_08_1x02_P5.08mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "DB2EVC-5.08 2 pole")
 	(property "Reference" "REF**"
-		(at 0 -5.7 0)
+		(at 0 -4.85 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,8 +28,8 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -3.24 -4.75)
-			(xy 8.32 -4.75)
+			(xy -3.24 -3.9)
+			(xy 8.32 -3.9)
 			(xy 8.32 3.9)
 			(xy -3.24 3.9)
 		)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 2.54 -0.425 0)
+		(at 2.54 0 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -3.35 -4.86)
-		(end 8.43 -4.86)
+		(start -3.35 -4.01)
+		(end 8.43 -4.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,7 +60,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.43 -4.86)
+		(start 8.43 -4.01)
 		(end 8.43 4.01)
 		(stroke
 			(width 0.12)
@@ -78,7 +78,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.35 -4.86)
+		(start -3.35 -4.01)
 		(end -3.35 4.01)
 		(stroke
 			(width 0.12)
@@ -88,8 +88,8 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.49 -5)
-			(xy 8.57 -5)
+			(xy -3.49 -4.15)
+			(xy 8.57 -4.15)
 			(xy 8.57 4.15)
 			(xy -3.49 4.15)
 		)

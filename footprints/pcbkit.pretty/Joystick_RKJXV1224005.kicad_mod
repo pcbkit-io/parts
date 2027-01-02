@@ -6,7 +6,7 @@
 	(descr "Joystick_RKJXV1224005. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Joystick RKJXV1224005")
 	(property "Reference" "REF**"
-		(at 0 -11.45 0)
+		(at 0 -10.51 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Joystick_RKJXV1224005"
-		(at 0 12.03 0)
+		(at 0 12.55 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -8.75 -10.5)
-			(xy 8.75 -10.5)
-			(xy 8.75 10.5)
-			(xy -8.75 10.5)
+			(xy -8.1 -9.4)
+			(xy 9.4 -9.4)
+			(xy 9.4 11.6)
+			(xy -8.1 11.6)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 90)
+		(at 0.65 1.1 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -8.86 -10.61)
-		(end 8.86 -10.61)
+		(start -8.21 -9.51)
+		(end -3.585 -9.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.86 -10.61)
-		(end 8.86 -3.585)
+		(start -1.415 -9.51)
+		(end -1.085 -9.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.86 -1.415)
-		(end 8.86 -1.085)
+		(start 1.085 -9.51)
+		(end 1.415 -9.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.86 1.085)
-		(end 8.86 1.415)
+		(start 3.585 -9.51)
+		(end 9.51 -9.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -87,8 +87,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.86 3.585)
-		(end 8.86 10.61)
+		(start 9.51 -9.51)
+		(end 9.51 -3.585)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -96,8 +96,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.86 10.61)
-		(end -4.335 10.61)
+		(start 9.51 -1.415)
+		(end 9.51 -1.085)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -105,8 +105,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.165 10.61)
-		(end 2.165 10.61)
+		(start 9.51 1.085)
+		(end 9.51 1.415)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -114,8 +114,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.335 10.61)
-		(end 8.86 10.61)
+		(start 9.51 3.585)
+		(end 9.51 11.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -123,8 +123,17 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.86 -10.61)
-		(end -8.86 10.61)
+		(start -8.21 11.71)
+		(end 9.51 11.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -8.21 -9.51)
+		(end -8.21 11.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -133,14 +142,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -9 -10.75)
-			(xy 9 -10.75)
-			(xy 9 -9.81)
+			(xy -8.35 -9.65)
+			(xy -7.63 -9.65)
+			(xy -7.63 -9.81)
 			(xy 9.81 -9.81)
 			(xy 9.81 11.33)
-			(xy -7.63 11.33)
-			(xy -7.63 10.75)
-			(xy -9 10.75)
+			(xy 9.65 11.33)
+			(xy 9.65 11.85)
+			(xy -8.35 11.85)
 		)
 		(stroke
 			(width 0.05)

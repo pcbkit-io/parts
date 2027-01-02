@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "XUNPU_WAFER-PH2.0-4PWB_1x04-1MP_P2.00mm_Horizontal"
-		(at 0 9.64 0)
+		(at 0 8.4 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -6 2.1)
-			(xy -5 1.1)
-			(xy 6 1.1)
-			(xy 6 8.69)
-			(xy -6 8.69)
+			(xy -6 0.65)
+			(xy -5 -0.35)
+			(xy 6 -0.35)
+			(xy 6 7.24)
+			(xy -6 7.24)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 4.895 0)
+		(at 0 3.445 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -6.11 0.99)
-		(end -3.76 0.99)
+		(start -6.11 -0.46)
+		(end -3.76 -0.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.24 0.99)
-		(end -1.76 0.99)
+		(start -2.24 -0.46)
+		(end -1.76 -0.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.24 0.99)
-		(end 0.24 0.99)
+		(start -0.24 -0.46)
+		(end 0.24 -0.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.76 0.99)
-		(end 2.24 0.99)
+		(start 1.76 -0.46)
+		(end 2.24 -0.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.76 0.99)
-		(end 6.11 0.99)
+		(start 3.76 -0.46)
+		(end 6.11 -0.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,7 +97,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.11 0.99)
+		(start 6.11 -0.46)
 		(end 6.11 3.69)
 		(stroke
 			(width 0.12)
@@ -106,8 +106,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.11 7.71)
-		(end 6.11 8.8)
+		(start -4.34 7.35)
+		(end 4.34 7.35)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -115,26 +115,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.11 8.8)
-		(end 6.11 8.8)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -6.11 0.99)
+		(start -6.11 -0.46)
 		(end -6.11 3.69)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -6.11 7.71)
-		(end -6.11 8.8)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -143,9 +125,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4 1.04)
-			(xy -4.24 0.71)
-			(xy -3.76 0.71)
+			(xy -4 -0.41)
+			(xy -4.24 -0.74)
+			(xy -3.76 -0.74)
 		)
 		(stroke
 			(width 0.12)
@@ -159,10 +141,6 @@
 			(xy -6.35 -2)
 			(xy 6.35 -2)
 			(xy 6.35 7.7)
-			(xy 6.25 7.7)
-			(xy 6.25 8.94)
-			(xy -6.25 8.94)
-			(xy -6.25 7.7)
 			(xy -6.35 7.7)
 		)
 		(stroke

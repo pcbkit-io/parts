@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "FFC-FPC_JUSHUO_AFC42-S12FMA-1H_1x12-1MP_P0.50mm_Horizontal"
-		(at 0 4 0)
+		(at 0 3.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -4 0.7625)
-			(xy -3.2375 0)
-			(xy 4 0)
-			(xy 4 3.05)
-			(xy -4 3.05)
+			(xy -4 0.7125)
+			(xy -3.2375 -0.05)
+			(xy 4 -0.05)
+			(xy 4 3)
+			(xy -4 3)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 1.525 0)
+		(at 0 1.475 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -4.11 -0.11)
-		(end -3.16 -0.11)
+		(start -4.11 -0.16)
+		(end -3.16 -0.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.16 -0.11)
-		(end 4.11 -0.11)
+		(start 3.16 -0.16)
+		(end 4.11 -0.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.11 -0.11)
-		(end 4.11 1.94)
+		(start 4.11 -0.16)
+		(end 4.11 1.84)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.29 3.16)
-		(end 3.29 3.16)
+		(start -3.29 3.11)
+		(end 3.29 3.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.11 -0.11)
-		(end -4.11 1.94)
+		(start -4.11 -0.16)
+		(end -4.11 1.84)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +98,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.4 -0.06)
-			(xy -3.64 -0.39)
-			(xy -3.16 -0.39)
+			(xy -3.4 -0.11)
+			(xy -3.64 -0.44)
+			(xy -3.16 -0.44)
 		)
 		(stroke
 			(width 0.12)
@@ -111,14 +111,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.25 -0.25)
-			(xy -4.2 -0.25)
+			(xy -4.25 -0.3)
+			(xy -4.2 -0.3)
 			(xy -4.2 -0.65)
 			(xy 4.2 -0.65)
-			(xy 4.2 -0.25)
-			(xy 4.25 -0.25)
-			(xy 4.25 3.3)
-			(xy -4.25 3.3)
+			(xy 4.2 -0.3)
+			(xy 4.25 -0.3)
+			(xy 4.25 3.25)
+			(xy -4.25 3.25)
 		)
 		(stroke
 			(width 0.05)
@@ -188,12 +188,12 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at -3.75 2.6)
+		(at -3.75 2.5)
 		(size 0.4 0.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at 3.75 2.6)
+		(at 3.75 2.5)
 		(size 0.4 0.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

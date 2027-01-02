@@ -6,7 +6,7 @@
 	(descr "Waveshare_RP2350-Touch-AMOLED-1.64_29.1x44.0mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Waveshare RP2350-Touch-AMOLED-1.64")
 	(property "Reference" "REF**"
-		(at 0 -22.45 0)
+		(at 0 -22.95 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Waveshare_RP2350-Touch-AMOLED-1.64_29.1x44.0mm"
-		(at 0 23.45 0)
+		(at 0 22.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -14.56 -21.5)
-			(xy 13.56 -21.5)
-			(xy 14.56 -20.5)
-			(xy 14.56 22.5)
-			(xy -14.56 22.5)
+			(xy -14.56 -22)
+			(xy 13.56 -22)
+			(xy 14.56 -21)
+			(xy 14.56 22)
+			(xy -14.56 22)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0.5 90)
+		(at 0 0 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -14.67 -21.61)
-		(end 14.67 -21.61)
+		(start -14.67 -22.11)
+		(end 14.67 -22.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 14.67 -21.61)
-		(end 14.67 22.61)
+		(start 14.67 -22.11)
+		(end 14.67 22.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -14.67 22.61)
-		(end 14.67 22.61)
+		(start -14.67 22.11)
+		(end 14.67 22.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -14.67 -21.61)
-		(end -14.67 22.61)
+		(start -14.67 -22.11)
+		(end -14.67 22.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 11.005 -21.56)
-			(xy 10.765 -21.89)
-			(xy 11.245 -21.89)
+			(xy 14.62 -15.48)
+			(xy 14.95 -15.72)
+			(xy 14.95 -15.24)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -14.81 -21.75)
-			(xy 14.81 -21.75)
-			(xy 14.81 22.75)
-			(xy -14.81 22.75)
+			(xy -14.81 -22.25)
+			(xy 14.81 -22.25)
+			(xy 14.81 22.25)
+			(xy -14.81 22.25)
 		)
 		(stroke
 			(width 0.05)

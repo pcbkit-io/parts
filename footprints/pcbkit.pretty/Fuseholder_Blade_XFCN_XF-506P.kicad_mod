@@ -6,7 +6,7 @@
 	(descr "Fuseholder_Blade_XFCN_XF-506P. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -3.35 0)
+		(at 0 -3.7 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Fuseholder_Blade_XFCN_XF-506P"
-		(at 0 3.35 0)
+		(at 0 3 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -7.4 -1.4)
-			(xy -6.4 -2.4)
-			(xy 7.4 -2.4)
-			(xy 7.4 2.4)
-			(xy -7.4 2.4)
+			(xy -7.4 -2.75)
+			(xy 7.4 -2.75)
+			(xy 7.4 2.05)
+			(xy -6.4 2.05)
+			(xy -7.4 1.05)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -0.35 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -7.51 -2.51)
-		(end 7.51 -2.51)
+		(start -7.51 -2.86)
+		(end 7.51 -2.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.51 -2.51)
-		(end 7.51 2.51)
+		(start 7.51 -2.86)
+		(end 7.51 2.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.51 2.51)
-		(end 7.51 2.51)
+		(start -7.51 2.16)
+		(end 7.51 2.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.51 -2.51)
-		(end -7.51 2.51)
+		(start -7.51 -2.86)
+		(end -7.51 2.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.5125 -2.56)
-			(xy -5.7525 -2.23)
-			(xy -5.2725 -2.23)
+			(xy -5.5125 2.11)
+			(xy -5.7525 2.44)
+			(xy -5.2725 2.44)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -7.65 -2.65)
-			(xy 7.65 -2.65)
-			(xy 7.65 2.65)
-			(xy -7.65 2.65)
+			(xy -7.65 -3)
+			(xy 7.65 -3)
+			(xy 7.65 2.3)
+			(xy -7.65 2.3)
 		)
 		(stroke
 			(width 0.05)

@@ -6,7 +6,7 @@
 	(descr "LilyGO_T-Display-S3_25.5x60.8mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Xinyuan-LilyGO, MIT, https://github.com/Xinyuan-LilyGO/T-Display-S3. Copyright (c) 2022 Xinyuan-LilyGO.")
 	(tags "LilyGO T-Display-S3, bare module")
 	(property "Reference" "REF**"
-		(at 0 -31.34 0)
+		(at 0 -30.91 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "LilyGO_T-Display-S3_25.5x60.8mm"
-		(at 0 31.34 0)
+		(at 0 31.78 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -12.975 -29.39)
-			(xy -11.975 -30.39)
-			(xy 12.975 -30.39)
-			(xy 12.975 30.39)
-			(xy -12.975 30.39)
+			(xy -12.975 -28.953)
+			(xy -11.975 -29.953)
+			(xy 12.975 -29.953)
+			(xy 12.975 30.827)
+			(xy -12.975 30.827)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 90)
+		(at 0 0.437 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -13.085 -30.5)
-		(end 13.085 -30.5)
+		(start -13.085 -30.063)
+		(end 13.085 -30.063)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 13.085 -30.5)
-		(end 13.085 30.5)
+		(start 13.085 -30.063)
+		(end 13.085 30.937)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -13.085 30.5)
-		(end 13.085 30.5)
+		(start -13.085 30.937)
+		(end 13.085 30.937)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -13.085 -30.5)
-		(end -13.085 30.5)
+		(start -13.085 -30.063)
+		(end -13.085 30.937)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -11.04 -30.45)
-			(xy -11.28 -30.78)
-			(xy -10.8 -30.78)
+			(xy -13.435 -7.06)
+			(xy -13.675 -7.39)
+			(xy -13.195 -7.39)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -13.23 -30.64)
-			(xy 13.23 -30.64)
-			(xy 13.23 30.64)
-			(xy -13.23 30.64)
+			(xy -13.23 -30.21)
+			(xy 13.23 -30.21)
+			(xy 13.23 31.08)
+			(xy -13.23 31.08)
 		)
 		(stroke
 			(width 0.05)
@@ -115,157 +115,157 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" thru_hole rect
-		(at -11.465 -5.95)
+		(at -11.43 -5.95)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "2" thru_hole circle
-		(at -11.465 -3.41)
+		(at -11.43 -3.41)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "3" thru_hole circle
-		(at -11.465 -0.87)
+		(at -11.43 -0.87)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "4" thru_hole circle
-		(at -11.465 1.67)
+		(at -11.43 1.67)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "5" thru_hole circle
-		(at -11.465 4.21)
+		(at -11.43 4.21)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "6" thru_hole circle
-		(at -11.465 6.75)
+		(at -11.43 6.75)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "7" thru_hole circle
-		(at -11.465 9.29)
+		(at -11.43 9.29)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "8" thru_hole circle
-		(at -11.465 11.83)
+		(at -11.43 11.83)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "9" thru_hole circle
-		(at -11.465 14.37)
+		(at -11.43 14.37)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "10" thru_hole circle
-		(at -11.465 16.91)
+		(at -11.43 16.91)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "11" thru_hole circle
-		(at -11.465 19.45)
+		(at -11.43 19.45)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "12" thru_hole circle
-		(at -11.465 21.99)
+		(at -11.43 21.99)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "13" thru_hole circle
-		(at 11.465 -5.95)
+		(at 11.43 -5.95)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "14" thru_hole circle
-		(at 11.465 -3.41)
+		(at 11.43 -3.41)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "15" thru_hole circle
-		(at 11.465 -0.87)
+		(at 11.43 -0.87)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "16" thru_hole circle
-		(at 11.465 1.67)
+		(at 11.43 1.67)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "17" thru_hole circle
-		(at 11.465 4.21)
+		(at 11.43 4.21)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "18" thru_hole circle
-		(at 11.465 6.75)
+		(at 11.43 6.75)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "19" thru_hole circle
-		(at 11.465 9.29)
+		(at 11.43 9.29)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "20" thru_hole circle
-		(at 11.465 11.83)
+		(at 11.43 11.83)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "21" thru_hole circle
-		(at 11.465 14.37)
+		(at 11.43 14.37)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "22" thru_hole circle
-		(at 11.465 16.91)
+		(at 11.43 16.91)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "23" thru_hole circle
-		(at 11.465 19.45)
+		(at 11.43 19.45)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "24" thru_hole circle
-		(at 11.465 21.99)
+		(at 11.43 21.99)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at -9.9 27.7)
+		(at -9.9 27.707)
 		(size 2.5 2.5)
 		(drill 2.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at 9.9 27.7)
+		(at 9.9 27.707)
 		(size 2.5 2.5)
 		(drill 2.5)
 		(layers "*.Cu" "*.Mask")

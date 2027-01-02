@@ -6,7 +6,7 @@
 	(descr "HCTL_PM254_1x03_P2.54mm_Right_Angle_Socket. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -4.76 0)
+		(at 0 -5.02 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "HCTL_PM254_1x03_P2.54mm_Right_Angle_Socket"
-		(at 0 4.76 0)
+		(at 0 5.02 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -10.2 -3.81)
-			(xy 0.27 -3.81)
-			(xy 1.27 -2.81)
-			(xy 1.27 3.81)
-			(xy -10.2 3.81)
+			(xy -10.2 -4.064)
+			(xy -0.61 -4.064)
+			(xy 0.39 -3.064)
+			(xy 0.39 4.064)
+			(xy -10.2 4.064)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at -4.465 0 0)
+		(at -4.905 0 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -10.31 -3.92)
-		(end 1.38 -3.92)
+		(start -10.31 -4.174)
+		(end 0.5 -4.174)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -3.92)
-		(end 1.38 3.92)
+		(start 0.5 -4.174)
+		(end 0.5 -3.65)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -10.31 3.92)
-		(end 1.38 3.92)
+		(start 0.5 -1.43)
+		(end 0.5 -1.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,35 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -10.31 -3.92)
-		(end -10.31 3.92)
+		(start 0.5 1.11)
+		(end 0.5 1.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.5 3.65)
+		(end 0.5 4.174)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -10.31 4.174)
+		(end 0.5 4.174)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -10.31 -4.174)
+		(end -10.31 4.174)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +116,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.425 -3.87)
-			(xy -0.665 -4.2)
-			(xy -0.185 -4.2)
+			(xy -0.425 -4.124)
+			(xy -0.665 -4.454)
+			(xy -0.185 -4.454)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +129,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -10.45 -4.06)
-			(xy 1.52 -4.06)
-			(xy 1.52 4.06)
-			(xy -10.45 4.06)
+			(xy -10.45 -4.32)
+			(xy 0.64 -4.32)
+			(xy 0.64 -3.64)
+			(xy 1.1 -3.64)
+			(xy 1.1 3.64)
+			(xy 0.64 3.64)
+			(xy 0.64 4.32)
+			(xy -10.45 4.32)
 		)
 		(stroke
 			(width 0.05)

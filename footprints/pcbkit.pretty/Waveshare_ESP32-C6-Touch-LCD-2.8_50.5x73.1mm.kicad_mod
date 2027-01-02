@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 18.7625 36.59)
-			(xy 18.5225 36.92)
-			(xy 19.0025 36.92)
+			(xy 20.185 24.23)
+			(xy 20.515 23.99)
+			(xy 20.515 24.47)
 		)
 		(stroke
 			(width 0.12)
@@ -187,22 +187,22 @@
 		(roundrect_rratio 0.25)
 	)
 	(pad "13" smd circle
-		(at -15.2054 -31.7872)
+		(at -15.2054 -31.16)
 		(size 1.5 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "14" smd circle
-		(at -15.2054 -34.3768)
+		(at -15.2054 -33.69)
 		(size 1.5 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "15" smd circle
-		(at -12.6384 -31.7872)
+		(at -12.6384 -31.16)
 		(size 1.5 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "16" smd circle
-		(at -12.6384 -34.3768)
+		(at -12.6384 -33.69)
 		(size 1.5 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

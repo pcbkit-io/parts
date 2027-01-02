@@ -52,7 +52,7 @@
 	)
 	(fp_line
 		(start -4.705 -0.61)
-		(end -2.385 -0.61)
+		(end -2.47275 -0.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,7 +60,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.385 -0.61)
+		(start 2.47275 -0.61)
 		(end 4.705 -0.61)
 		(stroke
 			(width 0.12)
@@ -116,10 +116,10 @@
 	(fp_poly
 		(pts
 			(xy -4.85 -0.75)
-			(xy -2.38 -0.75)
-			(xy -2.38 -1.4)
-			(xy 2.38 -1.4)
-			(xy 2.38 -0.75)
+			(xy -2.47 -0.75)
+			(xy -2.47 -1.4)
+			(xy 2.47 -1.4)
+			(xy 2.47 -0.75)
 			(xy 4.85 -0.75)
 			(xy 4.85 1.19)
 			(xy -4.85 1.19)
@@ -133,8 +133,8 @@
 	)
 	(pad "1" thru_hole oval
 		(at 0 -0.25)
-		(size 4.25 1.8)
-		(drill oval 3.25 0.8)
+		(size 4.4255 1.8)
+		(drill oval 3.4255 0.8)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/BatteryContact_Keystone_5226_AAA_Button_Tab_9.2x10.4mm.stpZ"

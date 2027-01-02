@@ -28,11 +28,27 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -2.55 -1.55)
-			(xy -1.55 -2.55)
-			(xy 2.55 -2.55)
-			(xy 2.55 2.55)
-			(xy -2.55 2.55)
+			(xy -2.55 -2.1)
+			(xy -1.65 -2.55)
+			(xy 1.65 -2.55)
+			(xy 2.55 -2.1)
+			(xy 2.55 2.1)
+			(xy 1.65 2.55)
+			(xy -1.65 2.55)
+			(xy -2.55 2.1)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -2.55 -1.021774)
+			(xy -2.120644 -1.265545)
+			(xy -2.55 -2.021774)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +68,8 @@
 		)
 	)
 	(fp_line
-		(start -2.66 -2.66)
-		(end 2.66 -2.66)
+		(start 2.66 -1.029043)
+		(end 2.66 1.029043)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +77,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.66 -1.04)
-		(end 2.66 1.04)
+		(start 1.939547 2.52821)
+		(end 1.675967 2.66)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +86,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.66 2.66)
-		(end 2.66 2.66)
+		(start 1.675967 2.66)
+		(end -1.675967 2.66)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +95,44 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.66 -1.04)
-		(end -2.66 1.04)
+		(start -1.675967 2.66)
+		(end -1.939547 2.52821)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.66 1.029043)
+		(end -2.66 -1.029043)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.939547 -2.52821)
+		(end -1.675967 -2.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.675967 -2.66)
+		(end 1.675967 -2.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.675967 -2.66)
+		(end 1.939547 -2.52821)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -102,18 +154,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.25 -2.65)
-			(xy -2.8 -2.65)
-			(xy -2.8 -2.8)
-			(xy 2.8 -2.8)
-			(xy 2.8 -2.65)
+			(xy 2.009017 -2.65)
 			(xy 4.25 -2.65)
 			(xy 4.25 2.65)
-			(xy 2.8 2.65)
-			(xy 2.8 2.8)
-			(xy -2.8 2.8)
-			(xy -2.8 2.65)
+			(xy 2.009017 2.65)
+			(xy 1.709017 2.8)
+			(xy -1.709017 2.8)
+			(xy -2.009017 2.65)
 			(xy -4.25 2.65)
+			(xy -4.25 -2.65)
+			(xy -2.009017 -2.65)
+			(xy -1.709017 -2.8)
+			(xy 1.709017 -2.8)
 		)
 		(stroke
 			(width 0.05)

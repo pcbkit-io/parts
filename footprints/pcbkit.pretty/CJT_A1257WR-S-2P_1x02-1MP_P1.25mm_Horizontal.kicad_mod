@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "CJT_A1257WR-S-2P_1x02-1MP_P1.25mm_Horizontal"
-		(at 0 6 0)
+		(at 0 5.5 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -2.875 1.15)
-			(xy -1.875 0.15)
-			(xy 2.875 0.15)
-			(xy 2.875 5.05)
-			(xy -2.875 5.05)
+			(xy -2.875 1.1)
+			(xy -1.875 0.1)
+			(xy 2.875 0.1)
+			(xy 2.875 4.15)
+			(xy -2.875 4.15)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.6 0)
+		(at 0 2.125 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -2.985 0.04)
-		(end -1.185 0.04)
+		(start -2.985 -0.01)
+		(end -1.185 -0.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.185 0.04)
-		(end 2.985 0.04)
+		(start 1.185 -0.01)
+		(end 2.985 -0.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +70,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.985 0.04)
+		(start 2.985 -0.01)
 		(end 2.985 1.59)
 		(stroke
 			(width 0.12)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.985 4.81)
-		(end 2.985 5.16)
+		(start -1.715 4.26)
+		(end 1.715 4.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,26 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.985 5.16)
-		(end 2.985 5.16)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -2.985 0.04)
+		(start -2.985 -0.01)
 		(end -2.985 1.59)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -2.985 4.81)
-		(end -2.985 5.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,9 +98,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.425 0.09)
-			(xy -1.665 -0.24)
-			(xy -1.185 -0.24)
+			(xy -1.425 0.04)
+			(xy -1.665 -0.29)
+			(xy -1.185 -0.29)
 		)
 		(stroke
 			(width 0.12)
@@ -132,10 +114,6 @@
 			(xy -3.23 -1.1)
 			(xy 3.23 -1.1)
 			(xy 3.23 4.8)
-			(xy 3.13 4.8)
-			(xy 3.13 5.3)
-			(xy -3.13 5.3)
-			(xy -3.13 4.8)
 			(xy -3.23 4.8)
 		)
 		(stroke

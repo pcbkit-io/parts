@@ -6,7 +6,7 @@
 	(descr "USB_A_SHOUHAN_AF180_ZJB13.7_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "AF 180 ZJB13.7")
 	(property "Reference" "REF**"
-		(at 0 -4.45 0)
+		(at 0 -5.57 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_A_SHOUHAN_AF180_ZJB13.7_Vertical"
-		(at 0 4.45 0)
+		(at 0 3.33 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -7.325 -2.5)
-			(xy -6.325 -3.5)
-			(xy 7.325 -3.5)
-			(xy 7.325 3.5)
-			(xy -7.325 3.5)
+			(xy -7.325 -3.62)
+			(xy -6.325 -4.62)
+			(xy 7.325 -4.62)
+			(xy 7.325 2.38)
+			(xy -7.325 2.38)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -1.12 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -7.435 -3.61)
-		(end 7.435 -3.61)
+		(start -7.435 -4.73)
+		(end 7.435 -4.73)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,7 +61,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.435 -3.61)
+		(start 7.435 -4.73)
 		(end 7.435 -1.76)
 		(stroke
 			(width 0.12)
@@ -71,7 +71,7 @@
 	)
 	(fp_line
 		(start 7.435 1.76)
-		(end 7.435 3.61)
+		(end 7.435 2.49)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.435 3.61)
-		(end 7.435 3.61)
+		(start -7.435 2.49)
+		(end 7.435 2.49)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.435 -3.61)
+		(start -7.435 -4.73)
 		(end -7.435 -1.76)
 		(stroke
 			(width 0.12)
@@ -98,7 +98,7 @@
 	)
 	(fp_line
 		(start -7.435 1.76)
-		(end -7.435 3.61)
+		(end -7.435 2.49)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.0875 -3.56)
-			(xy -3.3275 -3.89)
-			(xy -2.8475 -3.89)
+			(xy -3.0875 -4.68)
+			(xy -3.3275 -5.01)
+			(xy -2.8475 -5.01)
 		)
 		(stroke
 			(width 0.12)
@@ -120,10 +120,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -7.58 -3.75)
-			(xy 7.58 -3.75)
-			(xy 7.58 3.75)
-			(xy -7.58 3.75)
+			(xy -7.58 -4.87)
+			(xy 7.58 -4.87)
+			(xy 7.58 2.63)
+			(xy -7.58 2.63)
 		)
 		(stroke
 			(width 0.05)

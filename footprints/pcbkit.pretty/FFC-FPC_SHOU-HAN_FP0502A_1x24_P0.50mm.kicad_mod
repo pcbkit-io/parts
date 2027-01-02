@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "FFC-FPC_SHOU-HAN_FP0502A_1x24_P0.50mm"
-		(at 0 5.6 0)
+		(at 0 5.8 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -8.8 1.25)
-			(xy -7.8 0.25)
-			(xy 8.8 0.25)
-			(xy 8.8 4.65)
-			(xy -8.8 4.65)
+			(xy -8.8 0.45)
+			(xy -6.25 0.45)
+			(xy -5.75 0.95)
+			(xy -5.25 0.45)
+			(xy 8.8 0.45)
+			(xy 8.8 4.85)
+			(xy -8.8 4.85)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.45 0)
+		(at 0 2.65 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -53,7 +55,7 @@
 	)
 	(fp_line
 		(start 8.91 3.76)
-		(end 8.91 4.76)
+		(end 8.91 4.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.91 4.76)
-		(end 8.91 4.76)
+		(start -8.91 4.96)
+		(end 8.91 4.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -71,7 +73,7 @@
 	)
 	(fp_line
 		(start -8.91 3.76)
-		(end -8.91 4.76)
+		(end -8.91 4.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -93,14 +95,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -9.23 -1.15)
-			(xy 9.23 -1.15)
-			(xy 9.23 3.75)
+			(xy -9.2 -1.15)
+			(xy 9.2 -1.15)
+			(xy 9.2 3.75)
 			(xy 9.05 3.75)
-			(xy 9.05 4.9)
-			(xy -9.05 4.9)
+			(xy 9.05 5.1)
+			(xy -9.05 5.1)
 			(xy -9.05 3.75)
-			(xy -9.23 3.75)
+			(xy -9.2 3.75)
 		)
 		(stroke
 			(width 0.05)
@@ -230,12 +232,12 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at -7.73 1.9)
+		(at -7.7 1.9)
 		(size 2.5 3.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at 7.73 1.9)
+		(at 7.7 1.9)
 		(size 2.5 3.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

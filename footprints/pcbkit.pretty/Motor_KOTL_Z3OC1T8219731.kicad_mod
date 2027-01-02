@@ -6,7 +6,7 @@
 	(descr "Motor_KOTL_Z3OC1T8219731. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Z3OC1T8219731")
 	(property "Reference" "REF**"
-		(at 0 -3.25 0)
+		(at 0 -3.05 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Motor_KOTL_Z3OC1T8219731"
-		(at 0 3.25 0)
+		(at 0 3.05 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy 0 -2.3)
-			(xy 11 -2.3)
-			(xy 11 2.3)
-			(xy 1 2.3)
-			(xy 0 1.3)
+			(xy 0 -2)
+			(xy 10.88 -2)
+			(xy 10.88 2)
+			(xy 1 2)
+			(xy 0 1)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 5.5 0 0)
+		(at 5.44 0 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -0.11 -2.41)
-		(end 11.11 -2.41)
+		(start 2.06 -2.11)
+		(end 10.99 -2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.11 -2.41)
-		(end 11.11 2.41)
+		(start 10.99 -2.11)
+		(end 10.99 2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.11 2.41)
-		(end 11.11 2.41)
+		(start 2.06 2.11)
+		(end 10.99 2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.11 -2.41)
-		(end -0.11 2.41)
+		(start -0.11 -2.11)
+		(end -0.11 2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 1.4 2.36)
-			(xy 1.16 2.69)
-			(xy 1.64 2.69)
+			(xy -0.3 2.06)
+			(xy -0.54 2.39)
+			(xy -0.06 2.39)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.25 -2.55)
-			(xy 11.25 -2.55)
-			(xy 11.25 2.55)
-			(xy -0.25 2.55)
+			(xy -0.25 -2.25)
+			(xy -0.05 -2.25)
+			(xy -0.05 -2.35)
+			(xy 7 -2.35)
+			(xy 7 -2.25)
+			(xy 11.13 -2.25)
+			(xy 11.13 2.25)
+			(xy 7 2.25)
+			(xy 7 2.35)
+			(xy -0.05 2.35)
+			(xy -0.05 2.25)
+			(xy -0.25 2.25)
 		)
 		(stroke
 			(width 0.05)

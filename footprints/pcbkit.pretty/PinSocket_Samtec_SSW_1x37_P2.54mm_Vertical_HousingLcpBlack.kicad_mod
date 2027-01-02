@@ -6,7 +6,7 @@
 	(descr "PinSocket_Samtec_SSW_1x37_P2.54mm_Vertical_HousingLcpBlack. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Samtec SSW 1x37 37-position Tiger Buy socket")
 	(property "Reference" "REF**"
-		(at 0 -47.94 0)
+		(at 0 -48.2 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_Samtec_SSW_1x37_P2.54mm_Vertical_HousingLcpBlack"
-		(at 0 47.94 0)
+		(at 0 48.2 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.27 -46.355)
-			(xy -0.635 -46.99)
-			(xy 1.27 -46.99)
-			(xy 1.27 46.99)
-			(xy -1.27 46.99)
+			(xy -1.27 -46.609)
+			(xy -0.635 -47.244)
+			(xy 1.27 -47.244)
+			(xy 1.27 47.244)
+			(xy -1.27 47.244)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.38 -47.1)
-		(end 1.38 -47.1)
+		(start -1.38 -47.354)
+		(end 1.38 -47.354)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -47.1)
-		(end 1.38 47.1)
+		(start 1.38 -47.354)
+		(end 1.38 47.354)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 47.1)
-		(end 1.38 47.1)
+		(start -1.38 47.354)
+		(end 1.38 47.354)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 -47.1)
-		(end -1.38 47.1)
+		(start -1.38 -47.354)
+		(end -1.38 47.354)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.425 -47.05)
-			(xy -0.665 -47.38)
-			(xy -0.185 -47.38)
+			(xy -0.425 -47.304)
+			(xy -0.665 -47.634)
+			(xy -0.185 -47.634)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.52 -47.24)
-			(xy 1.52 -47.24)
-			(xy 1.52 47.24)
-			(xy -1.52 47.24)
+			(xy -1.52 -47.5)
+			(xy 1.52 -47.5)
+			(xy 1.52 47.5)
+			(xy -1.52 47.5)
 		)
 		(stroke
 			(width 0.05)

@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal"
-		(at 0 5.35 0)
+		(at 0 5.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -2.25 1.1)
-			(xy -1.25 0.1)
-			(xy 2.25 0.1)
-			(xy 2.25 4.4)
-			(xy -2.25 4.4)
+			(xy -2.125 1.8)
+			(xy -1.125 0.8)
+			(xy 2.125 0.8)
+			(xy 2.125 5)
+			(xy -2.125 5)
 		)
 		(stroke
 			(width 0.1)
@@ -42,18 +42,18 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.25 0)
+		(at 0 2.9 0)
 		(layer "F.Fab")
 		(effects
 			(font
-				(size 0.75 0.75)
-				(thickness 0.1125)
+				(size 0.708333 0.708333)
+				(thickness 0.10625)
 			)
 		)
 	)
 	(fp_line
-		(start -2.36 -0.01)
-		(end -1.285 -0.01)
+		(start -2.235 0.69)
+		(end -1.285 0.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.285 -0.01)
-		(end 2.36 -0.01)
+		(start 1.285 0.69)
+		(end 2.235 0.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.36 -0.01)
-		(end 2.36 1.14)
+		(start 2.235 0.69)
+		(end 2.235 1.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.865 4.51)
-		(end 1.865 4.51)
+		(start 2.235 4.66)
+		(end 2.235 5.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,26 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.36 -0.01)
-		(end -2.36 1.14)
+		(start -2.235 5.11)
+		(end 2.235 5.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.235 0.69)
+		(end -2.235 1.14)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.235 4.66)
+		(end -2.235 5.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +116,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.525 0.04)
-			(xy -1.765 -0.29)
-			(xy -1.285 -0.29)
+			(xy -1.525 0.74)
+			(xy -1.765 0.41)
+			(xy -1.285 0.41)
 		)
 		(stroke
 			(width 0.12)
@@ -114,6 +132,10 @@
 			(xy -4.48 -1.05)
 			(xy 4.48 -1.05)
 			(xy 4.48 4.65)
+			(xy 2.38 4.65)
+			(xy 2.38 5.25)
+			(xy -2.38 5.25)
+			(xy -2.38 4.65)
 			(xy -4.48 4.65)
 		)
 		(stroke

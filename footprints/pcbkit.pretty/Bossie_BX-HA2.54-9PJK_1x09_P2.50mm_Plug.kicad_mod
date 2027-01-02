@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Bossie_BX-HA2.54-9PJK_1x09_P2.50mm_Plug"
-		(at 0 8.6 0)
+		(at 0 10 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -11.65 0)
-			(xy 11.65 0)
-			(xy 11.65 7.65)
-			(xy -11.65 7.65)
+			(xy -12.35 0)
+			(xy 12.35 0)
+			(xy 12.35 9.05)
+			(xy -12.35 9.05)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 3.825 0)
+		(at 0 4.525 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -11.76 -0.11)
-		(end 11.76 -0.11)
+		(start -12.46 -0.11)
+		(end 12.46 -0.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.76 -0.11)
-		(end 11.76 7.76)
+		(start 12.46 -0.11)
+		(end 12.46 9.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.76 7.76)
-		(end 11.76 7.76)
+		(start -12.46 9.16)
+		(end 12.46 9.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.76 -0.11)
-		(end -11.76 7.76)
+		(start -12.46 -0.11)
+		(end -12.46 9.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,10 +88,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -11.9 -0.25)
-			(xy 11.9 -0.25)
-			(xy 11.9 7.9)
-			(xy -11.9 7.9)
+			(xy -12.6 -0.25)
+			(xy 12.6 -0.25)
+			(xy 12.6 9.3)
+			(xy -12.6 9.3)
 		)
 		(stroke
 			(width 0.05)

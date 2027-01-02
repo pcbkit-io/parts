@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "FFC-FPC_JUSHUO_AFC24-S24FIA-00_1x24-1MP_P0.50mm_Horizontal"
-		(at 0 5.87 0)
+		(at 0 6.05 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -7.8 1.02)
-			(xy -6.8 0.02)
-			(xy 7.8 0.02)
-			(xy 7.8 4.92)
-			(xy -7.8 4.92)
+			(xy -7.8 1.2)
+			(xy -6.8 0.2)
+			(xy 7.8 0.2)
+			(xy 7.8 5.1)
+			(xy -7.8 5.1)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.47 0)
+		(at 0 2.65 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -7.91 -0.09)
-		(end -6.16 -0.09)
+		(start -7.91 0.09)
+		(end -6.16 0.09)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.16 -0.09)
-		(end 7.91 -0.09)
+		(start 6.16 0.09)
+		(end 7.91 0.09)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +70,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.91 -0.09)
+		(start 7.91 0.09)
 		(end 7.91 1.89)
 		(stroke
 			(width 0.12)
@@ -80,7 +80,7 @@
 	)
 	(fp_line
 		(start 7.91 4.41)
-		(end 7.91 5.03)
+		(end 7.91 5.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.91 5.03)
-		(end 7.91 5.03)
+		(start -7.91 5.21)
+		(end 7.91 5.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,7 +97,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.91 -0.09)
+		(start -7.91 0.09)
 		(end -7.91 1.89)
 		(stroke
 			(width 0.12)
@@ -107,7 +107,7 @@
 	)
 	(fp_line
 		(start -7.91 4.41)
-		(end -7.91 5.03)
+		(end -7.91 5.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,9 +116,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -6.4 -0.04)
-			(xy -6.64 -0.37)
-			(xy -6.16 -0.37)
+			(xy -6.4 0.14)
+			(xy -6.64 -0.19)
+			(xy -6.16 -0.19)
 		)
 		(stroke
 			(width 0.12)
@@ -133,8 +133,8 @@
 			(xy 8.55 -0.85)
 			(xy 8.55 4.4)
 			(xy 8.05 4.4)
-			(xy 8.05 5.17)
-			(xy -8.05 5.17)
+			(xy 8.05 5.35)
+			(xy -8.05 5.35)
 			(xy -8.05 4.4)
 			(xy -8.55 4.4)
 		)

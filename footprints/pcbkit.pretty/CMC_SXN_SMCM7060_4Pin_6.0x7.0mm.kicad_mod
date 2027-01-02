@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.74 -3.61)
-		(end 0.74 -3.61)
+		(start -0.49 -3.61)
+		(end 0.49 -3.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.74 3.61)
-		(end 0.74 3.61)
+		(start -0.49 3.61)
+		(end 0.49 3.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -159,23 +159,23 @@
 		(layer "F.CrtYd")
 	)
 	(pad "2" smd rect
-		(at -1.75 -2.75)
-		(size 1.5 2.5)
+		(at -1.625 -2.75)
+		(size 1.75 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "1" smd rect
-		(at 1.75 -2.75)
-		(size 1.5 2.5)
+		(at 1.625 -2.75)
+		(size 1.75 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
-		(at -1.75 2.75)
-		(size 1.5 2.5)
+		(at -1.625 2.75)
+		(size 1.75 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at 1.75 2.75)
-		(size 1.5 2.5)
+		(at 1.625 2.75)
+		(size 1.75 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/CMC_SXN_SMCM7060_4Pin_6.0x7.0mm.stpZ"

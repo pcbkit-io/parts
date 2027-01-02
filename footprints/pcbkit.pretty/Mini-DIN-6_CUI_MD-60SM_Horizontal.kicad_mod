@@ -107,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.9 13.06)
-			(xy -1.14 13.39)
-			(xy -0.66 13.39)
+			(xy -1.3 9.56)
+			(xy -1.54 9.89)
+			(xy -1.06 9.89)
 		)
 		(stroke
 			(width 0.12)
@@ -190,8 +190,8 @@
 	)
 	(pad "SH" thru_hole oval
 		(at 0 4.7)
-		(size 2.8 1.2)
-		(drill oval 2.2 0.7)
+		(size 3.1 1.2)
+		(drill oval 2.5 0.7)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Mini-DIN-6_CUI_MD-60SM_Horizontal.stpZ"

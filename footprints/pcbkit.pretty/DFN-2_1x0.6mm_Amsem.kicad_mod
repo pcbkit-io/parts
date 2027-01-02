@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -0.61 -0.51)
-		(end 0.76 -0.51)
+		(start -0.61 -0.56)
+		(end 0.76 -0.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 0.76 -0.51)
-		(end 0.76 0.51)
+		(start 0.76 -0.56)
+		(end 0.76 0.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.61 0.51)
-		(end 0.76 0.51)
+		(start -0.61 0.56)
+		(end 0.76 0.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -93,12 +93,12 @@
 	)
 	(pad "1" smd rect
 		(at -0.325 0)
-		(size 0.35 0.5)
+		(size 0.35 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
 		(at 0.325 0)
-		(size 0.35 0.5)
+		(size 0.35 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/DFN-2_1x0.6mm_Amsem.stpZ"

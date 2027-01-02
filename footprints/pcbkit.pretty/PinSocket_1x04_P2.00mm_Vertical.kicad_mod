@@ -6,7 +6,7 @@
 	(descr "PinSocket_1x04_P2.00mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "PM200V-11-04-H43 1x4 pin socket 2 mm")
 	(property "Reference" "REF**"
-		(at 0 -4.95 0)
+		(at 0 -5.15 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_1x04_P2.00mm_Vertical"
-		(at 0 4.95 0)
+		(at 0 5.15 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1 -3.5)
-			(xy -0.5 -4)
-			(xy 1 -4)
-			(xy 1 4)
-			(xy -1 4)
+			(xy -1.2 -3.6)
+			(xy -0.6 -4.2)
+			(xy 1.2 -4.2)
+			(xy 1.2 4.2)
+			(xy -1.2 4.2)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.11 -4.11)
-		(end 1.11 -4.11)
+		(start -1.31 -4.31)
+		(end 1.31 -4.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.11 -4.11)
-		(end 1.11 4.11)
+		(start 1.31 -4.31)
+		(end 1.31 4.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.11 4.11)
-		(end 1.11 4.11)
+		(start -1.31 4.31)
+		(end 1.31 4.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.11 -4.11)
-		(end -1.11 4.11)
+		(start -1.31 -4.31)
+		(end -1.31 4.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.3375 -4.06)
-			(xy -0.5775 -4.39)
-			(xy -0.0975 -4.39)
+			(xy -0.3375 -4.26)
+			(xy -0.5775 -4.59)
+			(xy -0.0975 -4.59)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.25 -4.25)
-			(xy 1.25 -4.25)
-			(xy 1.25 4.25)
-			(xy -1.25 4.25)
+			(xy -1.45 -4.45)
+			(xy 1.45 -4.45)
+			(xy 1.45 4.45)
+			(xy -1.45 4.45)
 		)
 		(stroke
 			(width 0.05)

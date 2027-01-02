@@ -536,14 +536,14 @@
 	)
 	(pad "65" smd rect
 		(at 0 0)
-		(size 5.65 4.85)
+		(size 5.65 4.75)
 		(layers "F.Cu" "F.Mask")
 	)
 	(pad "" smd roundrect
 		(at 0 0)
-		(size 4.56 3.91)
+		(size 4.56 3.83)
 		(layers "F.Paste")
-		(roundrect_rratio 0.063939)
+		(roundrect_rratio 0.065274)
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Atmel_PI_QFN-64-1EP_9x9mm_P0.5mm_EP5.65x4.85mm.stpZ"
 		(offset

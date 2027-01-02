@@ -53,9 +53,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.8 -0.703)
-			(xy -1.04 -1.033)
-			(xy -0.56 -1.033)
+			(xy -0.815 -0.703)
+			(xy -1.055 -1.033)
+			(xy -0.575 -1.033)
 		)
 		(stroke
 			(width 0.12)
@@ -80,32 +80,32 @@
 	)
 	(pad "A1" smd circle
 		(at -0.2 -0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A2" smd circle
 		(at 0.2 -0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B1" smd circle
 		(at -0.2 0)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B2" smd circle
 		(at 0.2 0)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "C1" smd circle
 		(at -0.2 0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "C2" smd circle
 		(at 0.2 0.4)
-		(size 0.2 0.2)
+		(size 0.23 0.23)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Texas_YBG0006_DSBGA-6_0.79x1.29mm_Layout2x3_P0.4mm.stpZ"

@@ -6,7 +6,7 @@
 	(descr "Diode_Bridge_Yangjie_KBU. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -4.43 0)
+		(at 0 -5.75 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Diode_Bridge_Yangjie_KBU"
-		(at 0 4.43 0)
+		(at 0 3.1 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -11.6 -3.475)
-			(xy 10.6 -3.475)
-			(xy 11.6 -2.475)
-			(xy 11.6 3.475)
-			(xy -11.6 3.475)
+			(xy -11.6 -4.8)
+			(xy 11.6 -4.8)
+			(xy 11.6 1.15)
+			(xy 10.6 2.15)
+			(xy -11.6 2.15)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -1.325 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -11.71 -3.585)
-		(end 11.71 -3.585)
+		(start -11.71 -4.91)
+		(end 11.71 -4.91)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.71 -3.585)
-		(end 11.71 3.585)
+		(start 11.71 -4.91)
+		(end 11.71 2.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.71 3.585)
-		(end 11.71 3.585)
+		(start -11.71 2.26)
+		(end 11.71 2.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.71 -3.585)
-		(end -11.71 3.585)
+		(start -11.71 -4.91)
+		(end -11.71 2.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 6.92 -3.635)
-			(xy 6.68 -3.305)
-			(xy 7.16 -3.305)
+			(xy 6.92 2.21)
+			(xy 6.68 2.54)
+			(xy 7.16 2.54)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -11.85 -3.73)
-			(xy 11.85 -3.73)
-			(xy 11.85 3.73)
-			(xy -11.85 3.73)
+			(xy -11.85 -5.05)
+			(xy 11.85 -5.05)
+			(xy 11.85 2.4)
+			(xy -11.85 2.4)
 		)
 		(stroke
 			(width 0.05)

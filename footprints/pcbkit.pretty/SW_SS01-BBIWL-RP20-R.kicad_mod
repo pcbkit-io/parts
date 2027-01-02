@@ -6,7 +6,7 @@
 	(descr "SW_SS01-BBIWL-RP20-R. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "SS01-BBIWL-RP20-R")
 	(property "Reference" "REF**"
-		(at 0 -3.1 0)
+		(at 0 -6.15 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -4.25 -2.15)
-			(xy 4.25 -2.15)
-			(xy 4.25 11.15)
-			(xy -4.25 11.15)
+			(xy -4.25 -5.2)
+			(xy 4.25 -5.2)
+			(xy 4.25 5.1)
+			(xy -4.25 5.1)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 4.5 90)
+		(at 0 -0.05 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -4.36 -2.26)
-		(end 4.36 -2.26)
+		(start -4.36 -5.31)
+		(end 4.36 -5.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.36 -2.26)
-		(end 4.36 11.26)
+		(start 4.36 -5.31)
+		(end 4.36 5.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.36 11.26)
-		(end 4.36 11.26)
+		(start -4.36 5.21)
+		(end 4.36 5.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.36 -2.26)
-		(end -4.36 11.26)
+		(start -4.36 -5.31)
+		(end -4.36 5.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,14 +88,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.5 -2.4)
-			(xy 4.5 -2.4)
-			(xy 4.5 11.4)
-			(xy 3.35 11.4)
+			(xy -4.5 -5.45)
+			(xy 4.5 -5.45)
+			(xy 4.5 5.35)
+			(xy 3.35 5.35)
 			(xy 3.35 15.2)
 			(xy -3.35 15.2)
-			(xy -3.35 11.4)
-			(xy -4.5 11.4)
+			(xy -3.35 5.35)
+			(xy -4.5 5.35)
 		)
 		(stroke
 			(width 0.05)

@@ -6,7 +6,7 @@
 	(descr "HCTL_HC-MX3.0-2x2AW_2x02_P3.00mm_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "HC-MX3.0-2*2AW")
 	(property "Reference" "REF**"
-		(at 0 -10.67 0)
+		(at 0 -11.37 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -4.8 -9.72)
-			(xy 4.8 -9.72)
-			(xy 4.8 0.18)
-			(xy -3.8 0.18)
-			(xy -4.8 -0.82)
+			(xy -4.8 -10.42)
+			(xy 4.8 -10.42)
+			(xy 4.8 -0.52)
+			(xy -3.8 -0.52)
+			(xy -4.8 -1.52)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -4.77 90)
+		(at 0 -5.47 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -4.91 -9.83)
-		(end 4.91 -9.83)
+		(start -4.91 -10.53)
+		(end 4.91 -10.53)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.91 -9.83)
-		(end 4.91 0.29)
+		(start 4.91 -10.53)
+		(end 4.91 -0.41)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.91 0.29)
-		(end 4.91 0.29)
+		(start -4.91 -0.41)
+		(end 4.91 -0.41)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.91 -9.83)
-		(end -4.91 0.29)
+		(start -4.91 -10.53)
+		(end -4.91 -0.41)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.75 0.24)
-			(xy -2.99 0.57)
-			(xy -2.51 0.57)
+			(xy -1.125 -0.46)
+			(xy -1.365 -0.13)
+			(xy -0.885 -0.13)
 		)
 		(stroke
 			(width 0.12)
@@ -102,14 +102,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.05 -9.97)
-			(xy 5.05 -9.97)
-			(xy 5.05 0.43)
-			(xy 2.5 0.43)
+			(xy -5.05 -10.67)
+			(xy 5.05 -10.67)
+			(xy 5.05 -0.27)
+			(xy 2.5 -0.27)
 			(xy 2.5 2.5)
 			(xy -2.5 2.5)
-			(xy -2.5 0.43)
-			(xy -5.05 0.43)
+			(xy -2.5 -0.27)
+			(xy -5.05 -0.27)
 		)
 		(stroke
 			(width 0.05)

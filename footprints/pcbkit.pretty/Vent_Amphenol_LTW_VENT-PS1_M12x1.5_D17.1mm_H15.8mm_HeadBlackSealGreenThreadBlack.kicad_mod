@@ -6,7 +6,7 @@
 	(descr "Vent_Amphenol_LTW_VENT-PS1_M12x1.5_D17.1mm_H15.8mm_HeadBlackSealGreenThreadBlack. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Amphenol LTW VENT-PS1 M12 screw vent")
 	(property "Reference" "REF**"
-		(at 0 -9.5 0)
+		(at 0 -9.47 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Vent_Amphenol_LTW_VENT-PS1_M12x1.5_D17.1mm_H15.8mm_HeadBlackSealGreenThreadBlack"
-		(at 0 9.5 0)
+		(at 0 9.47 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,18 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -8.55 -8.55)
-			(xy 8.55 -8.55)
-			(xy 8.55 8.55)
-			(xy -8.55 8.55)
+			(xy -8.1 -3)
+			(xy -6.6481 -5.5148)
+			(xy -1.4519 -8.5148)
+			(xy 1.4519 -8.5148)
+			(xy 6.6481 -5.5148)
+			(xy 8.1 -3)
+			(xy 8.1 3)
+			(xy 6.6481 5.5148)
+			(xy 1.4519 8.5148)
+			(xy -1.4519 8.5148)
+			(xy -6.6481 5.5148)
+			(xy -8.1 3)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +49,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 0 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +59,8 @@
 		)
 	)
 	(fp_line
-		(start -8.66 -8.66)
-		(end 8.66 -8.66)
+		(start 6.728626 -5.595326)
+		(end 8.21 -3.029474)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +68,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.66 -8.66)
-		(end 8.66 8.66)
+		(start 8.21 -3.029474)
+		(end 8.21 3.029474)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +77,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.66 8.66)
-		(end 8.66 8.66)
+		(start 8.21 3.029474)
+		(end 6.728626 5.595326)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +86,80 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.66 -8.66)
-		(end -8.66 8.66)
+		(start 6.728626 5.595326)
+		(end 1.481374 8.6248)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.481374 8.6248)
+		(end -1.481374 8.6248)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.481374 8.6248)
+		(end -6.728626 5.595326)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.728626 5.595326)
+		(end -8.21 3.029474)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -8.21 3.029474)
+		(end -8.21 -3.029474)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -8.21 -3.029474)
+		(end -6.728626 -5.595326)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.728626 -5.595326)
+		(end -1.481374 -8.6248)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.481374 -8.6248)
+		(end 1.481374 -8.6248)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.481374 -8.6248)
+		(end 6.728626 -5.595326)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,10 +168,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -8.8 -8.8)
-			(xy 8.8 -8.8)
-			(xy 8.8 8.8)
-			(xy -8.8 8.8)
+			(xy 6.831113 -5.697813)
+			(xy 8.35 -3.066986)
+			(xy 8.35 3.066986)
+			(xy 6.831113 5.697813)
+			(xy 1.518887 8.7648)
+			(xy -1.518887 8.7648)
+			(xy -6.831113 5.697813)
+			(xy -8.35 3.066986)
+			(xy -8.35 -3.066986)
+			(xy -6.831113 -5.697813)
+			(xy -1.518887 -8.7648)
+			(xy 1.518887 -8.7648)
 		)
 		(stroke
 			(width 0.05)

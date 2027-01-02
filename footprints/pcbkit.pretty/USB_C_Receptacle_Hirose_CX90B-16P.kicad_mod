@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_C_Receptacle_Hirose_CX90B-16P"
-		(at 0 4.44 0)
+		(at 0 5.34 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -4.47 -1.75)
-			(xy -3.47 -2.75)
-			(xy 4.47 -2.75)
-			(xy 4.47 3.49)
-			(xy -4.47 3.49)
+			(xy -4.47 -1.41)
+			(xy -3.47 -2.41)
+			(xy 4.47 -2.41)
+			(xy 4.47 4.39)
+			(xy -4.47 4.39)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0.37 0)
+		(at 0 0.99 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -50,15 +50,6 @@
 				(thickness 0.15)
 			)
 		)
-	)
-	(fp_line
-		(start -3.81 -2.86)
-		(end 3.81 -2.86)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
 	)
 	(fp_line
 		(start 4.58 -0.0025)
@@ -71,7 +62,7 @@
 	)
 	(fp_line
 		(start 4.58 3.3975)
-		(end 4.58 3.6)
+		(end 4.58 4.5)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.58 3.6)
-		(end 4.58 3.6)
+		(start -4.58 4.5)
+		(end 4.58 4.5)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,24 +89,11 @@
 	)
 	(fp_line
 		(start -4.58 3.3975)
-		(end -4.58 3.6)
+		(end -4.58 4.5)
 		(stroke
 			(width 0.12)
 			(type solid)
 		)
-		(layer "F.SilkS")
-	)
-	(fp_poly
-		(pts
-			(xy -3.4925 -2.81)
-			(xy -3.7325 -3.14)
-			(xy -3.2525 -3.14)
-		)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(fill yes)
 		(layer "F.SilkS")
 	)
 	(fp_poly
@@ -124,8 +102,8 @@
 			(xy 5.42 -3.12)
 			(xy 5.42 3.39)
 			(xy 4.72 3.39)
-			(xy 4.72 3.74)
-			(xy -4.72 3.74)
+			(xy 4.72 4.64)
+			(xy -4.72 4.64)
 			(xy -4.72 3.39)
 			(xy -5.42 3.39)
 		)

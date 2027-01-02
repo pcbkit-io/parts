@@ -6,7 +6,7 @@
 	(descr "CJT_C3030WR-7P_1x07_P3.00mm_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "C3030WR-7P CJT 3 mm 7 pin right angle")
 	(property "Reference" "REF**"
-		(at 0 -10.05 0)
+		(at 0 -9.87 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -12.325 -9.1)
-			(xy 12.325 -9.1)
-			(xy 12.325 0.7)
-			(xy -11.325 0.7)
-			(xy -12.325 -0.3)
+			(xy -12.325 -8.92)
+			(xy 12.325 -8.92)
+			(xy 12.325 0.88)
+			(xy -11.325 0.88)
+			(xy -12.325 -0.12)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -4.2 0)
+		(at 0 -4.02 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -12.435 -9.21)
-		(end 12.435 -9.21)
+		(start -12.435 -9.03)
+		(end 12.435 -9.03)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 12.435 -9.21)
-		(end 12.435 0.81)
+		(start 12.435 -9.03)
+		(end 12.435 0.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -12.435 0.81)
-		(end -10.135 0.81)
+		(start -12.435 0.99)
+		(end -10.135 0.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.865 0.81)
-		(end -7.135 0.81)
+		(start -7.865 0.99)
+		(end -7.135 0.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.865 0.81)
-		(end -4.135 0.81)
+		(start -4.865 0.99)
+		(end -4.135 0.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.865 0.81)
-		(end -1.135 0.81)
+		(start -1.865 0.99)
+		(end -1.135 0.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,8 +106,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.135 0.81)
-		(end 1.865 0.81)
+		(start 1.135 0.99)
+		(end 1.865 0.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -115,8 +115,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.135 0.81)
-		(end 4.865 0.81)
+		(start 4.135 0.99)
+		(end 4.865 0.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -124,8 +124,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.135 0.81)
-		(end 7.865 0.81)
+		(start 7.135 0.99)
+		(end 7.865 0.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -133,8 +133,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 10.135 0.81)
-		(end 12.435 0.81)
+		(start 10.135 0.99)
+		(end 12.435 0.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -142,8 +142,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -12.435 -9.21)
-		(end -12.435 0.81)
+		(start -12.435 -9.03)
+		(end -12.435 0.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -152,9 +152,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -10.375 0.76)
-			(xy -10.615 1.09)
-			(xy -10.135 1.09)
+			(xy -10.375 0.94)
+			(xy -10.615 1.27)
+			(xy -10.135 1.27)
 		)
 		(stroke
 			(width 0.12)
@@ -165,14 +165,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -12.58 -9.35)
-			(xy 12.58 -9.35)
-			(xy 12.58 0.95)
-			(xy 10.13 0.95)
+			(xy -12.58 -9.17)
+			(xy 12.58 -9.17)
+			(xy 12.58 1.13)
+			(xy 10.13 1.13)
 			(xy 10.13 1.2)
 			(xy -10.13 1.2)
-			(xy -10.13 0.95)
-			(xy -12.58 0.95)
+			(xy -10.13 1.13)
+			(xy -12.58 1.13)
 		)
 		(stroke
 			(width 0.05)

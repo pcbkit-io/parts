@@ -6,7 +6,7 @@
 	(descr "CJT_A2001WV-4P_1x04_P2.00mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -2.63 0)
+		(at 0 -2.7 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "CJT_A2001WV-4P_1x04_P2.00mm_Vertical"
-		(at 0 3.97 0)
+		(at 0 3.9 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -2 -0.68)
-			(xy -1 -1.68)
-			(xy 8 -1.68)
-			(xy 8 3.02)
-			(xy -2 3.02)
+			(xy -2 -0.75)
+			(xy -1 -1.75)
+			(xy 8 -1.75)
+			(xy 8 2.95)
+			(xy -2 2.95)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 3 0.67 0)
+		(at 3 0.6 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -2.11 -1.79)
-		(end 8.11 -1.79)
+		(start -2.11 -1.86)
+		(end 8.11 -1.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.11 -1.79)
-		(end 8.11 3.13)
+		(start 8.11 -1.86)
+		(end 8.11 3.06)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.11 3.13)
-		(end 8.11 3.13)
+		(start -2.11 3.06)
+		(end 8.11 3.06)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.11 -1.79)
-		(end -2.11 3.13)
+		(start -2.11 -1.86)
+		(end -2.11 3.06)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.3 -1.74)
-			(xy 0.06 -2.07)
-			(xy 0.54 -2.07)
+			(xy 0.3 -1.81)
+			(xy 0.06 -2.14)
+			(xy 0.54 -2.14)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.25 -1.93)
-			(xy 8.25 -1.93)
-			(xy 8.25 3.27)
-			(xy -2.25 3.27)
+			(xy -2.25 -2)
+			(xy 8.25 -2)
+			(xy 8.25 3.2)
+			(xy -2.25 3.2)
 		)
 		(stroke
 			(width 0.05)

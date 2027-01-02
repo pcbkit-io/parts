@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "microSD_SOFNG_TF-021B_Push-Pull"
-		(at 0 0.95 0)
+		(at 0 1.12 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -89,7 +89,7 @@
 	)
 	(fp_line
 		(start -5.485 -5.61)
-		(end -5.485 -4.06)
+		(end -5.485 -3.89)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -117,8 +117,8 @@
 			(xy 6.23 -5.75)
 			(xy 6.23 -5.08)
 			(xy 6.44 -5.08)
-			(xy 6.44 0.25)
-			(xy -5.83 0.25)
+			(xy 6.44 0.42)
+			(xy -5.83 0.42)
 		)
 		(stroke
 			(width 0.05)
@@ -168,7 +168,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "SH" smd rect
-		(at -5 -1.9)
+		(at -5 -1.73)
 		(size 1.15 3.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

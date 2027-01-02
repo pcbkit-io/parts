@@ -6,7 +6,7 @@
 	(descr "Boomele_CH3.96-2A_1x02_P3.96mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "CH3.96-2A CH 2 pin vertical wafer")
 	(property "Reference" "REF**"
-		(at 0 -4.29 0)
+		(at 0 -6.05 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Boomele_CH3.96-2A_1x02_P3.96mm_Vertical"
-		(at 0 7.31 0)
+		(at 0 5.55 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.98 -3.34)
-			(xy 5.94 -3.34)
-			(xy 5.94 6.36)
-			(xy -1.98 6.36)
+			(xy -1.98 -5.1)
+			(xy 5.94 -5.1)
+			(xy 5.94 4.6)
+			(xy -1.98 4.6)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 1.98 1.51 90)
+		(at 1.98 -0.25 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -2.09 -3.45)
-		(end 6.05 -3.45)
+		(start -2.09 -5.21)
+		(end 6.05 -5.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.05 -3.45)
-		(end 6.05 6.47)
+		(start 6.05 -5.21)
+		(end 6.05 4.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.09 6.47)
-		(end 6.05 6.47)
+		(start -2.09 4.71)
+		(end 6.05 4.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.09 -3.45)
-		(end -2.09 6.47)
+		(start -2.09 -5.21)
+		(end -2.09 4.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,10 +88,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.23 -3.59)
-			(xy 6.19 -3.59)
-			(xy 6.19 6.61)
-			(xy -2.23 6.61)
+			(xy -2.23 -5.35)
+			(xy 6.19 -5.35)
+			(xy 6.19 4.85)
+			(xy -2.23 4.85)
 		)
 		(stroke
 			(width 0.05)

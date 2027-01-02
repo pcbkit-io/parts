@@ -6,7 +6,7 @@
 	(descr "Speaker_FUET_FS-1540_15x15mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "FS-1540 15 x 15 mm SMD speaker")
 	(property "Reference" "REF**"
-		(at 0 -8.45 0)
+		(at 0 -8.9 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Speaker_FUET_FS-1540_15x15mm"
-		(at 0 8.45 0)
+		(at 0 8 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -7.5 -7.5)
-			(xy 7.5 -7.5)
-			(xy 7.5 7.5)
-			(xy -6.5 7.5)
-			(xy -7.5 6.5)
+			(xy -7.5 -7.95)
+			(xy 7.5 -7.95)
+			(xy 7.5 7.05)
+			(xy -7.5 7.05)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -0.45 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -7.61 -7.61)
-		(end 7.61 -7.61)
+		(start -7.61 -8.06)
+		(end 7.61 -8.06)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.61 -7.61)
-		(end 7.61 7.61)
+		(start 7.61 -8.06)
+		(end 7.61 -7.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.61 7.61)
-		(end 7.61 7.61)
+		(start 7.61 -2.99)
+		(end 7.61 2.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +78,44 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.61 -7.61)
-		(end -7.61 7.61)
+		(start -7.61 7.16)
+		(end 7.61 7.16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.61 -8.06)
+		(end -7.61 -7.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.61 -2.99)
+		(end -7.61 2.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.52 5)
+		(end -8.32 5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -8.92 4.4)
+		(end -8.92 5.6)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,23 +124,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.5 7.56)
-			(xy -5.74 7.89)
-			(xy -5.26 7.89)
-		)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(fill yes)
-		(layer "F.SilkS")
-	)
-	(fp_poly
-		(pts
-			(xy -7.75 -7.75)
-			(xy 7.75 -7.75)
-			(xy 7.75 7.75)
-			(xy -7.75 7.75)
+			(xy -8 -7)
+			(xy -7.75 -7)
+			(xy -7.75 -8.2)
+			(xy 7.75 -8.2)
+			(xy 7.75 -7)
+			(xy 8 -7)
+			(xy 8 7)
+			(xy 7.75 7)
+			(xy 7.75 7.3)
+			(xy -7.75 7.3)
+			(xy -7.75 7)
+			(xy -8 7)
 		)
 		(stroke
 			(width 0.05)
@@ -115,22 +145,22 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at -5.95 5)
+		(at -6.85 5)
 		(size 1.8 3.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at 5.95 5)
+		(at 6.85 5)
 		(size 1.8 3.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(pad "MP" smd rect
-		(at 5.95 -5)
+	(pad "" smd rect
+		(at 6.85 -5)
 		(size 1.8 3.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(pad "MP" smd rect
-		(at -5.95 -5)
+	(pad "" smd rect
+		(at -6.85 -5)
 		(size 1.8 3.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

@@ -6,7 +6,7 @@
 	(descr "Megastar_ZX-HY2.0-4PLT_1x04-1MP_P2.00mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -2.45 0)
+		(at 0 -6.15 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Megastar_ZX-HY2.0-4PLT_1x04-1MP_P2.00mm_Vertical"
-		(at 0 5.85 0)
+		(at 0 2.45 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -6 0.8)
-			(xy -5 -0.2)
-			(xy 6 -0.2)
-			(xy 6 4.9)
-			(xy -6 4.9)
+			(xy -6 -5.2)
+			(xy 6 -5.2)
+			(xy 6 -0.11)
+			(xy -2.5 -0.11)
+			(xy -3 -0.61)
+			(xy -3.5 -0.11)
+			(xy -6 -0.11)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.35 0)
+		(at 0 -2.655 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -6.11 -0.31)
-		(end -4.01 -0.31)
+		(start -6.11 -5.31)
+		(end 6.11 -5.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.01 -0.31)
-		(end 6.11 -0.31)
+		(start 6.11 -5.31)
+		(end 6.11 -4.76)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +72,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.11 -0.31)
-		(end 6.11 1.24)
+		(start 6.11 -1.24)
+		(end 6.11 0)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +81,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.11 4.76)
-		(end 6.11 5.01)
+		(start -6.11 0)
+		(end -4.01 0)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +90,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.11 5.01)
-		(end 6.11 5.01)
+		(start 4.01 0)
+		(end 6.11 0)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +99,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.11 -0.31)
-		(end -6.11 1.24)
+		(start -6.11 -5.31)
+		(end -6.11 -4.76)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,8 +108,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.11 4.76)
-		(end -6.11 5.01)
+		(start -6.11 -1.24)
+		(end -6.11 0)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,9 +118,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.25 -0.26)
-			(xy -4.49 -0.59)
-			(xy -4.01 -0.59)
+			(xy -4.25 -0.05)
+			(xy -4.49 0.28)
+			(xy -4.01 0.28)
 		)
 		(stroke
 			(width 0.12)
@@ -129,14 +131,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -6.4 -1.75)
-			(xy 6.4 -1.75)
-			(xy 6.4 4.75)
-			(xy 6.25 4.75)
-			(xy 6.25 5.15)
-			(xy -6.25 5.15)
-			(xy -6.25 4.75)
-			(xy -6.4 4.75)
+			(xy -6.4 -4.75)
+			(xy -6.25 -4.75)
+			(xy -6.25 -5.45)
+			(xy 6.25 -5.45)
+			(xy 6.25 -4.75)
+			(xy 6.4 -4.75)
+			(xy 6.4 1.75)
+			(xy -6.4 1.75)
 		)
 		(stroke
 			(width 0.05)
@@ -170,13 +172,13 @@
 		(roundrect_rratio 0.25)
 	)
 	(pad "MP" smd roundrect
-		(at -5.35 3)
+		(at 5.35 -3)
 		(size 1.6 3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.2)
 	)
 	(pad "MP" smd roundrect
-		(at 5.35 3)
+		(at -5.35 -3)
 		(size 1.6 3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.2)

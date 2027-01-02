@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "FFC-FPC_SHOU-HAN_FPC0509_1x06_P0.50mm"
-		(at 0 4.06 0)
+		(at 0 4 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -2.5 0.935)
-			(xy -1.775 0.21)
-			(xy 2.5 0.21)
-			(xy 2.5 3.11)
-			(xy -2.5 3.11)
+			(xy -2.5 0.875)
+			(xy -1.775 0.15)
+			(xy 2.5 0.15)
+			(xy 2.5 3.05)
+			(xy -2.5 3.05)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 1.66 0)
+		(at 0 1.6 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -2.61 0.1)
-		(end -1.66 0.1)
+		(start -2.61 0.04)
+		(end -1.66 0.04)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.66 0.1)
-		(end 2.61 0.1)
+		(start 1.66 0.04)
+		(end 2.61 0.04)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +70,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.61 0.1)
+		(start 2.61 0.04)
 		(end 2.61 1.84)
 		(stroke
 			(width 0.12)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.61 3.22)
-		(end 2.61 3.22)
+		(start -2.61 3.16)
+		(end 2.61 3.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.61 0.1)
+		(start -2.61 0.04)
 		(end -2.61 1.84)
 		(stroke
 			(width 0.12)
@@ -98,9 +98,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.9 0.15)
-			(xy -2.14 -0.18)
-			(xy -1.66 -0.18)
+			(xy -1.9 0.09)
+			(xy -2.14 -0.24)
+			(xy -1.66 -0.24)
 		)
 		(stroke
 			(width 0.12)
@@ -111,14 +111,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.75 -0.04)
-			(xy -2.62 -0.04)
+			(xy -2.75 -0.1)
+			(xy -2.62 -0.1)
 			(xy -2.62 -0.65)
 			(xy 2.62 -0.65)
-			(xy 2.62 -0.04)
-			(xy 2.75 -0.04)
-			(xy 2.75 3.36)
-			(xy -2.75 3.36)
+			(xy 2.62 -0.1)
+			(xy 2.75 -0.1)
+			(xy 2.75 3.3)
+			(xy -2.75 3.3)
 		)
 		(stroke
 			(width 0.05)

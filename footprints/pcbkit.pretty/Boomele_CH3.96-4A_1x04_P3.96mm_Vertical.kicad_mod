@@ -6,7 +6,7 @@
 	(descr "Boomele_CH3.96-4A_1x04_P3.96mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "CH3.96-4A CH 4 pin vertical wafer")
 	(property "Reference" "REF**"
-		(at 0 -4.29 0)
+		(at 0 -6.05 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Boomele_CH3.96-4A_1x04_P3.96mm_Vertical"
-		(at 0 7.31 0)
+		(at 0 5.55 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,25 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.98 -2.34)
-			(xy -0.98 -3.34)
-			(xy 13.86 -3.34)
-			(xy 13.86 6.36)
-			(xy -1.98 6.36)
+			(xy -1.98 3.5)
+			(xy -1.98 2.3)
+			(xy -0.57 -0.57)
+			(xy 13.86 -5.1)
+			(xy 13.86 4.6)
+			(xy -1.98 4.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -1.088456 0.485298)
+			(xy -0.368424 0.015506)
+			(xy -0.647508 -0.412235)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +56,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 5.94 1.51 0)
+		(at 5.94 -0.25 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +66,8 @@
 		)
 	)
 	(fp_line
-		(start -2.09 -3.45)
-		(end 13.97 -3.45)
+		(start 13.97 4.71)
+		(end -2.09 4.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +75,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 13.97 -3.45)
-		(end 13.97 6.47)
+		(start -2.09 4.71)
+		(end -2.09 2.274438)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +84,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.09 6.47)
-		(end 13.97 6.47)
+		(start -2.09 2.274438)
+		(end -1.615174 1.307948)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +93,26 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.09 -3.45)
-		(end -2.09 6.47)
+		(start 1.620036 -1.37281)
+		(end 2.344262 -1.600166)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.382379 -1.612132)
+		(end 13.97 -5.249825)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 13.97 -5.249825)
+		(end 13.97 4.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +121,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.675 -3.4)
-			(xy 0.435 -3.73)
-			(xy 0.915 -3.73)
+			(xy 0.675 4.66)
+			(xy 0.435 4.99)
+			(xy 0.915 4.99)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +134,13 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.23 -3.59)
-			(xy 14.11 -3.59)
-			(xy 14.11 6.61)
-			(xy -2.23 6.61)
+			(xy 14.11 4.85)
+			(xy -2.23 4.85)
+			(xy -2.23 2.241905)
+			(xy -1.6 0.959564)
+			(xy -1.6 -1.6)
+			(xy 1.876316 -1.6)
+			(xy 14.11 -5.440512)
 		)
 		(stroke
 			(width 0.05)

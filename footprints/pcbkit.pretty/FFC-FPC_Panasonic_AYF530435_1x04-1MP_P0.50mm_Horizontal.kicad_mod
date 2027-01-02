@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "FFC-FPC_Panasonic_AYF530435_1x04-1MP_P0.50mm_Horizontal"
-		(at 0 3.85 0)
+		(at 0 3.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,29 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -2 0.41)
-			(xy -1.2 -0.39)
-			(xy 2 -0.39)
-			(xy 2 2.81)
-			(xy -2 2.81)
+			(xy -2 -0.11)
+			(xy -1.51 -0.2)
+			(xy 1.51 -0.2)
+			(xy 2 -0.11)
+			(xy 2 2)
+			(xy 1.755 2.7)
+			(xy 1.57 3)
+			(xy -1.57 3)
+			(xy -1.755 2.7)
+			(xy -2 2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -1.257143 -0.2)
+			(xy -0.668254 0.152592)
+			(xy -0.457143 -0.2)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +60,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 1.21 0)
+		(at 0 1.4 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +70,8 @@
 		)
 	)
 	(fp_line
-		(start -2.11 -0.5)
-		(end -1.16 -0.5)
+		(start 2.11 -0.201636)
+		(end 2.11 1.82045)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.16 -0.5)
-		(end 2.11 -0.5)
+		(start 1.273288 3.11)
+		(end -1.273288 3.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.11 -0.5)
-		(end 2.11 1.84)
+		(start -2.11 1.82045)
+		(end -2.11 -0.201636)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.29 2.92)
-		(end 1.29 2.92)
+		(start -2.11 -0.201636)
+		(end -1.520018 -0.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +106,26 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.11 -0.5)
-		(end -2.11 1.84)
+		(start -1.520018 -0.31)
+		(end -1.162367 -0.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.162367 -0.31)
+		(end 1.520018 -0.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.520018 -0.31)
+		(end 2.11 -0.201636)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +134,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.4 -0.45)
-			(xy -1.64 -0.78)
-			(xy -1.16 -0.78)
+			(xy -1.4 -0.26)
+			(xy -1.64 -0.59)
+			(xy -1.16 -0.59)
 		)
 		(stroke
 			(width 0.12)
@@ -111,18 +147,24 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.25 -0.64)
-			(xy -2.2 -0.64)
-			(xy -2.2 -0.65)
-			(xy 2.2 -0.65)
-			(xy 2.2 -0.64)
-			(xy 2.25 -0.64)
-			(xy 2.25 3.06)
-			(xy 2.2 3.06)
+			(xy 1.150155 -0.45)
+			(xy 1.532769 -0.45)
+			(xy 2.25 -0.318264)
+			(xy 2.25 2.042486)
+			(xy 2.2 2.185343)
 			(xy 2.2 3.15)
+			(xy 1.771213 3.15)
+			(xy 1.709546 3.25)
+			(xy -1.709546 3.25)
+			(xy -1.771213 3.15)
 			(xy -2.2 3.15)
-			(xy -2.2 3.06)
-			(xy -2.25 3.06)
+			(xy -2.2 2.185343)
+			(xy -2.25 2.042486)
+			(xy -2.25 -0.318264)
+			(xy -1.532769 -0.45)
+			(xy -1.150155 -0.45)
+			(xy -1.066155 -0.65)
+			(xy 1.066155 -0.65)
 		)
 		(stroke
 			(width 0.05)

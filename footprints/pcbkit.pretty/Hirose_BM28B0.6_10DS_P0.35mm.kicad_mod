@@ -6,7 +6,7 @@
 	(descr "Hirose_BM28B0.6_10DS_P0.35mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "BM28B0.6-16DS/2-0.35V(51)")
 	(property "Reference" "REF**"
-		(at 0 -1.95 0)
+		(at 0 -1.9 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Hirose_BM28B0.6_10DS_P0.35mm"
-		(at 0 1.95 0)
+		(at 0 1.9 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -31,8 +31,10 @@
 			(xy -2.175 -0.85)
 			(xy 2.175 -0.85)
 			(xy 2.175 0.85)
-			(xy -1.75 0.85)
-			(xy -2.175 0.425)
+			(xy -0.4875 0.85)
+			(xy -0.7 0.6375)
+			(xy -0.9125 0.85)
+			(xy -2.175 0.85)
 		)
 		(stroke
 			(width 0.1)
@@ -107,9 +109,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.7 1.26)
-			(xy -0.94 1.59)
-			(xy -0.46 1.59)
+			(xy -0.7 1.21)
+			(xy -0.94 1.54)
+			(xy -0.46 1.54)
 		)
 		(stroke
 			(width 0.12)
@@ -122,14 +124,14 @@
 		(pts
 			(xy -2.43 -1.1)
 			(xy -1.92 -1.1)
-			(xy -1.92 -1.25)
-			(xy 1.92 -1.25)
+			(xy -1.92 -1.2)
+			(xy 1.92 -1.2)
 			(xy 1.92 -1.1)
 			(xy 2.43 -1.1)
 			(xy 2.43 1.1)
 			(xy 1.92 1.1)
-			(xy 1.92 1.25)
-			(xy -1.92 1.25)
+			(xy 1.92 1.2)
+			(xy -1.92 1.2)
 			(xy -1.92 1.1)
 			(xy -2.43 1.1)
 		)
@@ -141,53 +143,53 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at -0.7 0.795)
-		(size 0.18 0.41)
+		(at -0.7 0.785)
+		(size 0.18 0.33)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
-		(at -0.35 0.795)
-		(size 0.18 0.41)
+		(at -0.35 0.785)
+		(size 0.18 0.33)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "5" smd rect
-		(at 0 0.795)
-		(size 0.18 0.41)
+		(at 0 0.785)
+		(size 0.18 0.33)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "7" smd rect
-		(at 0.35 0.795)
-		(size 0.18 0.41)
+		(at 0.35 0.785)
+		(size 0.18 0.33)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "9" smd rect
-		(at 0.7 0.795)
-		(size 0.18 0.41)
+		(at 0.7 0.785)
+		(size 0.18 0.33)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at -0.7 -0.795)
-		(size 0.18 0.41)
+		(at -0.7 -0.785)
+		(size 0.18 0.33)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at -0.35 -0.795)
-		(size 0.18 0.41)
+		(at -0.35 -0.785)
+		(size 0.18 0.33)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "6" smd rect
-		(at 0 -0.795)
-		(size 0.18 0.41)
+		(at 0 -0.785)
+		(size 0.18 0.33)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "8" smd rect
-		(at 0.35 -0.795)
-		(size 0.18 0.41)
+		(at 0.35 -0.785)
+		(size 0.18 0.33)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "10" smd rect
-		(at 0.7 -0.795)
-		(size 0.18 0.41)
+		(at 0.7 -0.785)
+		(size 0.18 0.33)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "P1" smd rect

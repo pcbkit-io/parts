@@ -6,7 +6,7 @@
 	(descr "Converter_ACDC_YLPTEC_LS05-26BxxR3_SIP. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "YLPTEC LS05-26B..R3 open frame 33.5 x 13 mm upright AC-DC board")
 	(property "Reference" "REF**"
-		(at 0 -4.65 0)
+		(at 0 -3.95 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Converter_ACDC_YLPTEC_LS05-26BxxR3_SIP"
-		(at 0 10.25 0)
+		(at 0 9.85 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -0.75 -2.7)
-			(xy 0.25 -3.7)
-			(xy 32.75 -3.7)
-			(xy 32.75 9.3)
-			(xy -0.75 9.3)
+			(xy -0.75 -2)
+			(xy 0.25 -3)
+			(xy 32.75 -3)
+			(xy 32.75 8.9)
+			(xy -0.75 8.9)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 16 2.8 0)
+		(at 16 2.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -0.86 -3.81)
-		(end 32.86 -3.81)
+		(start -0.86 -3.11)
+		(end 32.86 -3.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,7 +61,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 32.86 -3.81)
+		(start 32.86 -3.11)
 		(end 32.86 -1.31)
 		(stroke
 			(width 0.12)
@@ -71,7 +71,7 @@
 	)
 	(fp_line
 		(start 32.86 1.31)
-		(end 32.86 9.41)
+		(end 32.86 9.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.86 9.41)
-		(end 32.86 9.41)
+		(start -0.86 9.01)
+		(end 32.86 9.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.86 -3.81)
+		(start -0.86 -3.11)
 		(end -0.86 -1.31)
 		(stroke
 			(width 0.12)
@@ -98,7 +98,7 @@
 	)
 	(fp_line
 		(start -0.86 1.31)
-		(end -0.86 9.41)
+		(end -0.86 9.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.725 -3.76)
-			(xy 0.485 -4.09)
-			(xy 0.965 -4.09)
+			(xy 0.725 -3.06)
+			(xy 0.485 -3.39)
+			(xy 0.965 -3.39)
 		)
 		(stroke
 			(width 0.12)
@@ -122,14 +122,14 @@
 		(pts
 			(xy -1.7 -1.3)
 			(xy -1 -1.3)
-			(xy -1 -3.95)
-			(xy 33 -3.95)
+			(xy -1 -3.25)
+			(xy 33 -3.25)
 			(xy 33 -1.3)
 			(xy 33.69 -1.3)
 			(xy 33.69 1.3)
 			(xy 33 1.3)
-			(xy 33 9.55)
-			(xy -1 9.55)
+			(xy 33 9.15)
+			(xy -1 9.15)
 			(xy -1 1.3)
 			(xy -1.7 1.3)
 		)

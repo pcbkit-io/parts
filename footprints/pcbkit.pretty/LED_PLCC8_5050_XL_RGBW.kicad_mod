@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -2.61 -2.61)
-		(end 2.61 -2.61)
+		(start -1.24 -2.61)
+		(end 1.24 -2.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,62 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.61 -1.44)
-		(end 2.61 -1.2)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 2.61 -0.12)
-		(end 2.61 0.12)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 2.61 1.2)
-		(end 2.61 1.44)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -2.61 2.61)
-		(end 2.61 2.61)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -2.61 -1.44)
-		(end -2.61 -1.2)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -2.61 -0.12)
-		(end -2.61 0.12)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -2.61 1.2)
-		(end -2.61 1.44)
+		(start -1.24 2.61)
+		(end 1.24 2.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -125,9 +71,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.82 -2.56)
-			(xy -2.06 -2.89)
-			(xy -1.58 -2.89)
+			(xy -3.28 -2.56)
+			(xy -3.52 -2.89)
+			(xy -3.04 -2.89)
 		)
 		(stroke
 			(width 0.12)
@@ -138,18 +84,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.03 -2.51)
-			(xy -2.75 -2.51)
+			(xy -3.03 -2.61)
+			(xy -2.75 -2.61)
 			(xy -2.75 -2.75)
 			(xy 2.75 -2.75)
-			(xy 2.75 -2.51)
-			(xy 3.03 -2.51)
-			(xy 3.03 2.51)
-			(xy 2.75 2.51)
+			(xy 2.75 -2.61)
+			(xy 3.03 -2.61)
+			(xy 3.03 2.61)
+			(xy 2.75 2.61)
 			(xy 2.75 2.75)
 			(xy -2.75 2.75)
-			(xy -2.75 2.51)
-			(xy -3.03 2.51)
+			(xy -2.75 2.61)
+			(xy -3.03 2.61)
 		)
 		(stroke
 			(width 0.05)
@@ -160,42 +106,42 @@
 	)
 	(pad "1" smd rect
 		(at -2.14 -1.98)
-		(size 1.28 0.56)
+		(size 1.28 0.76)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
 		(at -2.14 -0.66)
-		(size 1.28 0.56)
+		(size 1.28 0.76)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
 		(at -2.14 0.66)
-		(size 1.28 0.56)
+		(size 1.28 0.76)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
 		(at -2.14 1.98)
-		(size 1.28 0.56)
+		(size 1.28 0.76)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "5" smd rect
 		(at 2.14 -1.98)
-		(size 1.28 0.56)
+		(size 1.28 0.76)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "6" smd rect
 		(at 2.14 -0.66)
-		(size 1.28 0.56)
+		(size 1.28 0.76)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "7" smd rect
 		(at 2.14 0.66)
-		(size 1.28 0.56)
+		(size 1.28 0.76)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "8" smd rect
 		(at 2.14 1.98)
-		(size 1.28 0.56)
+		(size 1.28 0.76)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/LED_PLCC8_5050_XL_RGBW.stpZ"

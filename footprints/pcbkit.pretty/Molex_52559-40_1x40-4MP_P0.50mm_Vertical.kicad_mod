@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -12.45 -1.15)
-			(xy 12.45 -1.15)
-			(xy 12.45 1.15)
-			(xy -11.875 1.15)
-			(xy -12.45 0.575)
+			(xy -12.85 -1.85)
+			(xy 12.85 -1.85)
+			(xy 12.85 1.15)
+			(xy -9.375 1.15)
+			(xy -9.75 0.775)
+			(xy -10.125 1.15)
+			(xy -12.85 1.15)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -0.35 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -12.56 -1.26)
-		(end -11.41 -1.26)
+		(start -12.96 -1.96)
+		(end -11.41 -1.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -10.09 -1.26)
-		(end -9.81 -1.26)
+		(start -10.09 -1.96)
+		(end -9.81 -1.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +72,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.41 -1.26)
-		(end 12.56 -1.26)
+		(start 11.41 -1.96)
+		(end 12.96 -1.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +81,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 12.56 -1.26)
-		(end 12.56 1.26)
+		(start 12.96 -1.96)
+		(end 12.96 1.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +90,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -12.56 1.26)
+		(start -12.96 1.26)
 		(end -11.41 1.26)
 		(stroke
 			(width 0.12)
@@ -107,7 +109,7 @@
 	)
 	(fp_line
 		(start 11.41 1.26)
-		(end 12.56 1.26)
+		(end 12.96 1.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -115,8 +117,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -12.56 -1.26)
-		(end -12.56 1.26)
+		(start -12.96 -1.96)
+		(end -12.96 1.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -138,18 +140,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -12.7 -1.4)
-			(xy -11.4 -1.4)
+			(xy -13.1 -2.1)
+			(xy -11.4 -2.1)
 			(xy -11.4 -2.4)
 			(xy 11.4 -2.4)
-			(xy 11.4 -1.4)
-			(xy 12.7 -1.4)
-			(xy 12.7 1.4)
+			(xy 11.4 -2.1)
+			(xy 13.1 -2.1)
+			(xy 13.1 1.4)
 			(xy 11.4 1.4)
 			(xy 11.4 2.4)
 			(xy -11.4 2.4)
 			(xy -11.4 1.4)
-			(xy -12.7 1.4)
+			(xy -13.1 1.4)
 		)
 		(stroke
 			(width 0.05)

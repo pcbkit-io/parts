@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "FFC-FPC_Molex_200528_FD19_06P_P1.0mm"
-		(at 0 6.21 0)
+		(at 0 6.05 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -5.6 0.98)
-			(xy -4.6 -0.02)
-			(xy 5.6 -0.02)
-			(xy 5.6 5.26)
-			(xy -5.6 5.26)
+			(xy -5.6 0.85)
+			(xy -4.6 -0.15)
+			(xy 5.6 -0.15)
+			(xy 5.6 5.1)
+			(xy -5.6 5.1)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.62 0)
+		(at 0 2.475 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -5.71 -0.13)
-		(end -2.96 -0.13)
+		(start -5.71 -0.26)
+		(end -2.96 -0.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.96 -0.13)
-		(end 5.71 -0.13)
+		(start 2.96 -0.26)
+		(end 5.71 -0.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +70,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.71 -0.13)
+		(start 5.71 -0.26)
 		(end 5.71 1.79)
 		(stroke
 			(width 0.12)
@@ -80,7 +80,7 @@
 	)
 	(fp_line
 		(start 5.71 3.61)
-		(end 5.71 5.37)
+		(end 5.71 5.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.71 5.37)
-		(end 5.71 5.37)
+		(start -5.71 5.21)
+		(end 5.71 5.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,7 +97,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.71 -0.13)
+		(start -5.71 -0.26)
 		(end -5.71 1.79)
 		(stroke
 			(width 0.12)
@@ -107,7 +107,7 @@
 	)
 	(fp_line
 		(start -5.71 3.61)
-		(end -5.71 5.37)
+		(end -5.71 5.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,9 +116,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.2 -0.08)
-			(xy -3.44 -0.41)
-			(xy -2.96 -0.41)
+			(xy -3.2 -0.21)
+			(xy -3.44 -0.54)
+			(xy -2.96 -0.54)
 		)
 		(stroke
 			(width 0.12)
@@ -133,8 +133,8 @@
 			(xy 6.55 -0.75)
 			(xy 6.55 3.6)
 			(xy 5.85 3.6)
-			(xy 5.85 5.51)
-			(xy -5.85 5.51)
+			(xy 5.85 5.35)
+			(xy -5.85 5.35)
 			(xy -5.85 3.6)
 			(xy -6.55 3.6)
 		)

@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Molex_PicoBlade_53261-0771_1x07-1MP_P1.25mm_Horizontal"
-		(at 0 5.35 0)
+		(at 0 5.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -5.375 1.1)
-			(xy -4.375 0.1)
-			(xy 5.375 0.1)
-			(xy 5.375 4.4)
-			(xy -5.375 4.4)
+			(xy -5.25 1.8)
+			(xy -4.25 0.8)
+			(xy 5.25 0.8)
+			(xy 5.25 5)
+			(xy -5.25 5)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.25 0)
+		(at 0 2.9 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -5.485 -0.01)
-		(end -4.41 -0.01)
+		(start -5.36 0.69)
+		(end -4.41 0.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.41 -0.01)
-		(end 5.485 -0.01)
+		(start 4.41 0.69)
+		(end 5.36 0.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.485 -0.01)
-		(end 5.485 1.14)
+		(start 5.36 0.69)
+		(end 5.36 1.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.99 4.51)
-		(end 4.99 4.51)
+		(start 5.36 4.66)
+		(end 5.36 5.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,26 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.485 -0.01)
-		(end -5.485 1.14)
+		(start -5.36 5.11)
+		(end 5.36 5.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.36 0.69)
+		(end -5.36 1.14)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.36 4.66)
+		(end -5.36 5.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +116,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.65 0.04)
-			(xy -4.89 -0.29)
-			(xy -4.41 -0.29)
+			(xy -4.65 0.74)
+			(xy -4.89 0.41)
+			(xy -4.41 0.41)
 		)
 		(stroke
 			(width 0.12)
@@ -114,6 +132,10 @@
 			(xy -7.6 -1.05)
 			(xy 7.6 -1.05)
 			(xy 7.6 4.65)
+			(xy 5.5 4.65)
+			(xy 5.5 5.25)
+			(xy -5.5 5.25)
+			(xy -5.5 4.65)
 			(xy -7.6 4.65)
 		)
 		(stroke

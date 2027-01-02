@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -10.95 -1.825)
-			(xy -9.95 -2.825)
-			(xy 10.95 -2.825)
-			(xy 10.95 2.825)
-			(xy -10.95 2.825)
+			(xy -10.95 -5.25)
+			(xy -9.75 -5.25)
+			(xy -9.25 -4.75)
+			(xy -8.75 -5.25)
+			(xy 10.95 -5.25)
+			(xy 10.95 2.5)
+			(xy -10.95 2.5)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -1.375 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -11.06 -2.935)
-		(end 11.06 -2.935)
+		(start 5.16 -5.36)
+		(end 6.84 -5.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.06 -2.935)
-		(end 11.06 2.935)
+		(start 11.06 -2.865)
+		(end 11.06 2.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +72,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.06 2.935)
-		(end -9.41 2.935)
+		(start -11.06 2.61)
+		(end -9.41 2.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +81,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.41 2.935)
-		(end 7.09 2.935)
+		(start 5.41 2.61)
+		(end 7.09 2.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +90,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 9.41 2.935)
-		(end 11.06 2.935)
+		(start 9.41 2.61)
+		(end 11.06 2.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +99,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.06 -2.935)
-		(end -11.06 2.935)
+		(start -11.06 -2.865)
+		(end -11.06 2.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +109,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -9.175 -2.885)
-			(xy -9.415 -3.215)
-			(xy -8.935 -3.215)
+			(xy -9.25 -6.31)
+			(xy -9.49 -6.64)
+			(xy -9.01 -6.64)
 		)
 		(stroke
 			(width 0.12)
@@ -468,12 +470,12 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at -10.35 -4.675)
+		(at -10.35 -4.5)
 		(size 1.2 2.75)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at 10.35 -4.675)
+		(at 10.35 -4.5)
 		(size 1.2 2.75)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

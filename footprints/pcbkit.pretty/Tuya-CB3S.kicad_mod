@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Tuya-CB3S"
-		(at 0 13.65 0)
+		(at 0 13.45 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -62,7 +62,7 @@
 	)
 	(fp_line
 		(start 8.11 -12.11)
-		(end 8.11 -4.26)
+		(end 8.11 -4.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.11 -2.74)
-		(end 8.11 -2.26)
+		(start 8.11 -2.79)
+		(end 8.11 -2.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.11 -0.74)
-		(end 8.11 -0.26)
+		(start 8.11 -0.79)
+		(end 8.11 -0.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.11 1.26)
-		(end 8.11 1.74)
+		(start 8.11 1.21)
+		(end 8.11 1.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.11 3.26)
-		(end 8.11 3.74)
+		(start 8.11 3.21)
+		(end 8.11 3.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,8 +106,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.11 5.26)
-		(end 8.11 5.74)
+		(start 8.11 5.21)
+		(end 8.11 5.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -115,8 +115,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.11 7.26)
-		(end 8.11 7.74)
+		(start 8.11 7.21)
+		(end 8.11 7.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -124,8 +124,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.11 9.26)
-		(end 8.11 9.74)
+		(start 8.11 9.21)
+		(end 8.11 9.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -133,7 +133,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.11 11.26)
+		(start 8.11 11.21)
 		(end 8.11 12.11)
 		(stroke
 			(width 0.12)
@@ -143,7 +143,7 @@
 	)
 	(fp_line
 		(start -8.11 12.11)
-		(end -5.76 12.11)
+		(end -5.78 12.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -151,8 +151,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.24 12.11)
-		(end -3.76 12.11)
+		(start -4.26 12.11)
+		(end -3.78 12.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -160,8 +160,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.24 12.11)
-		(end -1.76 12.11)
+		(start -2.26 12.11)
+		(end -1.78 12.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -169,8 +169,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.24 12.11)
-		(end 0.24 12.11)
+		(start -0.26 12.11)
+		(end 0.22 12.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -178,8 +178,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.76 12.11)
-		(end 2.24 12.11)
+		(start 1.74 12.11)
+		(end 2.22 12.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -187,8 +187,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.76 12.11)
-		(end 4.24 12.11)
+		(start 3.74 12.11)
+		(end 4.22 12.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -196,7 +196,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.76 12.11)
+		(start 5.74 12.11)
 		(end 8.11 12.11)
 		(stroke
 			(width 0.12)
@@ -206,7 +206,7 @@
 	)
 	(fp_line
 		(start -8.11 -12.11)
-		(end -8.11 -4.26)
+		(end -8.11 -4.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -214,8 +214,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.11 -2.74)
-		(end -8.11 -2.26)
+		(start -8.11 -2.79)
+		(end -8.11 -2.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -223,8 +223,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.11 -0.74)
-		(end -8.11 -0.26)
+		(start -8.11 -0.79)
+		(end -8.11 -0.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -232,8 +232,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.11 1.26)
-		(end -8.11 1.74)
+		(start -8.11 1.21)
+		(end -8.11 1.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -241,8 +241,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.11 3.26)
-		(end -8.11 3.74)
+		(start -8.11 3.21)
+		(end -8.11 3.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -250,8 +250,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.11 5.26)
-		(end -8.11 5.74)
+		(start -8.11 5.21)
+		(end -8.11 5.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -259,8 +259,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.11 7.26)
-		(end -8.11 7.74)
+		(start -8.11 7.21)
+		(end -8.11 7.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -268,8 +268,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.11 9.26)
-		(end -8.11 9.74)
+		(start -8.11 9.21)
+		(end -8.11 9.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -277,7 +277,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.11 11.26)
+		(start -8.11 11.21)
 		(end -8.11 12.11)
 		(stroke
 			(width 0.12)
@@ -287,9 +287,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -7.2 -12.06)
-			(xy -7.44 -12.39)
-			(xy -6.96 -12.39)
+			(xy -9 -4.31)
+			(xy -9.24 -4.64)
+			(xy -8.76 -4.64)
 		)
 		(stroke
 			(width 0.12)
@@ -300,14 +300,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -8.95 -4.25)
-			(xy -8.25 -4.25)
+			(xy -8.75 -4.3)
+			(xy -8.25 -4.3)
 			(xy -8.25 -12.25)
 			(xy 8.25 -12.25)
-			(xy 8.25 -4.25)
-			(xy 8.95 -4.25)
-			(xy 8.95 12.95)
-			(xy -8.95 12.95)
+			(xy 8.25 -4.3)
+			(xy 8.75 -4.3)
+			(xy 8.75 12.75)
+			(xy -8.75 12.75)
 		)
 		(stroke
 			(width 0.05)
@@ -317,113 +317,113 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at -7.7 -3.5)
+		(at -7.5 -3.55)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at -7.7 -1.5)
+		(at -7.5 -1.55)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
-		(at -7.7 0.5)
+		(at -7.5 0.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at -7.7 2.5)
+		(at -7.5 2.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "5" smd rect
-		(at -7.7 4.5)
+		(at -7.5 4.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "6" smd rect
-		(at -7.7 6.5)
+		(at -7.5 6.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "7" smd rect
-		(at -7.7 8.5)
+		(at -7.5 8.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "8" smd rect
-		(at -7.7 10.5)
+		(at -7.5 10.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "9" smd rect
-		(at 7.7 10.5)
+		(at 7.5 10.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "10" smd rect
-		(at 7.7 8.5)
+		(at 7.5 8.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "11" smd rect
-		(at 7.7 6.5)
+		(at 7.5 6.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "12" smd rect
-		(at 7.7 4.5)
+		(at 7.5 4.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "13" smd rect
-		(at 7.7 2.5)
+		(at 7.5 2.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "14" smd rect
-		(at 7.7 0.5)
+		(at 7.5 0.45)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "15" smd rect
-		(at 7.7 -1.5)
+		(at 7.5 -1.55)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "16" smd rect
-		(at 7.7 -3.5)
+		(at 7.5 -3.55)
 		(size 2 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "17" smd rect
-		(at -5 12.05)
-		(size 1 1.3)
+		(at -5.02 11.5)
+		(size 1 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "18" smd rect
-		(at -3 12.05)
-		(size 1 1.3)
+		(at -3.02 11.5)
+		(size 1 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "19" smd rect
-		(at -1 12.05)
-		(size 1 1.3)
+		(at -1.02 11.5)
+		(size 1 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "20" smd rect
-		(at 1 12.05)
-		(size 1 1.3)
+		(at 0.98 11.5)
+		(size 1 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "21" smd rect
-		(at 3 12.05)
-		(size 1 1.3)
+		(at 2.98 11.5)
+		(size 1 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "22" smd rect
-		(at 5 12.05)
-		(size 1 1.3)
+		(at 4.98 11.5)
+		(size 1 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(zone
@@ -455,6 +455,90 @@
 				(xy 8 -11.95)
 				(xy 8 -5.73)
 				(xy -8 -5.73)
+			)
+		)
+	)
+	(zone
+		(layer "F.Cu")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 1.29 -3.26)
+				(xy 1.22185 -2.74236)
+				(xy 1.02205 -2.26)
+				(xy 0.70421 -1.84579)
+				(xy 0.29 -1.52795)
+				(xy -0.19236 -1.32815)
+				(xy -0.71 -1.26)
+				(xy -1.22764 -1.32815)
+				(xy -1.71 -1.52795)
+				(xy -2.12421 -1.84579)
+				(xy -2.44205 -2.26)
+				(xy -2.64185 -2.74236)
+				(xy -2.71 -3.26)
+				(xy -2.64185 -3.77764)
+				(xy -2.44205 -4.26)
+				(xy -2.12421 -4.67421)
+				(xy -1.71 -4.99205)
+				(xy -1.22764 -5.19185)
+				(xy -0.71 -5.26)
+				(xy -0.19236 -5.19185)
+				(xy 0.29 -4.99205)
+				(xy 0.70421 -4.67421)
+				(xy 1.02205 -4.26)
+				(xy 1.22185 -3.77764)
+			)
+		)
+	)
+	(zone
+		(layer "F.Cu")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -2.155 2.555)
+				(xy 0.715 2.555)
+				(xy 0.715 5.425)
+				(xy -2.155 5.425)
 			)
 		)
 	)

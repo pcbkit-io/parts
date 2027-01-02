@@ -6,7 +6,7 @@
 	(descr "OLED_0.96in_128x64_I2C_4Pin_Module. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "OLED 0.96 OLED 0.96 inch 0.96 OLED module SSD1306 OLED module SSD1306 I2C OLED 128x64 OLED 4-pin OLED")
 	(property "Reference" "REF**"
-		(at 0 -2.95 0)
+		(at 0 -2.39 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "OLED_0.96in_128x64_I2C_4Pin_Module"
-		(at 0 26.75 0)
+		(at 0 27.31 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -9.84 -1)
-			(xy -8.84 -2)
-			(xy 17.46 -2)
-			(xy 17.46 25.8)
-			(xy -9.84 25.8)
+			(xy -9.84 -0.44)
+			(xy -8.84 -1.44)
+			(xy 17.46 -1.44)
+			(xy 17.46 26.36)
+			(xy -9.84 26.36)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 3.81 11.9 90)
+		(at 3.81 12.46 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -9.95 -2.11)
-		(end 17.57 -2.11)
+		(start -9.95 -1.55)
+		(end 17.57 -1.55)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 17.57 -2.11)
-		(end 17.57 25.91)
+		(start 17.57 -1.55)
+		(end 17.57 26.47)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.95 25.91)
-		(end 17.57 25.91)
+		(start -9.95 26.47)
+		(end 17.57 26.47)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.95 -2.11)
-		(end -9.95 25.91)
+		(start -9.95 -1.55)
+		(end -9.95 26.47)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.425 -2.06)
-			(xy 0.185 -2.39)
-			(xy 0.665 -2.39)
+			(xy 0.425 -1.5)
+			(xy 0.185 -1.83)
+			(xy 0.665 -1.83)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -10.09 -2.25)
-			(xy 17.71 -2.25)
-			(xy 17.71 26.05)
-			(xy -10.09 26.05)
+			(xy -10.09 -1.69)
+			(xy 17.71 -1.69)
+			(xy 17.71 26.61)
+			(xy -10.09 26.61)
 		)
 		(stroke
 			(width 0.05)
@@ -139,27 +139,27 @@
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at -7.94 0)
-		(size 2.2 2.2)
-		(drill 2.2)
+		(at -7.84 0.56)
+		(size 2.5 2.5)
+		(drill 2.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at 15.56 0)
-		(size 2.2 2.2)
-		(drill 2.2)
+		(at 15.46 0.56)
+		(size 2.5 2.5)
+		(drill 2.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at -7.94 23.8)
-		(size 2.2 2.2)
-		(drill 2.2)
+		(at -7.84 24.36)
+		(size 2.5 2.5)
+		(drill 2.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at 15.56 23.8)
-		(size 2.2 2.2)
-		(drill 2.2)
+		(at 15.46 24.36)
+		(size 2.5 2.5)
+		(drill 2.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/OLED_0.96in_128x64_I2C_4Pin_Module.stpZ"

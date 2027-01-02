@@ -6,7 +6,7 @@
 	(descr "BatteryHolder_Keystone_3000_CR1220_SMD. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -7 0)
+		(at 0 -6.35 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "BatteryHolder_Keystone_3000_CR1220_SMD"
-		(at 0 7 0)
+		(at 0 7.65 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -9.45 -6.05)
-			(xy 9.45 -6.05)
-			(xy 9.45 6.05)
-			(xy -9.45 6.05)
+			(xy -9.45 -5.4)
+			(xy 9.45 -5.4)
+			(xy 9.45 6.7)
+			(xy -9.45 6.7)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 0.65 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -9.56 -6.16)
-		(end 9.56 -6.16)
+		(start -9.56 -5.51)
+		(end 9.56 -5.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,7 +60,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 9.56 -6.16)
+		(start 9.56 -5.51)
 		(end 9.56 -1.86)
 		(stroke
 			(width 0.12)
@@ -70,7 +70,7 @@
 	)
 	(fp_line
 		(start 9.56 1.86)
-		(end 9.56 6.16)
+		(end 9.56 6.81)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.56 6.16)
-		(end 9.56 6.16)
+		(start -9.56 6.81)
+		(end 9.56 6.81)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -87,7 +87,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.56 -6.16)
+		(start -9.56 -5.51)
 		(end -9.56 -1.86)
 		(stroke
 			(width 0.12)
@@ -97,7 +97,7 @@
 	)
 	(fp_line
 		(start -9.56 1.86)
-		(end -9.56 6.16)
+		(end -9.56 6.81)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -124,10 +124,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -9.7 -6.3)
-			(xy 9.7 -6.3)
-			(xy 9.7 6.3)
-			(xy -9.7 6.3)
+			(xy -9.7 -5.65)
+			(xy 9.7 -5.65)
+			(xy 9.7 6.95)
+			(xy -9.7 6.95)
 		)
 		(stroke
 			(width 0.05)

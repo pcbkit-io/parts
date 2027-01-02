@@ -28,11 +28,27 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -3 -2)
-			(xy -2 -3)
+			(xy -3 -3)
 			(xy 3 -3)
-			(xy 3 6.5)
-			(xy -3 6.5)
+			(xy 3 3.03)
+			(xy 2.25 6.35)
+			(xy 2.1 6.5)
+			(xy -2.1 6.5)
+			(xy -2.25 6.35)
+			(xy -3 3.03)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -0.5 -3)
+			(xy 0 -2.5)
+			(xy 0.5 -3)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +68,8 @@
 		)
 	)
 	(fp_line
-		(start -1.08 -3.11)
-		(end 1.08 -3.11)
+		(start 2.350284 6.405279)
+		(end 2.145563 6.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +77,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.11 -1.08)
-		(end 3.11 1.08)
+		(start 2.145563 6.61)
+		(end -2.145563 6.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +86,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.11 4)
-		(end 3.11 6.61)
+		(start -2.145563 6.61)
+		(end -2.350284 6.405279)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +95,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.11 6.61)
-		(end 3.11 6.61)
+		(start -2.350284 6.405279)
+		(end -2.890429 4.014238)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +104,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.11 -1.08)
-		(end -3.11 1.08)
+		(start -3.11 1.064755)
+		(end -3.11 -1.07256)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +113,26 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.11 4)
-		(end -3.11 6.61)
+		(start -1.07 -3.11)
+		(end 1.07 -3.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.11 -1.07256)
+		(end 3.11 1.064755)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.890429 4.014238)
+		(end 2.350284 6.405279)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +141,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.5 -3.06)
-			(xy -0.74 -3.39)
-			(xy -0.26 -3.39)
+			(xy -1.26 0)
+			(xy -1.59 -0.24)
+			(xy -1.59 0.24)
 		)
 		(stroke
 			(width 0.12)
@@ -120,14 +154,16 @@
 	)
 	(fp_poly
 		(pts
+			(xy 3.99 3.99)
+			(xy 3.039432 3.99)
+			(xy 2.477918 6.475635)
+			(xy 2.203553 6.75)
+			(xy -2.203553 6.75)
+			(xy -2.477918 6.475635)
+			(xy -3.039432 3.99)
+			(xy -3.99 3.99)
 			(xy -3.99 -3.99)
 			(xy 3.99 -3.99)
-			(xy 3.99 3.99)
-			(xy 3.25 3.99)
-			(xy 3.25 6.75)
-			(xy -3.25 6.75)
-			(xy -3.25 3.99)
-			(xy -3.99 3.99)
 		)
 		(stroke
 			(width 0.05)

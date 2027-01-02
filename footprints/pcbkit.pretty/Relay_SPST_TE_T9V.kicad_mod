@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.85 -13.495)
-			(xy 0.61 -13.825)
-			(xy 1.09 -13.825)
+			(xy -3.365 0)
+			(xy -3.695 -0.24)
+			(xy -3.695 0.24)
 		)
 		(stroke
 			(width 0.12)
@@ -135,7 +135,7 @@
 	(pad "3" thru_hole oval
 		(at 18.75 -3.43)
 		(size 5.5 3.6)
-		(drill oval 3.92 1.95)
+		(drill oval 4.5 1.95)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Relay_SPST_TE_T9V.stpZ"

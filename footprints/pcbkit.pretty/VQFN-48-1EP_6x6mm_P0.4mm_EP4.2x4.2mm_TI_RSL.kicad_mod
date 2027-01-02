@@ -4,7 +4,7 @@
 	(generator_version "1")
 	(layer "F.Cu")
 	(descr "VQFN-48-1EP_6x6mm_P0.4mm_EP4.2x4.2mm_TI_RSL. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
-	(tags "RSL0048 RSL VQFN-48 TPS65217 VQFN")
+	(tags "RSL0048 RSL VQFN-48 TPS65218 VQFN")
 	(property "Reference" "REF**"
 		(at 0 -4.33 0)
 		(layer "F.SilkS")

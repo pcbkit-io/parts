@@ -6,7 +6,7 @@
 	(descr "Connector_Battery_GSwitch_g_switch_gt_btr20005. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -3.65 0)
+		(at 0 -2.45 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Connector_Battery_GSwitch_g_switch_gt_btr20005"
-		(at 0 4.75 0)
+		(at 0 6.45 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -11 -1.7)
-			(xy -10 -2.7)
-			(xy 11 -2.7)
-			(xy 11 3.8)
-			(xy -11 3.8)
+			(xy -10 -0.5)
+			(xy -9 -1.5)
+			(xy 12 -1.5)
+			(xy 12 5.5)
+			(xy -10 5.5)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0.55 0)
+		(at 1 2 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -11.11 -2.81)
-		(end 11.11 -2.81)
+		(start -10.11 -1.61)
+		(end 12.11 -1.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.11 -2.81)
-		(end 11.11 3.91)
+		(start 12.11 -1.61)
+		(end 12.11 5.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.11 3.91)
-		(end 11.11 3.91)
+		(start -10.11 5.61)
+		(end 12.11 5.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.11 -2.81)
-		(end -11.11 3.91)
+		(start -10.11 -1.61)
+		(end -10.11 5.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.5875 -2.76)
-			(xy -3.8275 -3.09)
-			(xy -3.3475 -3.09)
+			(xy -3.5875 -1.56)
+			(xy -3.8275 -1.89)
+			(xy -3.3475 -1.89)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -11.25 -2.95)
-			(xy 11.25 -2.95)
-			(xy 11.25 4.05)
-			(xy -11.25 4.05)
+			(xy -10.25 -1.75)
+			(xy 12.25 -1.75)
+			(xy 12.25 5.75)
+			(xy -10.25 5.75)
 		)
 		(stroke
 			(width 0.05)

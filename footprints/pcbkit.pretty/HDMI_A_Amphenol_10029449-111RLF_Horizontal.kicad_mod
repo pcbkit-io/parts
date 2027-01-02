@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "HDMI_A_Amphenol_10029449-111RLF_Horizontal"
-		(at 0 5.9 0)
+		(at 0 5.42 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -7.5 -4.95)
-			(xy 6.5 -4.95)
-			(xy 7.5 -3.95)
-			(xy 7.5 4.95)
-			(xy -7.5 4.95)
+			(xy -7.5 -5.03)
+			(xy 4.25 -5.03)
+			(xy 4.75 -4.53)
+			(xy 5.25 -5.03)
+			(xy 7.5 -5.03)
+			(xy 7.5 4.47)
+			(xy -7.5 4.47)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -0.28 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -6.09 -5.06)
-		(end -4.66 -5.06)
+		(start -6.09 -5.14)
+		(end -4.66 -5.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.16 -5.06)
-		(end 6.09 -5.06)
+		(start 5.16 -5.14)
+		(end 6.09 -5.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -80,7 +82,7 @@
 	)
 	(fp_line
 		(start 7.61 2.11)
-		(end 7.61 5.06)
+		(end 7.61 4.58)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +90,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.61 5.06)
-		(end 7.61 5.06)
+		(start -7.61 4.58)
+		(end 7.61 4.58)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,7 +109,7 @@
 	)
 	(fp_line
 		(start -7.61 2.11)
-		(end -7.61 5.06)
+		(end -7.61 4.58)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,9 +118,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 5.4 -5.01)
-			(xy 5.16 -5.34)
-			(xy 5.64 -5.34)
+			(xy 5.4 -5.09)
+			(xy 5.16 -5.42)
+			(xy 5.64 -5.42)
 		)
 		(stroke
 			(width 0.12)
@@ -133,8 +135,8 @@
 			(xy 9 -6.2)
 			(xy 9 2.1)
 			(xy 7.75 2.1)
-			(xy 7.75 5.2)
-			(xy -7.75 5.2)
+			(xy 7.75 4.72)
+			(xy -7.75 4.72)
 			(xy -7.75 2.1)
 			(xy -9 2.1)
 		)

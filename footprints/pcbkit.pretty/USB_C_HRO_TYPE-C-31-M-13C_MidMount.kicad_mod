@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_C_HRO_TYPE-C-31-M-13C_MidMount"
-		(at 0 4.2 0)
+		(at 0 4.7 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -4.47 -2.25)
-			(xy -3.47 -3.25)
-			(xy 4.47 -3.25)
-			(xy 4.47 3.25)
-			(xy -4.47 3.25)
+			(xy -4.47 -2.75)
+			(xy -3.7 -2.75)
+			(xy -3.2 -2.25)
+			(xy -2.7 -2.75)
+			(xy 4.47 -2.75)
+			(xy 4.47 3.75)
+			(xy -4.47 3.75)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 0.5 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,29 +53,11 @@
 			)
 		)
 	)
-	(fp_line
-		(start -4.58 -3.36)
-		(end -3.76 -3.36)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 3.76 -3.36)
-		(end 4.58 -3.36)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
 	(fp_poly
 		(pts
-			(xy -4 -3.31)
-			(xy -4.24 -3.64)
-			(xy -3.76 -3.64)
+			(xy -3.2 -4.31)
+			(xy -3.44 -4.64)
+			(xy -2.96 -4.64)
 		)
 		(stroke
 			(width 0.12)
@@ -88,8 +72,8 @@
 			(xy 6.37 -4.3)
 			(xy 6.37 3)
 			(xy 4.72 3)
-			(xy 4.72 3.5)
-			(xy -4.72 3.5)
+			(xy 4.72 4)
+			(xy -4.72 4)
 			(xy -4.72 3)
 			(xy -6.37 3)
 		)

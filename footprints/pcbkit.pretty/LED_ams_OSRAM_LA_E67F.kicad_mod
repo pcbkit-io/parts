@@ -141,23 +141,23 @@
 		(layer "F.CrtYd")
 	)
 	(pad "2" smd rect
-		(at -0.75 -1.1)
-		(size 0.8 1.5)
+		(at -0.75 -1.3)
+		(size 0.8 1.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at 0.75 -1.1)
-		(size 0.8 1.5)
+		(at 0.75 -1.3)
+		(size 0.8 1.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at -0.75 1.1)
-		(size 0.8 1.5)
+		(at -0.75 1.3)
+		(size 0.8 1.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "1" smd rect
-		(at 0.75 1.1)
-		(size 0.8 1.5)
+		(at 0.75 1.3)
+		(size 0.8 1.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/LED_ams_OSRAM_LA_E67F.stpZ"

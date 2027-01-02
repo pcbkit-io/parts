@@ -6,7 +6,7 @@
 	(descr "Vishay_PowerPAK_1212-8_Dual. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "PowerPAK 1212-8 Dual DFN3.3x3.3 dual drain")
 	(property "Reference" "REF**"
-		(at 0 -2.48 0)
+		(at 0 -2.65 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Vishay_PowerPAK_1212-8_Dual"
-		(at 0 2.48 0)
+		(at 0 2.65 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -53,7 +53,7 @@
 	)
 	(fp_line
 		(start -1.635 -1.635)
-		(end 1.635 -1.635)
+		(end -0.76 -1.635)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -62,7 +62,25 @@
 	)
 	(fp_line
 		(start -1.635 1.635)
-		(end 1.635 1.635)
+		(end -0.76 1.635)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.635 -1.635)
+		(end -1.635 -1.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.635 1.41)
+		(end -1.635 1.635)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -71,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.1875 -1.585)
-			(xy -1.4275 -1.915)
-			(xy -0.9475 -1.915)
+			(xy -1.36 -1.585)
+			(xy -1.6 -1.915)
+			(xy -1.12 -1.915)
 		)
 		(stroke
 			(width 0.12)
@@ -84,18 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.18 -1.45)
-			(xy -1.78 -1.45)
-			(xy -1.78 -1.78)
-			(xy 1.78 -1.78)
-			(xy 1.78 -1.45)
-			(xy 2.18 -1.45)
-			(xy 2.18 1.45)
-			(xy 1.78 1.45)
-			(xy 1.78 1.78)
-			(xy -1.78 1.78)
-			(xy -1.78 1.45)
-			(xy -2.18 1.45)
+			(xy -2.18 -1.95)
+			(xy 2.18 -1.95)
+			(xy 2.18 1.95)
+			(xy -2.18 1.95)
 		)
 		(stroke
 			(width 0.05)
@@ -105,54 +115,56 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at -1.435 -0.99)
-		(size 0.99 0.405)
+		(at -1.55 -0.975)
+		(size 0.76 0.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at -1.435 -0.33)
-		(size 0.99 0.405)
+		(at -1.55 -0.325)
+		(size 0.76 0.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
-		(at -1.435 0.33)
-		(size 0.99 0.405)
+		(at -1.55 0.325)
+		(size 0.76 0.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at -1.435 0.99)
-		(size 0.99 0.405)
+		(at -1.55 0.975)
+		(size 0.76 0.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(pad "5" smd rect
-		(at 0.5575 0.6075)
-		(size 1.725 0.99)
+	(pad "5" smd custom
+		(at 0.715 0.9125)
+		(size 0.57 0.57)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy -1.215 -0.7225) (xy 0.515 -0.7225) (xy 0.515 -0.7875) (xy 1.215 -0.7875) (xy 1.215 -0.3875) (xy 0.615 -0.3875) (xy 0.615 -0.1375) (xy 1.215 -0.1375) (xy 1.215 0.2625) (xy 0.615 0.2625) (xy 0.615 0.2875) (xy -0.695 0.2875) (xy -0.695 0.7875) (xy -1.125 0.7875) (xy -1.125 0.4075) (xy -1.215 0.4075))
+				(width 0)
+				(fill yes)
+			)
+		)
 	)
-	(pad "6" smd rect
-		(at 0.5575 -0.6075)
-		(size 1.725 0.99)
+	(pad "6" smd custom
+		(at 0.715 -0.9125)
+		(size 0.57 0.57)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "5" smd rect
-		(at 1.55 0.315)
-		(size 0.76 0.405)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "5" smd rect
-		(at 1.55 0.975)
-		(size 0.76 0.405)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "6" smd rect
-		(at 1.55 -0.315)
-		(size 0.76 0.405)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "6" smd rect
-		(at 1.55 -0.975)
-		(size 0.76 0.405)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy -1.215 0.7225) (xy 0.515 0.7225) (xy 0.515 0.7875) (xy 1.215 0.7875) (xy 1.215 0.3875) (xy 0.615 0.3875) (xy 0.615 0.1375) (xy 1.215 0.1375) (xy 1.215 -0.2625) (xy 0.615 -0.2625) (xy 0.615 -0.2875) (xy -0.695 -0.2875) (xy -0.695 -0.7875) (xy -1.125 -0.7875) (xy -1.125 -0.4075) (xy -1.215 -0.4075))
+				(width 0)
+				(fill yes)
+			)
+		)
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Vishay_PowerPAK_1212-8_Dual.stpZ"
 		(offset

@@ -6,7 +6,7 @@
 	(descr "HC-SR04_45x20_RightAngle_P2.54. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "HC-SR04 4-pin ultrasonic module HC-SR04 45 mm upright")
 	(property "Reference" "REF**"
-		(at 0 -4.15 0)
+		(at 0 -2.19 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "HC-SR04_45x20_RightAngle_P2.54"
-		(at 0 12.75 0)
+		(at 0 14.4 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -22.5 -2.2)
-			(xy -21.5 -3.2)
-			(xy 22.5 -3.2)
-			(xy 22.5 11.8)
-			(xy -22.5 11.8)
+			(xy -22.5 -0.24)
+			(xy -21.5 -1.24)
+			(xy 22.5 -1.24)
+			(xy 22.5 13.45)
+			(xy -22.5 13.45)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 4.3 0)
+		(at 0 6.105 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -22.61 -3.31)
-		(end 22.61 -3.31)
+		(start -22.61 -1.35)
+		(end 22.61 -1.35)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 22.61 -3.31)
-		(end 22.61 11.91)
+		(start 22.61 -1.35)
+		(end 22.61 13.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -22.61 11.91)
-		(end 22.61 11.91)
+		(start -22.61 13.56)
+		(end 22.61 13.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -22.61 -3.31)
-		(end -22.61 11.91)
+		(start -22.61 -1.35)
+		(end -22.61 13.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.385 -3.26)
-			(xy -3.625 -3.59)
-			(xy -3.145 -3.59)
+			(xy -3.385 -1.3)
+			(xy -3.625 -1.63)
+			(xy -3.145 -1.63)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -22.75 -3.45)
-			(xy 22.75 -3.45)
-			(xy 22.75 12.05)
-			(xy -22.75 12.05)
+			(xy -22.75 -1.49)
+			(xy 22.75 -1.49)
+			(xy 22.75 13.7)
+			(xy -22.75 13.7)
 		)
 		(stroke
 			(width 0.05)

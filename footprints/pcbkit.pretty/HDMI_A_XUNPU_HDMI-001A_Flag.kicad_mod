@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -3.875 1)
-			(xy -2.875 0)
-			(xy 3.875 0)
-			(xy 3.875 23.06)
-			(xy -3.875 23.06)
+			(xy -3.42 1)
+			(xy -2.42 0)
+			(xy 3.42 0)
+			(xy 3.42 22.98)
+			(xy -3.42 22.98)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 11.53 90)
+		(at 0 11.49 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -3.985 -0.11)
-		(end 3.985 -0.11)
+		(start -3.53 -0.11)
+		(end 3.53 -0.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.985 -0.11)
-		(end 3.985 7.79)
+		(start 3.53 -0.11)
+		(end 3.53 7.79)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.985 11.51)
-		(end 3.985 16.79)
+		(start 3.53 11.51)
+		(end 3.53 16.79)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.985 20.51)
-		(end 3.985 23.17)
+		(start 3.53 20.51)
+		(end 3.53 23.09)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.29 23.17)
-		(end 3.985 23.17)
+		(start -2.29 23.09)
+		(end 3.53 23.09)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.985 -0.11)
-		(end -3.985 10.39)
+		(start -3.53 -0.11)
+		(end -3.53 10.39)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,8 +106,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.985 14.11)
-		(end -3.985 19.89)
+		(start -3.53 14.11)
+		(end -3.53 19.89)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,9 +116,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.3 -0.06)
-			(xy -0.54 -0.39)
-			(xy -0.06 -0.39)
+			(xy -1.16 10.35)
+			(xy -1.49 10.11)
+			(xy -1.49 10.59)
 		)
 		(stroke
 			(width 0.12)
@@ -130,10 +130,10 @@
 	(fp_poly
 		(pts
 			(xy -4.2 7.4)
-			(xy -4.13 7.4)
-			(xy -4.13 -0.25)
-			(xy 4.13 -0.25)
-			(xy 4.13 7.4)
+			(xy -3.67 7.4)
+			(xy -3.67 -0.25)
+			(xy 3.67 -0.25)
+			(xy 3.67 7.4)
 			(xy 4.2 7.4)
 			(xy 4.2 23.6)
 			(xy -4.2 23.6)

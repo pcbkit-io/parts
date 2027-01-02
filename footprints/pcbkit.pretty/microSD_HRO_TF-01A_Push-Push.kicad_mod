@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "microSD_HRO_TF-01A_Push-Push"
-		(at 0 15.35 0)
+		(at 0 15.81 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -29,10 +29,12 @@
 	(fp_poly
 		(pts
 			(xy -5.14 0.35)
-			(xy 8.66 0.35)
-			(xy 9.66 1.35)
-			(xy 9.66 14.4)
-			(xy -5.14 14.4)
+			(xy 3.9 0.35)
+			(xy 4.4 0.85)
+			(xy 4.9 0.35)
+			(xy 9.66 0.35)
+			(xy 9.66 14.86)
+			(xy -5.14 14.86)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 2.26 7.375 0)
+		(at 2.26 7.605 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -71,7 +73,7 @@
 	)
 	(fp_line
 		(start 9.77 11.81)
-		(end 9.77 14.51)
+		(end 9.77 14.97)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +81,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.25 14.51)
-		(end 9.77 14.51)
+		(start -5.25 14.97)
+		(end 9.77 14.97)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,7 +100,7 @@
 	)
 	(fp_line
 		(start -5.25 11.81)
-		(end -5.25 14.51)
+		(end -5.25 14.97)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -124,8 +126,8 @@
 			(xy 10.87 -0.9)
 			(xy 10.87 11.8)
 			(xy 9.91 11.8)
-			(xy 9.91 14.65)
-			(xy -5.39 14.65)
+			(xy 9.91 15.11)
+			(xy -5.39 15.11)
 			(xy -5.39 11.8)
 			(xy -6.35 11.8)
 		)

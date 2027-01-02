@@ -6,7 +6,7 @@
 	(descr "Sensirion_SCD30_35x23mm_P2.54mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "SCD30 CO2 sensor module 7-position SCD30 sensor board")
 	(property "Reference" "REF**"
-		(at 0 -22.55 0)
+		(at 0 -2.35 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Sensirion_SCD30_35x23mm_P2.54mm"
-		(at 0 2.35 0)
+		(at 0 22.55 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.4 -21.6)
-			(xy 33.6 -21.6)
-			(xy 33.6 1.4)
-			(xy -0.4 1.4)
-			(xy -1.4 0.4)
+			(xy -1.4 -0.4)
+			(xy -0.4 -1.4)
+			(xy 33.6 -1.4)
+			(xy 33.6 21.6)
+			(xy -1.4 21.6)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 16.1 -10.1 0)
+		(at 16.1 10.1 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.51 -21.71)
-		(end 33.71 -21.71)
+		(start -1.51 -1.51)
+		(end 33.71 -1.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 33.71 -21.71)
-		(end 33.71 1.51)
+		(start 33.71 -1.51)
+		(end 33.71 21.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.51 1.51)
-		(end 33.71 1.51)
+		(start -1.51 21.71)
+		(end 33.71 21.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.51 -21.71)
-		(end -1.51 1.51)
+		(start -1.51 -1.51)
+		(end -1.51 21.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.4125 1.46)
-			(xy 0.1725 1.79)
-			(xy 0.6525 1.79)
+			(xy 0.4125 -1.46)
+			(xy 0.1725 -1.79)
+			(xy 0.6525 -1.79)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.65 -21.85)
-			(xy 33.85 -21.85)
-			(xy 33.85 1.65)
-			(xy -1.65 1.65)
+			(xy -1.65 -1.65)
+			(xy 33.85 -1.65)
+			(xy 33.85 21.85)
+			(xy -1.65 21.85)
 		)
 		(stroke
 			(width 0.05)

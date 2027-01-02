@@ -6,7 +6,7 @@
 	(descr "PinSocket_2x02_P2.54mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "2x2 pin socket 2x2 female header")
 	(property "Reference" "REF**"
-		(at 0 -3.49 0)
+		(at 0 -3.75 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_2x02_P2.54mm_Vertical"
-		(at 0 3.49 0)
+		(at 0 3.75 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -2.54 -2.54)
-			(xy 1.54 -2.54)
-			(xy 2.54 -1.54)
-			(xy 2.54 2.54)
-			(xy -2.54 2.54)
+			(xy -2.54 -2.794)
+			(xy 1.54 -2.794)
+			(xy 2.54 -1.794)
+			(xy 2.54 2.794)
+			(xy -2.54 2.794)
 		)
 		(stroke
 			(width 0.1)
@@ -42,18 +42,18 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 0 90)
 		(layer "F.Fab")
 		(effects
 			(font
-				(size 0.846667 0.846667)
-				(thickness 0.127)
+				(size 0.931333 0.931333)
+				(thickness 0.1397)
 			)
 		)
 	)
 	(fp_line
-		(start -2.65 -2.65)
-		(end 2.65 -2.65)
+		(start -2.65 -2.904)
+		(end 2.65 -2.904)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.65 -2.65)
-		(end 2.65 2.65)
+		(start 2.65 -2.904)
+		(end 2.65 2.904)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.65 2.65)
-		(end 2.65 2.65)
+		(start -2.65 2.904)
+		(end 2.65 2.904)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.65 -2.65)
-		(end -2.65 2.65)
+		(start -2.65 -2.904)
+		(end -2.65 2.904)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.845 -2.6)
-			(xy 0.605 -2.93)
-			(xy 1.085 -2.93)
+			(xy 0.845 -2.854)
+			(xy 0.605 -3.184)
+			(xy 1.085 -3.184)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.79 -2.79)
-			(xy 2.79 -2.79)
-			(xy 2.79 2.79)
-			(xy -2.79 2.79)
+			(xy -2.79 -3.05)
+			(xy 2.79 -3.05)
+			(xy 2.79 3.05)
+			(xy -2.79 3.05)
 		)
 		(stroke
 			(width 0.05)

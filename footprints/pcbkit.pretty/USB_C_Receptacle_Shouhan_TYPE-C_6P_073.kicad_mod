@@ -146,25 +146,25 @@
 	(pad "SH" thru_hole oval
 		(at -4.32 0)
 		(size 1 1.7)
-		(drill oval 0.6 1.4)
+		(drill oval 0.5 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "SH" thru_hole oval
 		(at 4.32 0)
 		(size 1 1.7)
-		(drill oval 0.6 1.4)
+		(drill oval 0.5 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "SH" thru_hole oval
 		(at -4.32 3.8)
 		(size 1 1.7)
-		(drill oval 0.6 1.4)
+		(drill oval 0.5 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "SH" thru_hole oval
 		(at 4.32 3.8)
 		(size 1 1.7)
-		(drill oval 0.6 1.4)
+		(drill oval 0.5 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/USB_C_Receptacle_Shouhan_TYPE-C_6P_073.stpZ"

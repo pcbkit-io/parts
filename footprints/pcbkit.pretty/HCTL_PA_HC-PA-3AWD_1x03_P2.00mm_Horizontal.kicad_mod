@@ -161,13 +161,13 @@
 	(pad "" np_thru_hole circle
 		(at -3.5 2.1)
 		(size 1.15 1.15)
-		(drill 1.4)
+		(drill 1.15)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
 		(at 3.5 2.1)
 		(size 1.15 1.15)
-		(drill 1.4)
+		(drill 1.15)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/HCTL_PA_HC-PA-3AWD_1x03_P2.00mm_Horizontal.stpZ"

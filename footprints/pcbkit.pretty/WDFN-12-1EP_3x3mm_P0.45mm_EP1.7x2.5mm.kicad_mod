@@ -178,14 +178,14 @@
 	)
 	(pad "13" smd rect
 		(at 0 0)
-		(size 1.65 2.38)
+		(size 1.6 2.5)
 		(layers "F.Cu" "F.Mask")
 	)
 	(pad "" smd roundrect
 		(at 0 0)
-		(size 1.33 1.92)
+		(size 1.29 2.02)
 		(layers "F.Paste")
-		(roundrect_rratio 0.18797)
+		(roundrect_rratio 0.193798)
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.stpZ"
 		(offset

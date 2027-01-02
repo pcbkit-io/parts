@@ -6,7 +6,7 @@
 	(descr "rcwl_0516_module. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -9.47 0)
+		(at 0 -9.6 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "rcwl_0516_module"
-		(at 0 9.45 0)
+		(at 0 9.6 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -18.00515 -8.4974)
-			(xy 17.00515 -8.4974)
-			(xy 18.00515 -7.4974)
-			(xy 18.00515 8.4974)
-			(xy -18.00515 8.4974)
+			(xy -17.95 -8.65)
+			(xy 16.95 -8.65)
+			(xy 17.95 -7.65)
+			(xy 17.95 8.65)
+			(xy -17.95 8.65)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -15.6053 -8.6074)
-		(end -3.0993 -8.6074)
+		(start -18.06 -8.76)
+		(end 18.06 -8.76)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.5793 -8.6074)
-		(end 18.11515 -8.6074)
+		(start 18.06 -8.76)
+		(end 18.06 8.76)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 18.11515 -8.6074)
-		(end 18.11515 8.6074)
+		(start -18.06 8.76)
+		(end 18.06 8.76)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,17 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -18.11515 8.6074)
-		(end 18.11515 8.6074)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -18.11515 -6.2529)
-		(end -18.11515 5.9939)
+		(start -18.06 -8.76)
+		(end -18.06 8.76)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 15.8454 -8.5574)
-			(xy 15.6054 -8.8874)
-			(xy 16.0854 -8.8874)
+			(xy 16.05 -8.71)
+			(xy 15.81 -9.04)
+			(xy 16.29 -9.04)
 		)
 		(stroke
 			(width 0.12)
@@ -111,14 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -18.26 -8.75)
-			(xy -18.12 -8.75)
-			(xy -18.12 -8.77)
-			(xy 17.55 -8.77)
-			(xy 17.55 -8.75)
-			(xy 18.26 -8.75)
-			(xy 18.26 8.75)
-			(xy -18.26 8.75)
+			(xy -18.2 -8.9)
+			(xy 18.2 -8.9)
+			(xy 18.2 8.9)
+			(xy -18.2 8.9)
 		)
 		(stroke
 			(width 0.05)
@@ -128,67 +115,67 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" thru_hole rect
-		(at 16.2954 -5.2354)
+		(at 16.5 -5.08)
 		(size 1.8 1.8)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "2" thru_hole circle
-		(at 16.2954 -2.6954)
+		(at 16.5 -2.54)
 		(size 1.8 1.8)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "3" thru_hole circle
-		(at 16.2954 -0.1554)
+		(at 16.5 0)
 		(size 1.8 1.8)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "4" thru_hole circle
-		(at 16.2954 2.3846)
+		(at 16.5 2.54)
 		(size 1.8 1.8)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "5" thru_hole circle
-		(at 16.2954 4.9246)
+		(at 16.5 5.08)
 		(size 1.8 1.8)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at -16.8653 -7.5129)
+		(at -16.5 -7.25)
 		(size 2 2)
 		(drill 2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at -1.8393 -7.4093)
+		(at -1.5 -7.25)
 		(size 2 2)
 		(drill 2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at 16.2954 -7.2538)
+		(at 16.5 -7.25)
 		(size 2 2)
 		(drill 2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at -16.8653 7.2539)
+		(at -16.5 7.25)
 		(size 2 2)
 		(drill 2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at -1.8393 7.2539)
+		(at -1.5 7.25)
 		(size 2 2)
 		(drill 2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at 16.2954 7.2539)
+		(at 16.5 7.25)
 		(size 2 2)
 		(drill 2)
 		(layers "*.Cu" "*.Mask")

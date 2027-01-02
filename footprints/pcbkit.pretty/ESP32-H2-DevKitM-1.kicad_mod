@@ -6,7 +6,7 @@
 	(descr "ESP32-H2-DevKitM-1. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "ESP32-H2-DevKitM-1-N4")
 	(property "Reference" "REF**"
-		(at 0 -25.08 0)
+		(at 0 -25.39 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "ESP32-H2-DevKitM-1"
-		(at 0 25.08 0)
+		(at 0 24.78 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -12.7 -23.13)
-			(xy -11.7 -24.13)
-			(xy 12.7 -24.13)
-			(xy 12.7 24.13)
-			(xy -12.7 24.13)
+			(xy -12.7 -23.435)
+			(xy -11.7 -24.435)
+			(xy 12.7 -24.435)
+			(xy 12.7 23.825)
+			(xy -12.7 23.825)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 90)
+		(at 0 -0.305 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -12.81 -24.24)
-		(end 12.81 -24.24)
+		(start -12.81 -24.545)
+		(end 12.81 -24.545)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 12.81 -24.24)
-		(end 12.81 24.24)
+		(start 12.81 -24.545)
+		(end 12.81 23.935)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -12.81 24.24)
-		(end 12.81 24.24)
+		(start -12.81 23.935)
+		(end 12.81 23.935)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -12.81 -24.24)
-		(end -12.81 24.24)
+		(start -12.81 -24.545)
+		(end -12.81 23.935)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -11.005 -24.19)
-			(xy -11.245 -24.52)
-			(xy -10.765 -24.52)
+			(xy -11.005 -24.495)
+			(xy -11.245 -24.825)
+			(xy -10.765 -24.825)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -12.95 -24.38)
-			(xy 12.95 -24.38)
-			(xy 12.95 24.38)
-			(xy -12.95 24.38)
+			(xy -12.95 -24.69)
+			(xy 12.95 -24.69)
+			(xy 12.95 24.08)
+			(xy -12.95 24.08)
 		)
 		(stroke
 			(width 0.05)

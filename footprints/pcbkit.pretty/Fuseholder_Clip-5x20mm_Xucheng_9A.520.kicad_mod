@@ -29,8 +29,8 @@
 	(fp_poly
 		(pts
 			(xy -0.175 -3.6)
-			(xy 4.975 -3.6)
-			(xy 4.975 3.6)
+			(xy 5.325 -3.6)
+			(xy 5.325 3.6)
 			(xy -0.175 3.6)
 		)
 		(stroke
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 2.4 0 90)
+		(at 2.575 0 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,7 +52,7 @@
 	)
 	(fp_line
 		(start -0.285 -3.71)
-		(end 5.085 -3.71)
+		(end 5.435 -3.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.085 -3.71)
-		(end 5.085 -1.36)
+		(start 5.435 -3.71)
+		(end 5.435 -1.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.085 1.36)
-		(end 5.085 3.71)
+		(start 5.435 1.36)
+		(end 5.435 3.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,7 +79,7 @@
 	)
 	(fp_line
 		(start -0.285 3.71)
-		(end 5.085 3.71)
+		(end 5.435 3.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -109,12 +109,12 @@
 			(xy -0.95 -1.35)
 			(xy -0.43 -1.35)
 			(xy -0.43 -3.85)
-			(xy 5.23 -3.85)
-			(xy 5.23 -1.35)
-			(xy 5.75 -1.35)
-			(xy 5.75 1.35)
-			(xy 5.23 1.35)
-			(xy 5.23 3.85)
+			(xy 5.58 -3.85)
+			(xy 5.58 -1.35)
+			(xy 6.1 -1.35)
+			(xy 6.1 1.35)
+			(xy 5.58 1.35)
+			(xy 5.58 3.85)
 			(xy -0.43 3.85)
 			(xy -0.43 1.35)
 			(xy -0.95 1.35)
@@ -133,7 +133,7 @@
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "1" thru_hole oval
-		(at 4.8 0)
+		(at 5.15 0)
 		(size 1.4 2.2)
 		(drill oval 0.7 1.5)
 		(layers "*.Cu" "*.Mask")

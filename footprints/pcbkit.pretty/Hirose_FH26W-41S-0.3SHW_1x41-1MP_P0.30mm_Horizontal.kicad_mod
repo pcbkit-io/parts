@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Hirose_FH26W-41S-0.3SHW_1x41-1MP_P0.30mm_Horizontal"
-		(at 0 2.75 0)
+		(at 0 2.85 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -6.9 -1.5)
-			(xy 6.9 -1.5)
-			(xy 6.9 1.7)
-			(xy -6.1 1.7)
-			(xy -6.9 0.9)
+			(xy -6.9 -1.35)
+			(xy 6.9 -1.35)
+			(xy 6.9 1.9)
+			(xy -6.0875 1.9)
+			(xy -6.9 1.0875)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0.1 0)
+		(at 0 0.275 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -7.01 -1.61)
-		(end -6.11 -1.61)
+		(start -7.01 -1.46)
+		(end -6.11 -1.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.11 -1.61)
-		(end 7.01 -1.61)
+		(start 6.11 -1.46)
+		(end 7.01 -1.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +70,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.01 -1.61)
+		(start 7.01 -1.46)
 		(end 7.01 0.39)
 		(stroke
 			(width 0.12)
@@ -79,7 +79,25 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.01 -1.61)
+		(start -7.01 2.01)
+		(end -6.41 2.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.41 2.01)
+		(end 7.01 2.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.01 -1.46)
 		(end -7.01 0.39)
 		(stroke
 			(width 0.12)
@@ -89,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -6 2.06)
-			(xy -6.24 2.39)
-			(xy -5.76 2.39)
+			(xy -6.65 1.96)
+			(xy -6.89 2.29)
+			(xy -6.41 2.29)
 		)
 		(stroke
 			(width 0.12)
@@ -104,8 +122,8 @@
 		(pts
 			(xy -7.15 -2.05)
 			(xy 7.15 -2.05)
-			(xy 7.15 2.05)
-			(xy -7.15 2.05)
+			(xy 7.15 2.15)
+			(xy -7.15 2.15)
 		)
 		(stroke
 			(width 0.05)

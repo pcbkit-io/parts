@@ -53,9 +53,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.17 -0.814)
-			(xy -1.41 -1.144)
-			(xy -0.93 -1.144)
+			(xy -1.19 -0.814)
+			(xy -1.43 -1.144)
+			(xy -0.95 -1.144)
 		)
 		(stroke
 			(width 0.12)
@@ -80,82 +80,82 @@
 	)
 	(pad "A1" smd circle
 		(at -0.6 -0.6)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A2" smd circle
 		(at -0.2 -0.6)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A3" smd circle
 		(at 0.2 -0.6)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A4" smd circle
 		(at 0.6 -0.6)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B1" smd circle
 		(at -0.6 -0.2)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B2" smd circle
 		(at -0.2 -0.2)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B3" smd circle
 		(at 0.2 -0.2)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B4" smd circle
 		(at 0.6 -0.2)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "C1" smd circle
 		(at -0.6 0.2)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "C2" smd circle
 		(at -0.2 0.2)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "C3" smd circle
 		(at 0.2 0.2)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "C4" smd circle
 		(at 0.6 0.2)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "D1" smd circle
 		(at -0.6 0.6)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "D2" smd circle
 		(at -0.2 0.6)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "D3" smd circle
 		(at 0.2 0.6)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "D4" smd circle
 		(at 0.6 0.6)
-		(size 0.14 0.14)
+		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Texas_YBJ0016_DSBGA-16_1.5x1.5mm_Layout4x4_P0.4mm.stpZ"

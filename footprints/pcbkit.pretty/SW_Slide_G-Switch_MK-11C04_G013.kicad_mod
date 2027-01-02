@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "SW_Slide_G-Switch_MK-11C04_G013"
-		(at 0 2.51 0)
+		(at 0 2.49 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -62,7 +62,7 @@
 	)
 	(fp_line
 		(start 2.86 -1.36)
-		(end 2.86 -0.61)
+		(end 2.86 -0.685)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +70,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.86 0.61)
+		(start 2.86 0.535)
 		(end 2.86 1.36)
 		(stroke
 			(width 0.12)
@@ -98,7 +98,7 @@
 	)
 	(fp_line
 		(start -2.86 -1.36)
-		(end -2.86 -0.61)
+		(end -2.86 -0.685)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,7 +106,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.86 0.61)
+		(start -2.86 0.535)
 		(end -2.86 1.36)
 		(stroke
 			(width 0.12)
@@ -129,14 +129,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.7 -0.65)
-			(xy -3 -0.65)
+			(xy -3.7 -0.68)
+			(xy -3 -0.68)
 			(xy -3 -1.5)
 			(xy 3 -1.5)
-			(xy 3 -0.65)
-			(xy 3.7 -0.65)
-			(xy 3.7 1.81)
-			(xy -3.7 1.81)
+			(xy 3 -0.68)
+			(xy 3.7 -0.68)
+			(xy 3.7 1.79)
+			(xy -3.7 1.79)
 		)
 		(stroke
 			(width 0.05)
@@ -146,27 +146,27 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at 1 1.14)
-		(size 0.6 0.84)
+		(at 1 1.28)
+		(size 0.6 0.51)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at 0 1.14)
-		(size 0.6 0.84)
+		(at 0 1.28)
+		(size 0.6 0.51)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
-		(at -1 1.14)
-		(size 0.6 0.84)
+		(at -1 1.28)
+		(size 0.6 0.51)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at -3 0)
+		(at -3 -0.075)
 		(size 0.9 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at 3 0)
+		(at 3 -0.075)
 		(size 0.9 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

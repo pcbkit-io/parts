@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -3.05 -0.8)
-			(xy -2.25 -1.6)
-			(xy 3.05 -1.6)
-			(xy 3.05 1.6)
-			(xy -3.05 1.6)
+			(xy -3.05 -1.55)
+			(xy -2.475 -1.55)
+			(xy -2.1 -1.175)
+			(xy -1.725 -1.55)
+			(xy 3.05 -1.55)
+			(xy 3.05 1.45)
+			(xy -3.05 1.45)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -0.05 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -53,7 +55,7 @@
 	)
 	(fp_line
 		(start 3.16 -0.39)
-		(end 3.16 1.71)
+		(end 3.16 1.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.16 1.71)
-		(end -2.21 1.71)
+		(start -3.16 1.56)
+		(end -2.21 1.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +72,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.21 1.71)
-		(end 3.16 1.71)
+		(start 2.21 1.56)
+		(end 3.16 1.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -80,7 +82,7 @@
 	)
 	(fp_line
 		(start -3.16 -0.39)
-		(end -3.16 1.71)
+		(end -3.16 1.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -102,18 +104,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.3 -1.85)
-			(xy -3.25 -1.85)
+			(xy -3.3 -1.8)
+			(xy -3.25 -1.8)
 			(xy -3.25 -2.05)
 			(xy 3.25 -2.05)
-			(xy 3.25 -1.85)
-			(xy 3.3 -1.85)
-			(xy 3.3 1.85)
-			(xy 3.25 1.85)
+			(xy 3.25 -1.8)
+			(xy 3.3 -1.8)
+			(xy 3.3 1.7)
+			(xy 3.25 1.7)
 			(xy 3.25 2.05)
 			(xy -3.25 2.05)
-			(xy -3.25 1.85)
-			(xy -3.3 1.85)
+			(xy -3.25 1.7)
+			(xy -3.3 1.7)
 		)
 		(stroke
 			(width 0.05)

@@ -28,9 +28,9 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -8 0.75)
-			(xy -7 -0.25)
-			(xy 8 -0.25)
+			(xy -8 1.25)
+			(xy -7 0.25)
+			(xy 8 0.25)
 			(xy 8 9.15)
 			(xy -8 9.15)
 		)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 4.45 0)
+		(at 0 4.7 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -8.11 -0.36)
-		(end -5.76 -0.36)
+		(start -8.11 0.14)
+		(end -5.76 0.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.24 -0.36)
-		(end -3.76 -0.36)
+		(start -4.24 0.14)
+		(end -3.76 0.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.24 -0.36)
-		(end -1.76 -0.36)
+		(start -2.24 0.14)
+		(end -1.76 0.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.24 -0.36)
-		(end 0.24 -0.36)
+		(start -0.24 0.14)
+		(end 0.24 0.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.76 -0.36)
-		(end 2.24 -0.36)
+		(start 1.76 0.14)
+		(end 2.24 0.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.76 -0.36)
-		(end 4.24 -0.36)
+		(start 3.76 0.14)
+		(end 4.24 0.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,8 +106,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.76 -0.36)
-		(end 8.11 -0.36)
+		(start 5.76 0.14)
+		(end 8.11 0.14)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -115,7 +115,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.11 -0.36)
+		(start 8.11 0.14)
 		(end 8.11 2.26)
 		(stroke
 			(width 0.12)
@@ -142,7 +142,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.11 -0.36)
+		(start -8.11 0.14)
 		(end -8.11 2.26)
 		(stroke
 			(width 0.12)
@@ -161,9 +161,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -6 -0.31)
-			(xy -6.24 -0.64)
-			(xy -5.76 -0.64)
+			(xy -6 0.19)
+			(xy -6.24 -0.14)
+			(xy -5.76 -0.14)
 		)
 		(stroke
 			(width 0.12)

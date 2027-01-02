@@ -6,7 +6,7 @@
 	(descr "PinSocket_1x07_P2.54mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "1x7 pin socket 1x7 female header 7 pin female header 2.54 mm")
 	(property "Reference" "REF**"
-		(at 0 -9.84 0)
+		(at 0 -10.1 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_1x07_P2.54mm_Vertical"
-		(at 0 9.84 0)
+		(at 0 10.1 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.27 -8.255)
-			(xy -0.635 -8.89)
-			(xy 1.27 -8.89)
-			(xy 1.27 8.89)
-			(xy -1.27 8.89)
+			(xy -1.27 -8.509)
+			(xy -0.635 -9.144)
+			(xy 1.27 -9.144)
+			(xy 1.27 9.144)
+			(xy -1.27 9.144)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.38 -9)
-		(end 1.38 -9)
+		(start -1.38 -9.254)
+		(end 1.38 -9.254)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -9)
-		(end 1.38 9)
+		(start 1.38 -9.254)
+		(end 1.38 9.254)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 9)
-		(end 1.38 9)
+		(start -1.38 9.254)
+		(end 1.38 9.254)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 -9)
-		(end -1.38 9)
+		(start -1.38 -9.254)
+		(end -1.38 9.254)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.425 -8.95)
-			(xy -0.665 -9.28)
-			(xy -0.185 -9.28)
+			(xy -0.425 -9.204)
+			(xy -0.665 -9.534)
+			(xy -0.185 -9.534)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.52 -9.14)
-			(xy 1.52 -9.14)
-			(xy 1.52 9.14)
-			(xy -1.52 9.14)
+			(xy -1.52 -9.4)
+			(xy 1.52 -9.4)
+			(xy 1.52 9.4)
+			(xy -1.52 9.4)
 		)
 		(stroke
 			(width 0.05)

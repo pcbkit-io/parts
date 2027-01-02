@@ -6,7 +6,7 @@
 	(descr "HongCheng_8.5H_PinSocket_2x25_P2.54mm_SMD. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -32.7 0)
+		(at 0 -32.96 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "HongCheng_8.5H_PinSocket_2x25_P2.54mm_SMD"
-		(at 0 32.7 0)
+		(at 0 32.96 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -2.54 -31.75)
-			(xy 1.54 -31.75)
-			(xy 2.54 -30.75)
-			(xy 2.54 31.75)
-			(xy -2.54 31.75)
+			(xy -2.54 -32.004)
+			(xy 1.54 -32.004)
+			(xy 2.54 -31.004)
+			(xy 2.54 32.004)
+			(xy -2.54 32.004)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -2.65 -31.86)
-		(end 2.65 -31.86)
+		(start -2.65 -32.114)
+		(end 2.65 -32.114)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,7 +61,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.65 -31.86)
+		(start 2.65 -32.114)
 		(end 2.65 -31.25)
 		(stroke
 			(width 0.12)
@@ -287,7 +287,7 @@
 	)
 	(fp_line
 		(start 2.65 31.25)
-		(end 2.65 31.86)
+		(end 2.65 32.114)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -295,8 +295,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.65 31.86)
-		(end 2.65 31.86)
+		(start -2.65 32.114)
+		(end 2.65 32.114)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -304,7 +304,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.65 -31.86)
+		(start -2.65 -32.114)
 		(end -2.65 -31.25)
 		(stroke
 			(width 0.12)
@@ -530,7 +530,7 @@
 	)
 	(fp_line
 		(start -2.65 31.25)
-		(end -2.65 31.86)
+		(end -2.65 32.114)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -539,9 +539,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 2.125 -31.81)
-			(xy 1.885 -32.14)
-			(xy 2.365 -32.14)
+			(xy 2.125 -32.064)
+			(xy 1.885 -32.394)
+			(xy 2.365 -32.394)
 		)
 		(stroke
 			(width 0.12)
@@ -554,14 +554,14 @@
 		(pts
 			(xy -4.25 -31.24)
 			(xy -2.79 -31.24)
-			(xy -2.79 -32)
-			(xy 2.79 -32)
+			(xy -2.79 -32.26)
+			(xy 2.79 -32.26)
 			(xy 2.79 -31.24)
 			(xy 4.25 -31.24)
 			(xy 4.25 31.24)
 			(xy 2.79 31.24)
-			(xy 2.79 32)
-			(xy -2.79 32)
+			(xy 2.79 32.26)
+			(xy -2.79 32.26)
 			(xy -2.79 31.24)
 			(xy -4.25 31.24)
 		)

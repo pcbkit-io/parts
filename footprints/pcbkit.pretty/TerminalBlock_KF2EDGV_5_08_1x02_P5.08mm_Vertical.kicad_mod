@@ -6,7 +6,7 @@
 	(descr "TerminalBlock_KF2EDGV_5_08_1x02_P5.08mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "KF2EDGV-5.08 2 pole")
 	(property "Reference" "REF**"
-		(at 0 -5.5 0)
+		(at 0 -5 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,8 +28,8 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -2.54 -4.55)
-			(xy 7.62 -4.55)
+			(xy -2.54 -4.05)
+			(xy 7.62 -4.05)
 			(xy 7.62 3.85)
 			(xy -2.54 3.85)
 		)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 2.54 -0.35 0)
+		(at 2.54 -0.1 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -2.65 -4.66)
-		(end 7.73 -4.66)
+		(start -2.65 -4.16)
+		(end 7.73 -4.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,7 +60,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.73 -4.66)
+		(start 7.73 -4.16)
 		(end 7.73 3.96)
 		(stroke
 			(width 0.12)
@@ -78,7 +78,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.65 -4.66)
+		(start -2.65 -4.16)
 		(end -2.65 3.96)
 		(stroke
 			(width 0.12)
@@ -88,8 +88,8 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.79 -4.8)
-			(xy 7.87 -4.8)
+			(xy -2.79 -4.3)
+			(xy 7.87 -4.3)
 			(xy 7.87 4.1)
 			(xy -2.79 4.1)
 		)

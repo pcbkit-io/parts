@@ -6,7 +6,7 @@
 	(descr "PinSocket_1x10_P2.54mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "1x10 pin socket 1x10 female header 10 pin female header 2.54 mm")
 	(property "Reference" "REF**"
-		(at 0 -13.65 0)
+		(at 0 -13.91 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_1x10_P2.54mm_Vertical"
-		(at 0 13.65 0)
+		(at 0 13.91 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.27 -12.065)
-			(xy -0.635 -12.7)
-			(xy 1.27 -12.7)
-			(xy 1.27 12.7)
-			(xy -1.27 12.7)
+			(xy -1.27 -12.319)
+			(xy -0.635 -12.954)
+			(xy 1.27 -12.954)
+			(xy 1.27 12.954)
+			(xy -1.27 12.954)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.38 -12.81)
-		(end 1.38 -12.81)
+		(start -1.38 -13.064)
+		(end 1.38 -13.064)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -12.81)
-		(end 1.38 12.81)
+		(start 1.38 -13.064)
+		(end 1.38 13.064)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 12.81)
-		(end 1.38 12.81)
+		(start -1.38 13.064)
+		(end 1.38 13.064)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 -12.81)
-		(end -1.38 12.81)
+		(start -1.38 -13.064)
+		(end -1.38 13.064)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.425 -12.76)
-			(xy -0.665 -13.09)
-			(xy -0.185 -13.09)
+			(xy -0.425 -13.014)
+			(xy -0.665 -13.344)
+			(xy -0.185 -13.344)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.52 -12.95)
-			(xy 1.52 -12.95)
-			(xy 1.52 12.95)
-			(xy -1.52 12.95)
+			(xy -1.52 -13.21)
+			(xy 1.52 -13.21)
+			(xy 1.52 13.21)
+			(xy -1.52 13.21)
 		)
 		(stroke
 			(width 0.05)

@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "FFC-FPC_JUSHUO_AFA07-S06FC_1x06-1MP_P1.00mm_Horizontal"
-		(at 0 6.5 0)
+		(at 0 7.08 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -6.5 1.25)
-			(xy -5.5 0.25)
-			(xy 6.5 0.25)
-			(xy 6.5 5.55)
-			(xy -6.5 5.55)
+			(xy -6.5 0.83)
+			(xy -3 0.83)
+			(xy -2.5 1.33)
+			(xy -2 0.83)
+			(xy 6.5 0.83)
+			(xy 6.5 6.13)
+			(xy -6.5 6.13)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.9 0)
+		(at 0 3.48 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -6.61 0.14)
-		(end -3.06 0.14)
+		(start -6.61 0.72)
+		(end -6.41 0.72)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.06 0.14)
-		(end 6.61 0.14)
+		(start -3.29 0.72)
+		(end -3.06 0.72)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +72,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.61 0.14)
-		(end 6.61 5.66)
+		(start 3.06 0.72)
+		(end 3.29 0.72)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +81,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.61 5.66)
-		(end 6.61 5.66)
+		(start 6.41 0.72)
+		(end 6.61 0.72)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +90,26 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.61 0.14)
-		(end -6.61 5.66)
+		(start 6.61 0.72)
+		(end 6.61 6.24)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.61 6.24)
+		(end 6.61 6.24)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.61 0.72)
+		(end -6.61 6.24)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +118,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.3 0.19)
-			(xy -3.54 -0.14)
-			(xy -3.06 -0.14)
+			(xy -2.5 -1.16)
+			(xy -2.74 -1.49)
+			(xy -2.26 -1.49)
 		)
 		(stroke
 			(width 0.12)
@@ -111,14 +131,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -6.75 0)
-			(xy -6.4 0)
+			(xy -6.75 0.58)
+			(xy -6.4 0.58)
 			(xy -6.4 -1.15)
 			(xy 6.4 -1.15)
-			(xy 6.4 0)
-			(xy 6.75 0)
-			(xy 6.75 5.8)
-			(xy -6.75 5.8)
+			(xy 6.4 0.58)
+			(xy 6.75 0.58)
+			(xy 6.75 6.38)
+			(xy -6.75 6.38)
 		)
 		(stroke
 			(width 0.05)

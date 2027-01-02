@@ -6,7 +6,7 @@
 	(descr "Fuse_Jinrui_JK30_400_CoatingDipAmberMarkingBrown. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -2.45 0)
+		(at 0 -2.85 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Fuse_Jinrui_JK30_400_CoatingDipAmberMarkingBrown"
-		(at 0 2.45 0)
+		(at 0 2.85 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,6 +52,15 @@
 	)
 	(fp_line
 		(start -7.11 -1.61)
+		(end -3.86 -1.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.24 -1.61)
 		(end 7.11 -1.61)
 		(stroke
 			(width 0.12)
@@ -70,6 +79,15 @@
 	)
 	(fp_line
 		(start -7.11 1.61)
+		(end 1.24 1.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.86 1.61)
 		(end 7.11 1.61)
 		(stroke
 			(width 0.12)
@@ -89,8 +107,16 @@
 	(fp_poly
 		(pts
 			(xy -7.25 -1.75)
+			(xy -3.85 -1.75)
+			(xy -3.85 -2.15)
+			(xy 3.85 -2.15)
+			(xy 3.85 -1.75)
 			(xy 7.25 -1.75)
 			(xy 7.25 1.75)
+			(xy 3.85 1.75)
+			(xy 3.85 2.15)
+			(xy -3.85 2.15)
+			(xy -3.85 1.75)
 			(xy -7.25 1.75)
 		)
 		(stroke
@@ -101,13 +127,13 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" thru_hole circle
-		(at -2.55 0)
+		(at -2.55 -0.85)
 		(size 2.1 2.1)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "2" thru_hole circle
-		(at 2.55 0)
+		(at 2.55 0.85)
 		(size 2.1 2.1)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")

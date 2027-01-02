@@ -161,13 +161,13 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "SH" smd rect
-		(at -0.85 -2.425)
-		(size 1.1 1.05)
+		(at -0.85 -2.37)
+		(size 1.1 0.76)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "SH" smd rect
-		(at -0.85 2.425)
-		(size 1.1 1.05)
+		(at -0.85 2.37)
+		(size 1.1 0.76)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "" np_thru_hole circle

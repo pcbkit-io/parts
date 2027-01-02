@@ -123,10 +123,10 @@
 			(xy -10.65 -24.84)
 			(xy 10.65 -24.84)
 			(xy 10.65 2.76)
-			(xy 10.4 2.76)
-			(xy 10.4 3.05)
-			(xy -10.4 3.05)
-			(xy -10.4 2.76)
+			(xy 10.45 2.76)
+			(xy 10.45 3.05)
+			(xy -10.45 3.05)
+			(xy -10.45 2.76)
 			(xy -10.65 2.76)
 		)
 		(stroke
@@ -151,14 +151,14 @@
 	)
 	(pad "MP" thru_hole oval
 		(at -9.45 -9.4)
-		(size 1.4 2.4)
-		(drill oval 0.6 1.4)
+		(size 1.5 2.6)
+		(drill oval 0.7 1.6)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "MP" thru_hole oval
 		(at 9.45 -9.4)
-		(size 1.4 2.4)
-		(drill oval 0.6 1.4)
+		(size 1.5 2.6)
+		(drill oval 0.7 1.6)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/AMASS_XT90PW-M_1x02_P10.90mm_Horizontal.stpZ"

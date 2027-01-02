@@ -6,7 +6,7 @@
 	(descr "Converter_DCDC_rlt_K78Lxx-500R3_open_SIP-3. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "K78L05-500R3 footprint open SIP-3 buck module 10 mm")
 	(property "Reference" "REF**"
-		(at 0 -7.8 0)
+		(at 0 -7.23 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -2.46 -6.85)
-			(xy 7.54 -6.85)
-			(xy 7.54 0.65)
-			(xy -1.46 0.65)
-			(xy -2.46 -0.35)
+			(xy -2.46 -6.28)
+			(xy 7.54 -6.28)
+			(xy 7.54 0.32)
+			(xy -1.46 0.32)
+			(xy -2.46 -0.68)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 2.54 -3.1 0)
+		(at 2.54 -2.98 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -2.57 -6.96)
-		(end 7.65 -6.96)
+		(start -2.57 -6.39)
+		(end 7.65 -6.39)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.65 -6.96)
-		(end 7.65 0.76)
+		(start 7.65 -6.39)
+		(end 7.65 0.43)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.57 0.76)
-		(end -1.21 0.76)
+		(start -2.57 0.43)
+		(end -1.21 0.43)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.29 0.76)
-		(end 7.65 0.76)
+		(start 6.29 0.43)
+		(end 7.65 0.43)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.57 -6.96)
-		(end -2.57 0.76)
+		(start -2.57 -6.39)
+		(end -2.57 0.43)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +98,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.45 0.71)
-			(xy -1.69 1.04)
-			(xy -1.21 1.04)
+			(xy -1.45 0.38)
+			(xy -1.69 0.71)
+			(xy -1.21 0.71)
 		)
 		(stroke
 			(width 0.12)
@@ -111,14 +111,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.71 -7.1)
-			(xy 7.79 -7.1)
-			(xy 7.79 0.9)
-			(xy 6.28 0.9)
+			(xy -2.71 -6.53)
+			(xy 7.79 -6.53)
+			(xy 7.79 0.57)
+			(xy 6.28 0.57)
 			(xy 6.28 1.35)
 			(xy -1.2 1.35)
-			(xy -1.2 0.9)
-			(xy -2.71 0.9)
+			(xy -1.2 0.57)
+			(xy -2.71 0.57)
 		)
 		(stroke
 			(width 0.05)

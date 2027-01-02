@@ -6,7 +6,7 @@
 	(descr "SW_SPDT_SS12D10G6-WJ. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "SS12D10G6-WJ")
 	(property "Reference" "REF**"
-		(at 0 -10.15 0)
+		(at 0 -11.7 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -6.35 -9.2)
-			(xy 6.35 -9.2)
-			(xy 6.35 -2.8)
-			(xy -5.35 -2.8)
-			(xy -6.35 -3.8)
+			(xy -6.35 -10.75)
+			(xy 6.35 -10.75)
+			(xy 6.35 -4.35)
+			(xy -5.35 -4.35)
+			(xy -6.35 -5.35)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -6 0)
+		(at 0 -7.55 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -6.46 -9.31)
-		(end 6.46 -9.31)
+		(start -6.46 -10.86)
+		(end 6.46 -10.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.46 -9.31)
-		(end 6.46 -2.69)
+		(start 6.46 -10.86)
+		(end 6.46 -4.24)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.46 -2.69)
-		(end 6.46 -2.69)
+		(start -6.46 -4.24)
+		(end 6.46 -4.24)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.46 -9.31)
-		(end -6.46 -2.69)
+		(start -6.46 -10.86)
+		(end -6.46 -4.24)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.3375 -2.74)
-			(xy -4.5775 -2.41)
-			(xy -4.0975 -2.41)
+			(xy -4.3375 -4.29)
+			(xy -4.5775 -3.96)
+			(xy -4.0975 -3.96)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -6.6 -9.45)
-			(xy 6.6 -9.45)
-			(xy 6.6 -2.55)
-			(xy -6.6 -2.55)
+			(xy -6.6 -11)
+			(xy 6.6 -11)
+			(xy 6.6 -4.1)
+			(xy -6.6 -4.1)
 		)
 		(stroke
 			(width 0.05)

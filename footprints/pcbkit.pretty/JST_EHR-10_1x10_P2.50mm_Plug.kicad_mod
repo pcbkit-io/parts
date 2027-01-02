@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "JST_EHR-10_1x10_P2.50mm_Plug"
-		(at 0 7.45 0)
+		(at 0 8.05 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -30,8 +30,8 @@
 		(pts
 			(xy -13.5 0)
 			(xy 13.5 0)
-			(xy 13.5 6.5)
-			(xy -13.5 6.5)
+			(xy 13.5 7.1)
+			(xy -13.5 7.1)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 3.25 0)
+		(at 0 3.55 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start 13.61 -0.11)
-		(end 13.61 6.61)
+		(end 13.61 7.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -13.61 6.61)
-		(end 13.61 6.61)
+		(start -13.61 7.21)
+		(end 13.61 7.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,7 +79,7 @@
 	)
 	(fp_line
 		(start -13.61 -0.11)
-		(end -13.61 6.61)
+		(end -13.61 7.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -90,8 +90,8 @@
 		(pts
 			(xy -13.75 -0.25)
 			(xy 13.75 -0.25)
-			(xy 13.75 6.75)
-			(xy -13.75 6.75)
+			(xy 13.75 7.35)
+			(xy -13.75 7.35)
 		)
 		(stroke
 			(width 0.05)

@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -14.46 -0.8)
-			(xy -13.46 -1.8)
-			(xy 17.74 -1.8)
-			(xy 17.74 22.5)
-			(xy -14.46 22.5)
+			(xy -13.56 -0.8)
+			(xy -12.56 -1.8)
+			(xy 18.64 -1.8)
+			(xy 18.64 22.5)
+			(xy -13.56 22.5)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 1.64 10.35 0)
+		(at 2.54 10.35 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -14.57 -1.91)
-		(end 17.85 -1.91)
+		(start -13.67 -1.91)
+		(end 18.75 -1.91)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 17.85 -1.91)
-		(end 17.85 22.61)
+		(start 18.75 -1.91)
+		(end 18.75 22.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -14.57 22.61)
-		(end 17.85 22.61)
+		(start -13.67 22.61)
+		(end 18.75 22.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -14.57 -1.91)
-		(end -14.57 22.61)
+		(start -13.67 -1.91)
+		(end -13.67 22.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -14.71 -2.05)
-			(xy 17.99 -2.05)
-			(xy 17.99 22.75)
-			(xy -14.71 22.75)
+			(xy -13.81 -2.05)
+			(xy 18.89 -2.05)
+			(xy 18.89 22.75)
+			(xy -13.81 22.75)
 		)
 		(stroke
 			(width 0.05)
@@ -133,13 +133,13 @@
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at -12.36 10.35)
+		(at -11.46 10.35)
 		(size 2.2 2.2)
 		(drill 2.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at 15.64 10.35)
+		(at 16.54 10.35)
 		(size 2.2 2.2)
 		(drill 2.2)
 		(layers "*.Cu" "*.Mask")

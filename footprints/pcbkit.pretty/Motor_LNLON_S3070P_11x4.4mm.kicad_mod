@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy 0 -2.2)
-			(xy 11 -2.2)
-			(xy 11 2.2)
-			(xy 1 2.2)
-			(xy 0 1.2)
+			(xy 0 -2)
+			(xy 10.88 -2)
+			(xy 10.88 2)
+			(xy 1 2)
+			(xy 0 1)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 5.5 0 0)
+		(at 5.44 0 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -0.11 -2.31)
-		(end 0.24 -2.31)
+		(start -0.11 -2.11)
+		(end 0.24 -2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.06 -2.31)
-		(end 11.11 -2.31)
+		(start 2.06 -2.11)
+		(end 10.99 -2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.11 -2.31)
-		(end 11.11 2.31)
+		(start 10.99 -2.11)
+		(end 10.99 2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.11 2.31)
-		(end 0.24 2.31)
+		(start -0.11 2.11)
+		(end 0.24 2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.06 2.31)
-		(end 11.11 2.31)
+		(start 2.06 2.11)
+		(end 10.99 2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.11 -2.31)
-		(end -0.11 2.31)
+		(start -0.11 -2.11)
+		(end -0.11 2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0 2.26)
-			(xy -0.24 2.59)
-			(xy 0.24 2.59)
+			(xy 0 2.06)
+			(xy -0.24 2.39)
+			(xy 0.24 2.39)
 		)
 		(stroke
 			(width 0.12)
@@ -120,10 +120,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.25 -2.45)
-			(xy 11.25 -2.45)
-			(xy 11.25 2.45)
-			(xy -0.25 2.45)
+			(xy -0.25 -2.25)
+			(xy 0.25 -2.25)
+			(xy 0.25 -2.45)
+			(xy 7.75 -2.45)
+			(xy 7.75 -2.25)
+			(xy 11.13 -2.25)
+			(xy 11.13 2.25)
+			(xy 7.75 2.25)
+			(xy 7.75 2.45)
+			(xy 0.25 2.45)
+			(xy 0.25 2.25)
+			(xy -0.25 2.25)
 		)
 		(stroke
 			(width 0.05)

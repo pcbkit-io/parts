@@ -6,7 +6,7 @@
 	(descr "TO-247-3_Infineon_PG_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -3.47 0)
+		(at 0 -3.67 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "TO-247-3_Infineon_PG_Vertical"
-		(at 0 3.47 0)
+		(at 0 3.27 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -2.51 -1.52)
-			(xy -1.51 -2.52)
-			(xy 13.39 -2.52)
-			(xy 13.39 2.52)
-			(xy -2.51 2.52)
+			(xy -2.51 -2.72)
+			(xy 13.39 -2.72)
+			(xy 13.39 2.32)
+			(xy -1.51 2.32)
+			(xy -2.51 1.32)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 5.44 0 0)
+		(at 5.44 -0.2 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -2.62 -2.63)
-		(end 13.5 -2.63)
+		(start -2.62 -2.83)
+		(end 13.5 -2.83)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 13.5 -2.63)
-		(end 13.5 2.63)
+		(start 13.5 -2.83)
+		(end 13.5 2.43)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.62 2.63)
-		(end 13.5 2.63)
+		(start -2.62 2.43)
+		(end -1.51 2.43)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,35 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.62 -2.63)
-		(end -2.62 2.63)
+		(start 1.51 2.43)
+		(end 3.93 2.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.95 2.43)
+		(end 9.37 2.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 12.39 2.43)
+		(end 13.5 2.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.62 -2.83)
+		(end -2.62 2.43)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +116,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.75 -2.68)
-			(xy -1.99 -2.35)
-			(xy -1.51 -2.35)
+			(xy -1.75 2.38)
+			(xy -1.99 2.71)
+			(xy -1.51 2.71)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +129,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.76 -2.77)
-			(xy 13.64 -2.77)
-			(xy 13.64 2.77)
-			(xy -2.76 2.77)
+			(xy -2.76 -2.97)
+			(xy 13.64 -2.97)
+			(xy 13.64 2.57)
+			(xy -2.76 2.57)
 		)
 		(stroke
 			(width 0.05)

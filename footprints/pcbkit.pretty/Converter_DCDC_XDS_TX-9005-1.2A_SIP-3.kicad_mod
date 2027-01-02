@@ -6,7 +6,7 @@
 	(descr "Converter_DCDC_XDS_TX-9005-1.2A_SIP-3. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -2.9 0)
+		(at 0 -2.35 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Converter_DCDC_XDS_TX-9005-1.2A_SIP-3"
-		(at 0 5.7 0)
+		(at 0 5.64 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -5 -0.95)
-			(xy -4 -1.95)
-			(xy 5 -1.95)
-			(xy 5 4.75)
-			(xy -5 4.75)
+			(xy -5 -0.4)
+			(xy -4 -1.4)
+			(xy 5 -1.4)
+			(xy 5 4.69)
+			(xy -5 4.69)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 1.4 0)
+		(at 0 1.645 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -5.11 -2.06)
-		(end 5.11 -2.06)
+		(start -5.11 -1.51)
+		(end 5.11 -1.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.11 -2.06)
-		(end 5.11 4.86)
+		(start 5.11 -1.51)
+		(end 5.11 4.8)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.11 4.86)
-		(end 5.11 4.86)
+		(start -5.11 4.8)
+		(end 5.11 4.8)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.11 -2.06)
-		(end -5.11 4.86)
+		(start -5.11 -1.51)
+		(end -5.11 4.8)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.1025 -2.01)
-			(xy -2.3425 -2.34)
-			(xy -1.8625 -2.34)
+			(xy -2.1025 -1.46)
+			(xy -2.3425 -1.79)
+			(xy -1.8625 -1.79)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.25 -2.2)
-			(xy 5.25 -2.2)
-			(xy 5.25 5)
-			(xy -5.25 5)
+			(xy -5.25 -1.65)
+			(xy 5.25 -1.65)
+			(xy 5.25 4.94)
+			(xy -5.25 4.94)
 		)
 		(stroke
 			(width 0.05)

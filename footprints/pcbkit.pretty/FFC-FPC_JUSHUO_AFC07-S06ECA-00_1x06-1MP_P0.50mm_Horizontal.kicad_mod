@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "FFC-FPC_JUSHUO_AFC07-S06ECA-00_1x06-1MP_P0.50mm_Horizontal"
-		(at 0 5.38 0)
+		(at 0 5.79 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -4.3 1.03)
-			(xy -3.3 0.03)
-			(xy 4.3 0.03)
-			(xy 4.3 4.43)
-			(xy -4.3 4.43)
+			(xy -4.3 0.51)
+			(xy -1.75 0.51)
+			(xy -1.25 1.01)
+			(xy -0.75 0.51)
+			(xy 4.3 0.51)
+			(xy 4.3 4.84)
+			(xy -4.3 4.84)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.23 0)
+		(at 0 2.675 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -4.41 -0.08)
-		(end -1.66 -0.08)
+		(start -4.41 0.4)
+		(end -4.21 0.4)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.66 -0.08)
-		(end 4.41 -0.08)
+		(start 4.21 0.4)
+		(end 4.41 0.4)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +72,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.41 -0.08)
-		(end 4.41 4.54)
+		(start 4.41 0.4)
+		(end 4.41 4.95)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +81,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.41 4.54)
-		(end 4.41 4.54)
+		(start -4.41 4.95)
+		(end 4.41 4.95)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +90,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.41 -0.08)
-		(end -4.41 4.54)
+		(start -4.41 0.4)
+		(end -4.41 4.95)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +100,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.9 -0.03)
-			(xy -2.14 -0.36)
-			(xy -1.66 -0.36)
+			(xy -1.25 -0.86)
+			(xy -1.49 -1.19)
+			(xy -1.01 -1.19)
 		)
 		(stroke
 			(width 0.12)
@@ -111,14 +113,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.55 -0.22)
-			(xy -4.2 -0.22)
+			(xy -4.55 0.26)
+			(xy -4.2 0.26)
 			(xy -4.2 -0.85)
 			(xy 4.2 -0.85)
-			(xy 4.2 -0.22)
-			(xy 4.55 -0.22)
-			(xy 4.55 4.68)
-			(xy -4.55 4.68)
+			(xy 4.2 0.26)
+			(xy 4.55 0.26)
+			(xy 4.55 5.09)
+			(xy -4.55 5.09)
 		)
 		(stroke
 			(width 0.05)

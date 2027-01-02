@@ -6,7 +6,7 @@
 	(descr "PinSocket_Samtec_SSW_1x43_P2.54mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Samtec SSW 1x43 43-position Tiger Buy socket")
 	(property "Reference" "REF**"
-		(at 0 -55.56 0)
+		(at 0 -55.82 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_Samtec_SSW_1x43_P2.54mm_Vertical"
-		(at 0 55.56 0)
+		(at 0 55.82 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.27 -53.975)
-			(xy -0.635 -54.61)
-			(xy 1.27 -54.61)
-			(xy 1.27 54.61)
-			(xy -1.27 54.61)
+			(xy -1.27 -54.229)
+			(xy -0.635 -54.864)
+			(xy 1.27 -54.864)
+			(xy 1.27 54.864)
+			(xy -1.27 54.864)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.38 -54.72)
-		(end 1.38 -54.72)
+		(start -1.38 -54.974)
+		(end 1.38 -54.974)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -54.72)
-		(end 1.38 54.72)
+		(start 1.38 -54.974)
+		(end 1.38 54.974)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 54.72)
-		(end 1.38 54.72)
+		(start -1.38 54.974)
+		(end 1.38 54.974)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 -54.72)
-		(end -1.38 54.72)
+		(start -1.38 -54.974)
+		(end -1.38 54.974)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.425 -54.67)
-			(xy -0.665 -55)
-			(xy -0.185 -55)
+			(xy -0.425 -54.924)
+			(xy -0.665 -55.254)
+			(xy -0.185 -55.254)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.52 -54.86)
-			(xy 1.52 -54.86)
-			(xy 1.52 54.86)
-			(xy -1.52 54.86)
+			(xy -1.52 -55.12)
+			(xy 1.52 -55.12)
+			(xy 1.52 55.12)
+			(xy -1.52 55.12)
 		)
 		(stroke
 			(width 0.05)

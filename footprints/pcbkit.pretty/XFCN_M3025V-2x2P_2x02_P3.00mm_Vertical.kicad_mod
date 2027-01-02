@@ -6,7 +6,7 @@
 	(descr "XFCN_M3025V-2x2P_2x02_P3.00mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -3.13 0)
+		(at 0 -3.41 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "XFCN_M3025V-2x2P_2x02_P3.00mm_Vertical"
-		(at 0 6.13 0)
+		(at 0 5.84 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -3.325 -1.175)
-			(xy -2.325 -2.175)
-			(xy 6.325 -2.175)
-			(xy 6.325 5.175)
-			(xy -3.325 5.175)
+			(xy -3.325 -1.46)
+			(xy -2.325 -2.46)
+			(xy 6.325 -2.46)
+			(xy 6.325 4.89)
+			(xy -3.325 4.89)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 1.5 1.5 0)
+		(at 1.5 1.215 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -3.435 -2.285)
-		(end 6.435 -2.285)
+		(start -3.435 -2.57)
+		(end 6.435 -2.57)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,7 +61,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.435 -2.285)
+		(start 6.435 -2.57)
 		(end 6.435 3.17)
 		(stroke
 			(width 0.12)
@@ -71,7 +71,7 @@
 	)
 	(fp_line
 		(start 6.435 4.71)
-		(end 6.435 5.285)
+		(end 6.435 5)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.435 5.285)
-		(end 6.435 5.285)
+		(start -3.435 5)
+		(end 6.435 5)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.435 -2.285)
+		(start -3.435 -2.57)
 		(end -3.435 3.17)
 		(stroke
 			(width 0.12)
@@ -98,7 +98,7 @@
 	)
 	(fp_line
 		(start -3.435 4.71)
-		(end -3.435 5.285)
+		(end -3.435 5)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.425 -2.235)
-			(xy 0.185 -2.565)
-			(xy 0.665 -2.565)
+			(xy 0.425 -2.52)
+			(xy 0.185 -2.85)
+			(xy 0.665 -2.85)
 		)
 		(stroke
 			(width 0.12)
@@ -122,14 +122,14 @@
 		(pts
 			(xy -3.76 -1.1)
 			(xy -3.58 -1.1)
-			(xy -3.58 -2.43)
-			(xy 6.58 -2.43)
+			(xy -3.58 -2.71)
+			(xy 6.58 -2.71)
 			(xy 6.58 -1.1)
 			(xy 6.76 -1.1)
 			(xy 6.76 4.7)
 			(xy 6.58 4.7)
-			(xy 6.58 5.43)
-			(xy -3.58 5.43)
+			(xy 6.58 5.14)
+			(xy -3.58 5.14)
 			(xy -3.58 4.7)
 			(xy -3.76 4.7)
 		)

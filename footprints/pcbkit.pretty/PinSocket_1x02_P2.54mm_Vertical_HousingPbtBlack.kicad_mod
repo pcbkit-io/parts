@@ -6,7 +6,7 @@
 	(descr "PinSocket_1x02_P2.54mm_Vertical_HousingPbtBlack. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "1x2 pin socket 1x2 female header 2 pin female header 2.54 mm")
 	(property "Reference" "REF**"
-		(at 0 -3.49 0)
+		(at 0 -3.75 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_1x02_P2.54mm_Vertical_HousingPbtBlack"
-		(at 0 3.49 0)
+		(at 0 3.75 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.27 -2.54)
-			(xy 1.27 -2.54)
-			(xy 1.27 2.54)
-			(xy -1.27 2.54)
+			(xy -1.27 -2.794)
+			(xy 1.27 -2.794)
+			(xy 1.27 2.794)
+			(xy -1.27 2.794)
 		)
 		(stroke
 			(width 0.1)
@@ -45,14 +45,14 @@
 		(layer "F.Fab")
 		(effects
 			(font
-				(size 0.846667 0.846667)
-				(thickness 0.127)
+				(size 0.931333 0.931333)
+				(thickness 0.1397)
 			)
 		)
 	)
 	(fp_line
-		(start -1.38 -2.65)
-		(end 1.38 -2.65)
+		(start -1.38 -2.904)
+		(end 1.38 -2.904)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -2.65)
-		(end 1.38 2.65)
+		(start 1.38 -2.904)
+		(end 1.38 2.904)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 2.65)
-		(end 1.38 2.65)
+		(start -1.38 2.904)
+		(end 1.38 2.904)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 -2.65)
-		(end -1.38 2.65)
+		(start -1.38 -2.904)
+		(end -1.38 2.904)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,10 +88,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.52 -2.79)
-			(xy 1.52 -2.79)
-			(xy 1.52 2.79)
-			(xy -1.52 2.79)
+			(xy -1.52 -3.05)
+			(xy 1.52 -3.05)
+			(xy 1.52 3.05)
+			(xy -1.52 3.05)
 		)
 		(stroke
 			(width 0.05)

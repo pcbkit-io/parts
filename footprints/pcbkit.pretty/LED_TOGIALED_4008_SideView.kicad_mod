@@ -6,7 +6,7 @@
 	(descr "LED_TOGIALED_4008_SideView. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -1.65 0)
+		(at 0 -1.51 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "LED_TOGIALED_4008_SideView"
-		(at 0 1.65 0)
+		(at 0 1.81 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -2 -0.7)
-			(xy 2 -0.7)
-			(xy 2 0.7)
-			(xy -2 0.7)
+			(xy -2 -0.553)
+			(xy 2 -0.553)
+			(xy 2 0.857)
+			(xy -2 0.857)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 0.152 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start -2.91 -0.81)
-		(end -2.91 0.81)
+		(end -2.91 0.967)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.91 0.81)
-		(end 2.11 0.81)
+		(start -2.91 0.967)
+		(end 2.11 0.967)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -81,14 +81,14 @@
 		(pts
 			(xy -2.9 -0.8)
 			(xy -2.25 -0.8)
-			(xy -2.25 -0.95)
-			(xy 2.25 -0.95)
+			(xy -2.25 -0.81)
+			(xy 2.25 -0.81)
 			(xy 2.25 -0.8)
 			(xy 2.9 -0.8)
 			(xy 2.9 0.8)
 			(xy 2.25 0.8)
-			(xy 2.25 0.95)
-			(xy -2.25 0.95)
+			(xy 2.25 1.11)
+			(xy -2.25 1.11)
 			(xy -2.25 0.8)
 			(xy -2.9 0.8)
 		)

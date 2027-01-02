@@ -6,7 +6,7 @@
 	(descr "Quectel_L86_LCC-12_18.4mm_P2.54mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "L86-M33 castellated module Quectel 18.4 mm patch LCC12")
 	(property "Reference" "REF**"
-		(at 0 -10.15 0)
+		(at 0 -10.65 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Quectel_L86_LCC-12_18.4mm_P2.54mm"
-		(at 0 10.15 0)
+		(at 0 9.65 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -9.2 -8.2)
-			(xy -8.2 -9.2)
-			(xy 9.2 -9.2)
-			(xy 9.2 9.2)
-			(xy -9.2 9.2)
+			(xy -9.2 -8.7)
+			(xy -8.2 -9.7)
+			(xy 9.2 -9.7)
+			(xy 9.2 8.7)
+			(xy -9.2 8.7)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -0.5 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -9.31 -9.31)
-		(end 9.31 -9.31)
+		(start -9.31 -9.81)
+		(end 9.31 -9.81)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 9.31 -9.31)
-		(end 9.31 9.31)
+		(start 9.31 -9.81)
+		(end 9.31 8.81)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.31 9.31)
-		(end 9.31 9.31)
+		(start -9.31 8.81)
+		(end 9.31 8.81)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.31 -9.31)
-		(end -9.31 9.31)
+		(start -9.31 -9.81)
+		(end -9.31 8.81)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -7.125 -9.26)
-			(xy -7.365 -9.59)
-			(xy -6.885 -9.59)
+			(xy -7.125 -9.76)
+			(xy -7.365 -10.09)
+			(xy -6.885 -10.09)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -9.45 -9.45)
-			(xy 9.45 -9.45)
-			(xy 9.45 9.45)
-			(xy -9.45 9.45)
+			(xy -9.45 -9.95)
+			(xy 9.45 -9.95)
+			(xy 9.45 8.95)
+			(xy -9.45 8.95)
 		)
 		(stroke
 			(width 0.05)

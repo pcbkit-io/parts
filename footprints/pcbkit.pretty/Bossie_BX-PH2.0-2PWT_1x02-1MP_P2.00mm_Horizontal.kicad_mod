@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Bossie_BX-PH2.0-2PWT_1x02-1MP_P2.00mm_Horizontal"
-		(at 0 9.04 0)
+		(at 0 8.4 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -4 1.5)
-			(xy -3 0.5)
-			(xy 4 0.5)
-			(xy 4 8.09)
-			(xy -4 8.09)
+			(xy -4 0.65)
+			(xy -3 -0.35)
+			(xy 4 -0.35)
+			(xy 4 7.24)
+			(xy -4 7.24)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 4.295 0)
+		(at 0 3.445 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -4.11 0.39)
-		(end -1.76 0.39)
+		(start -4.11 -0.46)
+		(end -1.76 -0.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.24 0.39)
-		(end 0.24 0.39)
+		(start -0.24 -0.46)
+		(end 0.24 -0.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.76 0.39)
-		(end 4.11 0.39)
+		(start 1.76 -0.46)
+		(end 4.11 -0.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,7 +79,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.11 0.39)
+		(start 4.11 -0.46)
 		(end 4.11 3.69)
 		(stroke
 			(width 0.12)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.11 7.71)
-		(end 4.11 8.2)
+		(start -2.34 7.35)
+		(end 2.34 7.35)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,26 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.11 8.2)
-		(end 4.11 8.2)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -4.11 0.39)
+		(start -4.11 -0.46)
 		(end -4.11 3.69)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -4.11 7.71)
-		(end -4.11 8.2)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -125,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2 0.44)
-			(xy -2.24 0.11)
-			(xy -1.76 0.11)
+			(xy -2 -0.41)
+			(xy -2.24 -0.74)
+			(xy -1.76 -0.74)
 		)
 		(stroke
 			(width 0.12)
@@ -141,10 +123,6 @@
 			(xy -4.35 -2)
 			(xy 4.35 -2)
 			(xy 4.35 7.7)
-			(xy 4.25 7.7)
-			(xy 4.25 8.34)
-			(xy -4.25 8.34)
-			(xy -4.25 7.7)
 			(xy -4.35 7.7)
 		)
 		(stroke

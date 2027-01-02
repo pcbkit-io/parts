@@ -6,7 +6,7 @@
 	(descr "SW_Rotary_RV4A_16R_V_B. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "SW Rotary RV4A 16R V B")
 	(property "Reference" "REF**"
-		(at 0 -4.27 0)
+		(at 0 -3.05 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "SW_Rotary_RV4A_16R_V_B"
-		(at 0 4.27 0)
+		(at 0 5.59 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -4.9 -3.32)
-			(xy 4.9 -3.32)
-			(xy 4.9 2.32)
-			(xy 3.9 3.32)
-			(xy -4.9 3.32)
+			(xy -4.9 -2)
+			(xy 3.9 -2)
+			(xy 4.9 -1)
+			(xy 4.9 4.64)
+			(xy -4.9 4.64)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 1.32 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -5.01 -3.43)
-		(end 5.01 -3.43)
+		(start -5.01 -2.11)
+		(end 0.185 -2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.01 -3.43)
-		(end 5.01 3.43)
+		(start 2.355 -2.11)
+		(end 5.01 -2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.01 3.43)
-		(end 5.01 3.43)
+		(start 5.01 -2.11)
+		(end 5.01 4.75)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,17 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.01 -3.43)
-		(end -5.01 3.43)
+		(start -5.01 4.75)
+		(end 5.01 4.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.01 -2.11)
+		(end -5.01 4.75)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +98,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 3.3975 3.38)
-			(xy 3.1575 3.71)
-			(xy 3.6375 3.71)
+			(xy 5.135 -2.06)
+			(xy 4.895 -2.39)
+			(xy 5.375 -2.39)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +111,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.15 -3.57)
-			(xy 5.15 -3.57)
-			(xy 5.15 3.57)
-			(xy -5.15 3.57)
+			(xy -5.15 -2.25)
+			(xy -4.89 -2.25)
+			(xy -4.89 -2.35)
+			(xy 4.89 -2.35)
+			(xy 4.89 -2.25)
+			(xy 5.15 -2.25)
+			(xy 5.15 4.89)
+			(xy -5.15 4.89)
 		)
 		(stroke
 			(width 0.05)

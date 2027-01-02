@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "BatteryContact_Keystone_5202_AA_Spring_10.8x11.3mm"
-		(at 0 9.45 0)
+		(at 0 8.94 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -30,8 +30,8 @@
 		(pts
 			(xy -5.4 -0.51)
 			(xy 5.4 -0.51)
-			(xy 5.4 8.5)
-			(xy -5.4 8.5)
+			(xy 5.4 7.99)
+			(xy -5.4 7.99)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 3.995 0)
+		(at 0 3.74 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start 5.51 -0.62)
-		(end 5.51 8.61)
+		(end 5.51 8.1)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.51 8.61)
-		(end 5.51 8.61)
+		(start -5.51 8.1)
+		(end 5.51 8.1)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,7 +79,7 @@
 	)
 	(fp_line
 		(start -5.51 -0.62)
-		(end -5.51 8.61)
+		(end -5.51 8.1)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -90,8 +90,8 @@
 		(pts
 			(xy -5.65 -0.76)
 			(xy 5.65 -0.76)
-			(xy 5.65 8.75)
-			(xy -5.65 8.75)
+			(xy 5.65 8.24)
+			(xy -5.65 8.24)
 		)
 		(stroke
 			(width 0.05)

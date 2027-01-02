@@ -6,7 +6,7 @@
 	(descr "USB_A_Amphenol_87520_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "USB-A 87520 USB type A USB A female USB 2.0 A receptacle 87520-0010BLF")
 	(property "Reference" "REF**"
-		(at 0 -4.65 0)
+		(at 0 -1.95 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_A_Amphenol_87520_Horizontal"
-		(at 0 11.25 0)
+		(at 0 13.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -3.05 -2.7)
-			(xy -2.05 -3.7)
-			(xy 10.05 -3.7)
-			(xy 10.05 10.3)
-			(xy -3.05 10.3)
+			(xy -3.75 -1)
+			(xy -0.5 -1)
+			(xy 0 -0.5)
+			(xy 0.5 -1)
+			(xy 10.75 -1)
+			(xy 10.75 13)
+			(xy -3.75 13)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 3.5 3.3 90)
+		(at 3.5 6 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -3.16 -3.81)
-		(end 10.16 -3.81)
+		(start -3.86 -1.11)
+		(end 10.86 -1.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 10.16 -3.81)
-		(end 10.16 0.8)
+		(start 10.86 -1.11)
+		(end 10.86 0.8)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +72,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 10.16 4.62)
-		(end 10.16 10.41)
+		(start 10.86 4.62)
+		(end 10.86 13.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +81,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.16 10.41)
-		(end 10.16 10.41)
+		(start -3.86 13.11)
+		(end 10.86 13.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +90,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.16 -3.81)
-		(end -3.16 0.8)
+		(start -3.86 -1.11)
+		(end -3.86 0.8)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +99,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.16 4.62)
-		(end -3.16 10.41)
+		(start -3.86 4.62)
+		(end -3.86 13.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +109,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.375 -3.76)
-			(xy 0.135 -4.09)
-			(xy 0.615 -4.09)
+			(xy 0.375 -1.06)
+			(xy 0.135 -1.39)
+			(xy 0.615 -1.39)
 		)
 		(stroke
 			(width 0.12)
@@ -121,16 +123,16 @@
 	(fp_poly
 		(pts
 			(xy -4.97 -1)
-			(xy -3.3 -1)
-			(xy -3.3 -3.95)
-			(xy 10.3 -3.95)
-			(xy 10.3 -1)
+			(xy -4 -1)
+			(xy -4 -1.25)
+			(xy 11 -1.25)
+			(xy 11 -1)
 			(xy 11.97 -1)
 			(xy 11.97 4.61)
-			(xy 10.3 4.61)
-			(xy 10.3 10.55)
-			(xy -3.3 10.55)
-			(xy -3.3 4.61)
+			(xy 11 4.61)
+			(xy 11 13.25)
+			(xy -4 13.25)
+			(xy -4 4.61)
 			(xy -4.97 4.61)
 		)
 		(stroke

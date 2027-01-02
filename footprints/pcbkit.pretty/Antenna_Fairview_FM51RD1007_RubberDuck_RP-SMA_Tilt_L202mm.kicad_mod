@@ -6,7 +6,7 @@
 	(descr "Antenna_Fairview_FM51RD1007_RubberDuck_RP-SMA_Tilt_L202mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Fairview FM51RD1007 5 dBi rubber duck tilt-and-swivel RP-SMA antenna")
 	(property "Reference" "REF**"
-		(at 0 -7.55 0)
+		(at 0 -7.5 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Antenna_Fairview_FM51RD1007_RubberDuck_RP-SMA_Tilt_L202mm"
-		(at 0 7.55 0)
+		(at 0 7.5 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,29 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -101 -6.6)
-			(xy 101 -6.6)
-			(xy 101 6.6)
-			(xy -101 6.6)
+			(xy 0 0)
+			(xy 0.0519 -0.5267)
+			(xy 0.2055 -1.0332)
+			(xy 0.455 -1.5)
+			(xy 0.7908 -1.9092)
+			(xy 1.2 -2.245)
+			(xy 1.6668 -2.4945)
+			(xy 2.1733 -2.6481)
+			(xy 2.7 -2.7)
+			(xy 122.8 -6.55)
+			(xy 153 -6.55)
+			(xy 178.3 -6.45)
+			(xy 178.3 6.45)
+			(xy 153 6.55)
+			(xy 122.8 6.55)
+			(xy 2.7 2.7)
+			(xy 2.1733 2.6481)
+			(xy 1.6668 2.4945)
+			(xy 1.2 2.245)
+			(xy 0.7908 1.9092)
+			(xy 0.455 1.5)
+			(xy 0.2055 1.0332)
+			(xy 0.0519 0.5267)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +60,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 89.15 0 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +70,8 @@
 		)
 	)
 	(fp_line
-		(start -101.11 -6.71)
-		(end 101.11 -6.71)
+		(start 178.41 -6.559566)
+		(end 178.41 6.559566)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 101.11 -6.71)
-		(end 101.11 6.71)
+		(start 178.41 6.559566)
+		(end 153.000217 6.66)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -101.11 6.71)
-		(end 101.11 6.71)
+		(start 153.000217 6.66)
+		(end 122.798237 6.66)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +97,45 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -101.11 -6.71)
-		(end -101.11 6.71)
+		(start 122.798237 6.66)
+		(end 2.692836 2.809827)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start 2.692836 2.809827)
+		(mid -0.110533 0)
+		(end 2.692836 -2.809827)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.692836 -2.809827)
+		(end 122.798237 -6.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 122.798237 -6.66)
+		(end 153.000217 -6.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 153.000217 -6.66)
+		(end 178.41 -6.559566)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,10 +144,29 @@
 	)
 	(fp_poly
 		(pts
-			(xy -101.25 -6.85)
-			(xy 101.25 -6.85)
-			(xy 101.25 6.85)
-			(xy -101.25 6.85)
+			(xy 178.55 -6.699014)
+			(xy 178.55 6.699014)
+			(xy 153.000494 6.8)
+			(xy 122.795994 6.8)
+			(xy 2.683719 2.949607)
+			(xy 2.124296 2.894482)
+			(xy 1.570677 2.726593)
+			(xy 1.060441 2.453876)
+			(xy 0.613167 2.086833)
+			(xy 0.246124 1.639559)
+			(xy -0.026593 1.129323)
+			(xy -0.194482 0.575704)
+			(xy -0.251211 0)
+			(xy -0.194482 -0.575704)
+			(xy -0.026593 -1.129323)
+			(xy 0.246124 -1.639559)
+			(xy 0.613167 -2.086833)
+			(xy 1.060441 -2.453876)
+			(xy 1.570677 -2.726593)
+			(xy 2.124296 -2.894482)
+			(xy 2.683719 -2.949607)
+			(xy 122.795994 -6.8)
+			(xy 153.000494 -6.8)
 		)
 		(stroke
 			(width 0.05)

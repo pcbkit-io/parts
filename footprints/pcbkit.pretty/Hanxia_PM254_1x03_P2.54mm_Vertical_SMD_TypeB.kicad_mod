@@ -6,7 +6,7 @@
 	(descr "Hanxia_PM254_1x03_P2.54mm_Vertical_SMD_TypeB. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -4.76 0)
+		(at 0 -5.02 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Hanxia_PM254_1x03_P2.54mm_Vertical_SMD_TypeB"
-		(at 0 4.76 0)
+		(at 0 5.02 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -1.27 -3.175)
-			(xy -0.635 -3.81)
-			(xy 1.27 -3.81)
-			(xy 1.27 3.81)
-			(xy -1.27 3.81)
+			(xy -1.27 -3.429)
+			(xy -0.635 -4.064)
+			(xy 1.27 -4.064)
+			(xy 1.27 4.064)
+			(xy -1.27 4.064)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.38 -3.92)
-		(end 1.38 -3.92)
+		(start -1.38 -4.174)
+		(end 1.38 -4.174)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,7 +61,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -3.92)
+		(start 1.38 -4.174)
 		(end 1.38 -0.77)
 		(stroke
 			(width 0.12)
@@ -71,7 +71,7 @@
 	)
 	(fp_line
 		(start 1.38 0.77)
-		(end 1.38 3.92)
+		(end 1.38 4.174)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 3.92)
-		(end 1.38 3.92)
+		(start -1.38 4.174)
+		(end 1.38 4.174)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 -3.92)
+		(start -1.38 -4.174)
 		(end -1.38 -3.31)
 		(stroke
 			(width 0.12)
@@ -107,7 +107,7 @@
 	)
 	(fp_line
 		(start -1.38 3.31)
-		(end -1.38 3.92)
+		(end -1.38 4.174)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,9 +116,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.75 -3.87)
-			(xy -0.99 -4.2)
-			(xy -0.51 -4.2)
+			(xy -0.75 -4.124)
+			(xy -0.99 -4.454)
+			(xy -0.51 -4.454)
 		)
 		(stroke
 			(width 0.12)
@@ -131,14 +131,14 @@
 		(pts
 			(xy -3.25 -3.3)
 			(xy -1.52 -3.3)
-			(xy -1.52 -4.06)
-			(xy 1.52 -4.06)
+			(xy -1.52 -4.32)
+			(xy 1.52 -4.32)
 			(xy 1.52 -3.3)
 			(xy 3.25 -3.3)
 			(xy 3.25 3.3)
 			(xy 1.52 3.3)
-			(xy 1.52 4.06)
-			(xy -1.52 4.06)
+			(xy 1.52 4.32)
+			(xy -1.52 4.32)
 			(xy -1.52 3.3)
 			(xy -3.25 3.3)
 		)

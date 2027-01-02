@@ -61,7 +61,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 0.86 -0.39)
+		(start 0.86 -0.19)
 		(end 0.86 0.39)
 		(stroke
 			(width 0.12)
@@ -141,8 +141,8 @@
 		(roundrect_rratio 0.25)
 	)
 	(pad "4" smd roundrect
-		(at 1.15 -0.95)
-		(size 1.5 0.6)
+		(at 1.15 -0.85)
+		(size 1.5 0.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)

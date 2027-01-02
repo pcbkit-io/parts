@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "JST_VLP-03V_1x03_P6.20mm_Plug"
-		(at 0 13.95 0)
+		(at 0 24.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -30,8 +30,8 @@
 		(pts
 			(xy -9.8 0)
 			(xy 9.8 0)
-			(xy 9.8 13)
-			(xy -9.8 13)
+			(xy 9.8 24)
+			(xy -9.8 24)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 6.5 0)
+		(at 0 12 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start 9.91 -0.11)
-		(end 9.91 13.11)
+		(end 9.91 24.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.91 13.11)
-		(end 9.91 13.11)
+		(start -9.91 24.11)
+		(end 9.91 24.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,7 +79,7 @@
 	)
 	(fp_line
 		(start -9.91 -0.11)
-		(end -9.91 13.11)
+		(end -9.91 24.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -90,8 +90,8 @@
 		(pts
 			(xy -10.05 -0.25)
 			(xy 10.05 -0.25)
-			(xy 10.05 13.25)
-			(xy -10.05 13.25)
+			(xy 10.05 24.25)
+			(xy -10.05 24.25)
 		)
 		(stroke
 			(width 0.05)

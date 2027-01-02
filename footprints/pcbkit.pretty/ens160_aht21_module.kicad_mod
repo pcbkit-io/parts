@@ -163,9 +163,9 @@
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at 8.45 7.5)
-		(size 2.5 2.5)
-		(drill 2.5)
+		(at 9.2 6.4)
+		(size 3.2 3.2)
+		(drill 3.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/ens160_aht21_module.stpZ"

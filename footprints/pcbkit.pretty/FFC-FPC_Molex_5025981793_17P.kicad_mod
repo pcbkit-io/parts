@@ -6,7 +6,7 @@
 	(descr "FFC-FPC_Molex_5025981793_17P. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "5025981793 502598-1793")
 	(property "Reference" "REF**"
-		(at 0 -2.85 0)
+		(at 0 -2.99 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "FFC-FPC_Molex_5025981793_17P"
-		(at 0 2.85 0)
+		(at 0 2.82 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -3.6 -1.9)
-			(xy 3.6 -1.9)
-			(xy 3.6 1.9)
-			(xy -2.65 1.9)
-			(xy -3.6 0.95)
+			(xy -3.6 -2.0325)
+			(xy 3.6 -2.0325)
+			(xy 3.6 1.7675)
+			(xy -1.925 1.7675)
+			(xy -2.4 1.2925)
+			(xy -2.875 1.7675)
+			(xy -3.6 1.7675)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -0.1325 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -3.71 -2.01)
-		(end -2.51 -2.01)
+		(start -3.71 -2.1425)
+		(end 3.71 -2.1425)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,16 +63,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.51 -2.01)
-		(end 3.71 -2.01)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 3.71 -2.01)
+		(start 3.71 -2.1425)
 		(end 3.71 0.5075)
 		(stroke
 			(width 0.12)
@@ -79,7 +72,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.71 -2.01)
+		(start -3.71 -2.1425)
 		(end -3.71 0.5075)
 		(stroke
 			(width 0.12)
@@ -102,10 +95,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.85 -2.15)
-			(xy 3.85 -2.15)
-			(xy 3.85 2.15)
-			(xy -3.85 2.15)
+			(xy -3.85 -2.29)
+			(xy 3.85 -2.29)
+			(xy 3.85 2.02)
+			(xy 3.8 2.02)
+			(xy 3.8 2.12)
+			(xy -3.8 2.12)
+			(xy -3.8 2.02)
+			(xy -3.85 2.02)
 		)
 		(stroke
 			(width 0.05)

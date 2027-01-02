@@ -6,7 +6,7 @@
 	(descr "USB_C_Receptacle_Hanxia_HX_Type-C_6pin. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -1.87 0)
+		(at 0 -2.02 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -97,8 +97,8 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.07 -1.17)
-			(xy 5.07 -1.17)
+			(xy -5.07 -1.32)
+			(xy 5.07 -1.32)
 			(xy 5.07 4.9)
 			(xy 4.72 4.9)
 			(xy 4.72 6.65)
@@ -114,32 +114,32 @@
 		(layer "F.CrtYd")
 	)
 	(pad "B12" smd rect
-		(at -2.75 -0.32)
+		(at -2.75 -0.47)
 		(size 0.9 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B9" smd rect
-		(at -1.52 -0.32)
+		(at -1.52 -0.47)
 		(size 0.8 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A5" smd rect
-		(at -0.5 -0.32)
+		(at -0.5 -0.47)
 		(size 0.7 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B5" smd rect
-		(at 0.5 -0.32)
+		(at 0.5 -0.47)
 		(size 0.7 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A9" smd rect
-		(at 1.52 -0.32)
+		(at 1.52 -0.47)
 		(size 0.8 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "A12" smd rect
-		(at 2.75 -0.32)
+		(at 2.75 -0.47)
 		(size 0.9 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

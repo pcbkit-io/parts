@@ -6,7 +6,7 @@
 	(descr "Diode_Bridge_GBU_5.08mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -2.68 0)
+		(at 0 -3.23 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Diode_Bridge_GBU_5.08mm"
-		(at 0 2.68 0)
+		(at 0 2.55 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -11.1 -1.725)
-			(xy 10.2375 -1.725)
-			(xy 11.1 -0.8625)
-			(xy 11.1 1.725)
-			(xy -11.1 1.725)
+			(xy -11.1 -2.275)
+			(xy 11.1 -2.275)
+			(xy 11.1 0.3125)
+			(xy 10.2375 1.175)
+			(xy -11.1 1.175)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -0.55 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -11.21 -1.835)
-		(end -9.48 -1.835)
+		(start -11.21 -2.385)
+		(end 11.21 -2.385)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.76 -1.835)
-		(end -4.4 -1.835)
+		(start 11.21 -2.385)
+		(end 11.21 1.285)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.68 -1.835)
-		(end 0.68 -1.835)
+		(start -11.21 1.285)
+		(end -9.48 1.285)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.4 -1.835)
-		(end 5.76 -1.835)
+		(start -5.76 1.285)
+		(end -4.4 1.285)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 9.48 -1.835)
-		(end 11.21 -1.835)
+		(start -0.68 1.285)
+		(end 0.68 1.285)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.21 -1.835)
-		(end 11.21 1.835)
+		(start 4.4 1.285)
+		(end 5.76 1.285)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,8 +106,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.21 1.835)
-		(end -9.48 1.835)
+		(start 9.48 1.285)
+		(end 11.21 1.285)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -115,44 +115,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.76 1.835)
-		(end -4.4 1.835)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -0.68 1.835)
-		(end 0.68 1.835)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 4.4 1.835)
-		(end 5.76 1.835)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 9.48 1.835)
-		(end 11.21 1.835)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -11.21 -1.835)
-		(end -11.21 1.835)
+		(start -11.21 -2.385)
+		(end -11.21 1.285)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -161,9 +125,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 9.72 -1.885)
-			(xy 9.48 -1.555)
-			(xy 9.96 -1.555)
+			(xy 9.72 1.235)
+			(xy 9.48 1.565)
+			(xy 9.96 1.565)
 		)
 		(stroke
 			(width 0.12)
@@ -174,10 +138,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -11.35 -1.98)
-			(xy 11.35 -1.98)
-			(xy 11.35 1.98)
-			(xy -11.35 1.98)
+			(xy -11.35 -2.53)
+			(xy 11.35 -2.53)
+			(xy 11.35 1.43)
+			(xy 9.47 1.43)
+			(xy 9.47 1.85)
+			(xy -9.47 1.85)
+			(xy -9.47 1.43)
+			(xy -11.35 1.43)
 		)
 		(stroke
 			(width 0.05)

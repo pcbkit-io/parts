@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -23.705 -28.56)
-			(xy -23.945 -28.89)
-			(xy -23.465 -28.89)
+			(xy -25.24 -23.73)
+			(xy -25.57 -23.97)
+			(xy -25.57 -23.49)
 		)
 		(stroke
 			(width 0.12)
@@ -367,13 +367,13 @@
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at -29 25)
+		(at -29 24)
 		(size 2.75 2.75)
 		(drill 2.75)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at 29 25)
+		(at 29 24)
 		(size 2.75 2.75)
 		(drill 2.75)
 		(layers "*.Cu" "*.Mask")

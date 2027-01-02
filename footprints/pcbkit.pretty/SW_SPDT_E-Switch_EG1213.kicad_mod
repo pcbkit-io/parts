@@ -28,8 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -5 -0.95)
-			(xy -4.05 -1.9)
+			(xy -5 -1.9)
+			(xy -2.475 -1.9)
+			(xy -2 -1.425)
+			(xy -1.525 -1.9)
 			(xy 5 -1.9)
 			(xy 5 1.9)
 			(xy -5 1.9)
@@ -62,7 +64,7 @@
 	)
 	(fp_line
 		(start 5.11 -2.01)
-		(end 5.11 -0.96)
+		(end 5.11 -1.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +72,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.11 0.96)
+		(start 5.11 1.46)
 		(end 5.11 2.01)
 		(stroke
 			(width 0.12)
@@ -89,7 +91,7 @@
 	)
 	(fp_line
 		(start -5.11 -2.01)
-		(end -5.11 -0.96)
+		(end -5.11 -1.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,7 +99,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.11 0.96)
+		(start -5.11 1.46)
 		(end -5.11 2.01)
 		(stroke
 			(width 0.12)
@@ -107,9 +109,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.6375 -2.06)
-			(xy -1.8775 -1.73)
-			(xy -1.3975 -1.73)
+			(xy -2 -1.96)
+			(xy -2.24 -2.29)
+			(xy -1.76 -2.29)
 		)
 		(stroke
 			(width 0.12)
@@ -120,18 +122,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.8 -0.98)
-			(xy -5.25 -0.98)
+			(xy -6.3 -1.45)
+			(xy -5.25 -1.45)
 			(xy -5.25 -2.15)
 			(xy 5.25 -2.15)
-			(xy 5.25 -0.98)
-			(xy 5.8 -0.98)
-			(xy 5.8 0.98)
-			(xy 5.25 0.98)
+			(xy 5.25 -1.45)
+			(xy 6.3 -1.45)
+			(xy 6.3 1.45)
+			(xy 5.25 1.45)
 			(xy 5.25 2.15)
 			(xy -5.25 2.15)
-			(xy -5.25 0.98)
-			(xy -5.8 0.98)
+			(xy -5.25 1.45)
+			(xy -6.3 1.45)
 		)
 		(stroke
 			(width 0.05)
@@ -159,16 +161,16 @@
 		(drill 0.7)
 		(layers "*.Cu" "*.Mask")
 	)
-	(pad "" np_thru_hole circle
+	(pad "4" thru_hole circle
 		(at -4.85 0)
-		(size 1.4 1.4)
-		(drill 1.4)
+		(size 2.4 2.4)
+		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 	)
-	(pad "" np_thru_hole circle
+	(pad "4" thru_hole circle
 		(at 4.85 0)
-		(size 1.4 1.4)
-		(drill 1.4)
+		(size 2.4 2.4)
+		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SW_SPDT_E-Switch_EG1213.stpZ"

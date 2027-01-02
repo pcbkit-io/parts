@@ -6,7 +6,7 @@
 	(descr "BatteryHolder_TE_120591-1_CR2032. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -12.28 0)
+		(at 0 -10.48 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "BatteryHolder_TE_120591-1_CR2032"
-		(at 0 12.28 0)
+		(at 0 10.48 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -14.88 -11.33)
-			(xy 12.42 -11.33)
-			(xy 12.42 11.33)
-			(xy -14.88 11.33)
+			(xy -14.88 -9.525)
+			(xy 12.42 -9.525)
+			(xy 12.42 9.525)
+			(xy -14.88 9.525)
 		)
 		(stroke
 			(width 0.1)
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -14.99 -11.44)
-		(end 12.53 -11.44)
+		(start -14.99 -9.635)
+		(end 12.53 -9.635)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,7 +60,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 12.53 -11.44)
+		(start 12.53 -9.635)
 		(end 12.53 -1.16)
 		(stroke
 			(width 0.12)
@@ -70,7 +70,7 @@
 	)
 	(fp_line
 		(start 12.53 1.16)
-		(end 12.53 11.44)
+		(end 12.53 9.635)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -14.99 11.44)
-		(end 12.53 11.44)
+		(start -14.99 9.635)
+		(end 12.53 9.635)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -87,7 +87,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -14.99 -11.44)
+		(start -14.99 -9.635)
 		(end -14.99 -2.43)
 		(stroke
 			(width 0.12)
@@ -106,7 +106,7 @@
 	)
 	(fp_line
 		(start -14.99 2.43)
-		(end -14.99 11.44)
+		(end -14.99 9.635)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -135,14 +135,14 @@
 		(pts
 			(xy -15.78 -2.42)
 			(xy -15.13 -2.42)
-			(xy -15.13 -11.58)
-			(xy 12.67 -11.58)
+			(xy -15.13 -9.78)
+			(xy 12.67 -9.78)
 			(xy 12.67 -2.42)
 			(xy 13.44 -2.42)
 			(xy 13.44 2.42)
 			(xy 12.67 2.42)
-			(xy 12.67 11.58)
-			(xy -15.13 11.58)
+			(xy 12.67 9.78)
+			(xy -15.13 9.78)
 			(xy -15.13 2.42)
 			(xy -15.78 2.42)
 		)

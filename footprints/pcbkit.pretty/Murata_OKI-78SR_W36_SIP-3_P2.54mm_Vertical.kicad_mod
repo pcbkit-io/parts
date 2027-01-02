@@ -6,7 +6,7 @@
 	(descr "Murata_OKI-78SR_W36_SIP-3_P2.54mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "OKI-78SR SIP-3 Murata W36 vertical Murata OKI power module")
 	(property "Reference" "REF**"
-		(at 0 -6.37 0)
+		(at 0 -5.85 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Murata_OKI-78SR_W36_SIP-3_P2.54mm_Vertical"
-		(at 0 4.17 0)
+		(at 0 4.25 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -5.207 -5.418)
-			(xy 5.207 -5.418)
-			(xy 5.207 3.218)
-			(xy -4.207 3.218)
-			(xy -5.207 2.218)
+			(xy -5.205 -4.9)
+			(xy 5.205 -4.9)
+			(xy 5.205 3.3)
+			(xy -4.205 3.3)
+			(xy -5.205 2.3)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -1.1 0)
+		(at 0 -0.8 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -5.317 -5.528)
-		(end 5.317 -5.528)
+		(start -5.315 -5.01)
+		(end 5.315 -5.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.317 -5.528)
-		(end 5.317 3.328)
+		(start 5.315 -5.01)
+		(end 5.315 3.41)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.317 3.328)
-		(end 5.317 3.328)
+		(start -5.315 3.41)
+		(end 5.315 3.41)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.317 -5.528)
-		(end -5.317 3.328)
+		(start -5.315 -5.01)
+		(end -5.315 3.41)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.09 3.278)
-			(xy -2.33 3.608)
-			(xy -1.85 3.608)
+			(xy -2.09 3.36)
+			(xy -2.33 3.69)
+			(xy -1.85 3.69)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.46 -5.67)
-			(xy 5.46 -5.67)
-			(xy 5.46 3.47)
-			(xy -5.46 3.47)
+			(xy -5.46 -5.15)
+			(xy 5.46 -5.15)
+			(xy 5.46 3.55)
+			(xy -5.46 3.55)
 		)
 		(stroke
 			(width 0.05)

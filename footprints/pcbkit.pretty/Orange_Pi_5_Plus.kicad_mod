@@ -3,7 +3,7 @@
 	(generator "pcbkit")
 	(generator_version "1")
 	(layer "F.Cu")
-	(descr "Orange_Pi_5_Plus. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Seeed Studio, CC-BY-SA-4.0, https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/.")
+	(descr "Orange_Pi_5_Plus. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Orange Pi 5 Plus OPi 5 Plus")
 	(property "Reference" "REF**"
 		(at 0 -38.45 0)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 45.105 -37.56)
-			(xy 44.865 -37.89)
-			(xy 45.345 -37.89)
+			(xy 45.53 -16.865)
+			(xy 45.29 -17.195)
+			(xy 45.77 -17.195)
 		)
 		(stroke
 			(width 0.12)

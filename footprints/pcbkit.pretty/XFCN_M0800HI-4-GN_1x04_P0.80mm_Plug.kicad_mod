@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "XFCN_M0800HI-4-GN_1x04_P0.80mm_Plug"
-		(at 0 4.85 0)
+		(at 0 3.85 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -1.69 0)
-			(xy 1.69 0)
-			(xy 1.69 3.9)
-			(xy -1.69 3.9)
+			(xy -2 0)
+			(xy 2 0)
+			(xy 2 2.9)
+			(xy -2 2.9)
 		)
 		(stroke
 			(width 0.1)
@@ -41,18 +41,18 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 1.95 90)
+		(at 0 1.45 0)
 		(layer "F.Fab")
 		(effects
 			(font
-				(size 0.65 0.65)
-				(thickness 0.0975)
+				(size 0.666667 0.666667)
+				(thickness 0.1)
 			)
 		)
 	)
 	(fp_line
-		(start -1.8 -0.11)
-		(end 1.8 -0.11)
+		(start -2.11 -0.11)
+		(end 2.11 -0.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.8 -0.11)
-		(end 1.8 4.01)
+		(start 2.11 -0.11)
+		(end 2.11 3.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.8 4.01)
-		(end 1.8 4.01)
+		(start -2.11 3.01)
+		(end 2.11 3.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.8 -0.11)
-		(end -1.8 4.01)
+		(start -2.11 -0.11)
+		(end -2.11 3.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,10 +88,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.94 -0.25)
-			(xy 1.94 -0.25)
-			(xy 1.94 4.15)
-			(xy -1.94 4.15)
+			(xy -2.25 -0.25)
+			(xy 2.25 -0.25)
+			(xy 2.25 3.15)
+			(xy -2.25 3.15)
 		)
 		(stroke
 			(width 0.05)

@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_C_Receptacle_GCT_USB4110"
-		(at 0 4.8 0)
+		(at 0 4.63 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -5.65 -2.85)
-			(xy -4.65 -3.85)
-			(xy 5.65 -3.85)
-			(xy 5.65 3.85)
-			(xy -5.65 3.85)
+			(xy -5.65 -3.675)
+			(xy -3.7 -3.675)
+			(xy -3.2 -3.175)
+			(xy -2.7 -3.675)
+			(xy 5.65 -3.675)
+			(xy 5.65 3.675)
+			(xy -5.65 3.675)
 		)
 		(stroke
 			(width 0.1)
@@ -62,7 +64,7 @@
 	)
 	(fp_line
 		(start 5.76 2.085)
-		(end 5.76 3.96)
+		(end 5.76 3.785)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +72,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.76 3.96)
-		(end 5.76 3.96)
+		(start -5.76 3.785)
+		(end 5.76 3.785)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,7 +91,7 @@
 	)
 	(fp_line
 		(start -5.76 2.085)
-		(end -5.76 3.96)
+		(end -5.76 3.785)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -115,8 +117,8 @@
 			(xy 6.45 -4.51)
 			(xy 6.45 2.08)
 			(xy 5.9 2.08)
-			(xy 5.9 4.1)
-			(xy -5.9 4.1)
+			(xy 5.9 3.93)
+			(xy -5.9 3.93)
 			(xy -5.9 2.08)
 			(xy -6.45 2.08)
 		)

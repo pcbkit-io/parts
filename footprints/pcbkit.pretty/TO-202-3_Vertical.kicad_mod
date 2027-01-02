@@ -6,7 +6,7 @@
 	(descr "TO-202-3_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "TO-202 TO202 TO-202-3 TO202-3")
 	(property "Reference" "REF**"
-		(at 0 -3.23 0)
+		(at 0 -2.9 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "TO-202-3_Vertical"
-		(at 0 3.23 0)
+		(at 0 3.56 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -4.8 -1.275)
-			(xy -3.8 -2.275)
-			(xy 4.8 -2.275)
-			(xy 4.8 2.275)
-			(xy -4.8 2.275)
+			(xy -4.8 -0.945)
+			(xy -3.8 -1.945)
+			(xy 4.8 -1.945)
+			(xy 4.8 2.605)
+			(xy -4.8 2.605)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 0.33 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -4.91 -2.385)
-		(end 4.91 -2.385)
+		(start -4.91 -2.055)
+		(end 4.91 -2.055)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.91 -2.385)
-		(end 4.91 2.385)
+		(start 4.91 -2.055)
+		(end 4.91 2.715)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.91 2.385)
-		(end 4.91 2.385)
+		(start -4.91 2.715)
+		(end 4.91 2.715)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.91 -2.385)
-		(end -4.91 2.385)
+		(start -4.91 -2.055)
+		(end -4.91 2.715)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.09 -2.435)
-			(xy -2.33 -2.105)
-			(xy -1.85 -2.105)
+			(xy -2.09 -2.005)
+			(xy -2.33 -2.335)
+			(xy -1.85 -2.335)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.05 -2.53)
-			(xy 5.05 -2.53)
-			(xy 5.05 2.53)
-			(xy -5.05 2.53)
+			(xy -5.05 -2.2)
+			(xy 5.05 -2.2)
+			(xy 5.05 2.86)
+			(xy -5.05 2.86)
 		)
 		(stroke
 			(width 0.05)

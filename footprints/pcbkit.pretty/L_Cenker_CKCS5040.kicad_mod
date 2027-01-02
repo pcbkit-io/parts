@@ -61,6 +61,15 @@
 	)
 	(fp_line
 		(start 2.61 -2.61)
+		(end 2.61 -2.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.61 2.36)
 		(end 2.61 2.61)
 		(stroke
 			(width 0.12)
@@ -79,6 +88,15 @@
 	)
 	(fp_line
 		(start -2.61 -2.61)
+		(end -2.61 -2.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.61 2.36)
 		(end -2.61 2.61)
 		(stroke
 			(width 0.12)
@@ -102,13 +120,13 @@
 	)
 	(pad "1" smd roundrect
 		(at -1.6 0)
-		(size 1.4 4.2)
+		(size 1.8 4.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)
 	(pad "2" smd roundrect
 		(at 1.6 0)
-		(size 1.4 4.2)
+		(size 1.8 4.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)

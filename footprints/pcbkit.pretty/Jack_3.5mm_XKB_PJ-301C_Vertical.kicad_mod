@@ -130,19 +130,19 @@
 	(pad "1" thru_hole oval
 		(at 0 0)
 		(size 3.2 1.4)
-		(drill oval 2.8 0.9)
+		(drill oval 2.5 0.6)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "2" thru_hole oval
 		(at -2.55 4.4)
 		(size 1.4 3.2)
-		(drill oval 0.9 2.8)
+		(drill oval 0.6 2.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "3" thru_hole oval
 		(at 5.25 4.4)
 		(size 1.4 3.2)
-		(drill oval 0.9 2.8)
+		(drill oval 0.6 2.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Jack_3.5mm_XKB_PJ-301C_Vertical.stpZ"

@@ -61,26 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.61 -2.61)
-		(end 2.61 -2.36)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 2.61 -0.84)
-		(end 2.61 0.84)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 2.61 2.36)
-		(end 2.61 2.61)
+		(start 2.61 -0.74)
+		(end 2.61 0.74)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,26 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.61 -2.61)
-		(end -2.61 -2.36)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -2.61 -0.84)
-		(end -2.61 0.84)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -2.61 2.36)
-		(end -2.61 2.61)
+		(start -2.61 -0.74)
+		(end -2.61 0.74)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -125,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.95 -2.56)
-			(xy -2.19 -2.89)
-			(xy -1.71 -2.89)
+			(xy -2.075 -2.56)
+			(xy -2.315 -2.89)
+			(xy -1.835 -2.89)
 		)
 		(stroke
 			(width 0.12)
@@ -138,18 +102,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.95 -2.35)
-			(xy -2.75 -2.35)
+			(xy -3.45 -2.45)
+			(xy -2.75 -2.45)
 			(xy -2.75 -2.75)
 			(xy 2.75 -2.75)
-			(xy 2.75 -2.35)
-			(xy 2.95 -2.35)
-			(xy 2.95 2.35)
-			(xy 2.75 2.35)
+			(xy 2.75 -2.45)
+			(xy 3.45 -2.45)
+			(xy 3.45 2.45)
+			(xy 2.75 2.45)
 			(xy 2.75 2.75)
 			(xy -2.75 2.75)
-			(xy -2.75 2.35)
-			(xy -2.95 2.35)
+			(xy -2.75 2.45)
+			(xy -3.45 2.45)
 		)
 		(stroke
 			(width 0.05)
@@ -159,23 +123,23 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at -2.2 -1.6)
-		(size 1 1)
+		(at -2.45 -1.6)
+		(size 1.5 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at 2.2 -1.6)
-		(size 1 1)
+		(at 2.45 -1.6)
+		(size 1.5 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
-		(at -2.2 1.6)
-		(size 1 1)
+		(at -2.45 1.6)
+		(size 1.5 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at 2.2 1.6)
-		(size 1 1)
+		(at 2.45 1.6)
+		(size 1.5 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/LED_Inolux_IN-PI55TAT_5x5mm.stpZ"

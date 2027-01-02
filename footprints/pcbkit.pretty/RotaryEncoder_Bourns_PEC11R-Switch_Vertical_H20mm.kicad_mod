@@ -80,7 +80,7 @@
 	)
 	(fp_line
 		(start 6.36 -6.81)
-		(end 6.36 -1.91)
+		(end 6.36 -2.06)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.36 1.91)
+		(start 6.36 2.06)
 		(end 6.36 6.81)
 		(stroke
 			(width 0.12)
@@ -116,7 +116,7 @@
 	)
 	(fp_line
 		(start -6.36 -6.81)
-		(end -6.36 -1.91)
+		(end -6.36 -2.06)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -124,7 +124,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.36 1.91)
+		(start -6.36 2.06)
 		(end -6.36 6.81)
 		(stroke
 			(width 0.12)
@@ -191,14 +191,14 @@
 	)
 	(pad "MP" thru_hole oval
 		(at -5.7 0)
-		(size 2.5 3.3)
-		(drill oval 1.8 2.6)
+		(size 2.5 3.6)
+		(drill oval 1.8 2.9)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "MP" thru_hole oval
 		(at 5.7 0)
-		(size 2.5 3.3)
-		(drill oval 1.8 2.6)
+		(size 2.5 3.6)
+		(drill oval 1.8 2.9)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/RotaryEncoder_Bourns_PEC11R-Switch_Vertical_H20mm.stpZ"

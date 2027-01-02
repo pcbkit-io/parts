@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "SHOU_HAN_12502-4P-WT_1x04-1MP_P1.25mm_Horizontal"
-		(at 0 5.4 0)
+		(at 0 6.02 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -3.5 1.06)
-			(xy -2.5 0.06)
-			(xy 3.5 0.06)
-			(xy 3.5 4.45)
-			(xy -3.5 4.45)
+			(xy -3.5 1.8)
+			(xy -2.5 0.8)
+			(xy 3.5 0.8)
+			(xy 3.5 5.07)
+			(xy -3.5 5.07)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.255 0)
+		(at 0 2.935 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -3.61 -0.05)
-		(end -2.535 -0.05)
+		(start -3.61 0.69)
+		(end -2.535 0.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.535 -0.05)
-		(end 3.61 -0.05)
+		(start 2.535 0.69)
+		(end 3.61 0.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +70,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.61 -0.05)
+		(start 3.61 0.69)
 		(end 3.61 1.14)
 		(stroke
 			(width 0.12)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.115 4.56)
-		(end 3.115 4.56)
+		(start 3.61 4.66)
+		(end 3.61 5.18)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,26 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.61 -0.05)
+		(start -3.61 5.18)
+		(end 3.61 5.18)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.61 0.69)
 		(end -3.61 1.14)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.61 4.66)
+		(end -3.61 5.18)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +116,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.775 0)
-			(xy -3.015 -0.33)
-			(xy -2.535 -0.33)
+			(xy -2.775 0.74)
+			(xy -3.015 0.41)
+			(xy -2.535 0.41)
 		)
 		(stroke
 			(width 0.12)
@@ -115,8 +133,8 @@
 			(xy 5.73 -1.05)
 			(xy 5.73 4.65)
 			(xy 3.75 4.65)
-			(xy 3.75 4.7)
-			(xy -3.75 4.7)
+			(xy 3.75 5.32)
+			(xy -3.75 5.32)
 			(xy -3.75 4.65)
 			(xy -5.73 4.65)
 		)

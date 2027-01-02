@@ -6,7 +6,7 @@
 	(descr "BatteryHolder_Keystone_3002_1x2032. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Keystone 3002 CR2032 SMD retainer 20 mm coin cell clip")
 	(property "Reference" "REF**"
-		(at 0 -10.35 0)
+		(at 0 -10.25 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "BatteryHolder_Keystone_3002_1x2032"
-		(at 0 11.45 0)
+		(at 0 11.55 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -15.35 -9.4)
-			(xy 15.35 -9.4)
-			(xy 15.35 10.5)
-			(xy -15.35 10.5)
+			(xy -15.35 -9.3)
+			(xy 15.35 -9.3)
+			(xy 15.35 10.6)
+			(xy -15.35 10.6)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0.55 0)
+		(at 0 0.65 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -15.46 -9.51)
-		(end 15.46 -9.51)
+		(start -15.46 -9.41)
+		(end 15.46 -9.41)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,7 +60,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 15.46 -9.51)
+		(start 15.46 -9.41)
 		(end 15.46 -2.81)
 		(stroke
 			(width 0.12)
@@ -70,7 +70,7 @@
 	)
 	(fp_line
 		(start 15.46 2.81)
-		(end 15.46 10.61)
+		(end 15.46 10.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -15.46 10.61)
-		(end 15.46 10.61)
+		(start -15.46 10.71)
+		(end 15.46 10.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -87,7 +87,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -15.46 -9.51)
+		(start -15.46 -9.41)
 		(end -15.46 -2.81)
 		(stroke
 			(width 0.12)
@@ -97,7 +97,7 @@
 	)
 	(fp_line
 		(start -15.46 2.81)
-		(end -15.46 10.61)
+		(end -15.46 10.71)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -124,10 +124,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -15.6 -9.65)
-			(xy 15.6 -9.65)
-			(xy 15.6 10.75)
-			(xy -15.6 10.75)
+			(xy -15.6 -9.55)
+			(xy 15.6 -9.55)
+			(xy 15.6 10.85)
+			(xy -15.6 10.85)
 		)
 		(stroke
 			(width 0.05)

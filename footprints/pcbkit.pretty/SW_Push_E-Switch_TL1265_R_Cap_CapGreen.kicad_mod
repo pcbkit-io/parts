@@ -6,7 +6,7 @@
 	(descr "SW_Push_E-Switch_TL1265_R_Cap_CapGreen. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "TL1265 R cap")
 	(property "Reference" "REF**"
-		(at 0 -4.2 0)
+		(at 0 -4.95 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "SW_Push_E-Switch_TL1265_R_Cap_CapGreen"
-		(at 0 4.2 0)
+		(at 0 4.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,39 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -3.3 -2.25)
-			(xy -2.3 -3.25)
-			(xy 3.3 -3.25)
-			(xy 3.3 3.25)
-			(xy -3.3 3.25)
+			(xy -4 0)
+			(xy -3.9848 -0.3486)
+			(xy -3.9392 -0.6946)
+			(xy -3.5 -3.6)
+			(xy -0.3486 -3.9848)
+			(xy 0 -4)
+			(xy 0.3486 -3.9848)
+			(xy 3.5 -3.6)
+			(xy 3.9392 -0.6946)
+			(xy 3.9848 -0.3486)
+			(xy 4 0)
+			(xy 3.9848 0.3486)
+			(xy 3.9392 0.6946)
+			(xy 3.5 3.6)
+			(xy 0.3486 3.9848)
+			(xy 0 4)
+			(xy -0.3486 3.9848)
+			(xy -3.5 3.6)
+			(xy -3.9392 0.6946)
+			(xy -3.9848 0.3486)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -3.707113 -2.229901)
+			(xy -3.232379 -2.424284)
+			(xy -3.557645 -3.218668)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +80,8 @@
 		)
 	)
 	(fp_line
-		(start -1.84 -3.36)
-		(end 1.84 -3.36)
+		(start 3.596275 -3.699061)
+		(end 3.637892 -3.423754)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +89,18 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.41 -1.09)
-		(end 3.41 1.09)
+		(start 3.991639 -1.083641)
+		(end 4.04812 -0.710009)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start 4.04812 -0.710009)
+		(mid 4.110105 0)
+		(end 4.04812 0.710009)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +108,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.84 3.36)
-		(end 1.84 3.36)
+		(start 4.04812 0.710009)
+		(end 3.991639 1.083641)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +117,126 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.41 -1.09)
-		(end -3.41 1.09)
+		(start 3.637892 3.423754)
+		(end 3.596275 3.699061)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.596275 3.699061)
+		(end 0.357676 4.094509)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.357676 4.094509)
+		(end 0 4.110105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 4.110105)
+		(end -0.357676 4.094509)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.357676 4.094509)
+		(end -3.596275 3.699061)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.596275 3.699061)
+		(end -3.637892 3.423754)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.991639 1.083641)
+		(end -4.04812 0.710009)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start -4.04812 0.710009)
+		(mid -4.110105 0)
+		(end -4.04812 -0.710009)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.04812 -0.710009)
+		(end -3.991639 -1.083641)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.637892 -3.423754)
+		(end -3.596275 -3.699061)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.596275 -3.699061)
+		(end -0.357676 -4.094509)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.357676 -4.094509)
+		(end 0 -4.110105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 -4.110105)
+		(end 0.357676 -4.094509)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.357676 -4.094509)
+		(end 3.596275 -3.699061)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +245,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.4 -3.31)
-			(xy -4.64 -3.64)
-			(xy -4.16 -3.64)
+			(xy -2.55 -4.06)
+			(xy -2.79 -4.39)
+			(xy -2.31 -4.39)
 		)
 		(stroke
 			(width 0.12)
@@ -102,18 +258,38 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.15 -3.4)
-			(xy -3.55 -3.4)
-			(xy -3.55 -3.5)
-			(xy 3.55 -3.5)
-			(xy 3.55 -3.4)
+			(xy 0.369227 -4.234138)
+			(xy 3.718807 -3.82514)
+			(xy 3.783074 -3.4)
 			(xy 4.15 -3.4)
+			(xy 4.15 -0.972708)
+			(xy 4.186747 -0.729619)
+			(xy 4.234086 -0.37042)
+			(xy 4.250238 0)
+			(xy 4.234086 0.37042)
+			(xy 4.186747 0.729619)
+			(xy 4.15 0.972708)
 			(xy 4.15 3.4)
-			(xy 3.55 3.4)
-			(xy 3.55 3.5)
-			(xy -3.55 3.5)
-			(xy -3.55 3.4)
+			(xy 3.783074 3.4)
+			(xy 3.718807 3.82514)
+			(xy 0.369227 4.234138)
+			(xy 0 4.250238)
+			(xy -0.369227 4.234138)
+			(xy -3.718807 3.82514)
+			(xy -3.783074 3.4)
 			(xy -4.15 3.4)
+			(xy -4.15 0.972708)
+			(xy -4.186747 0.729619)
+			(xy -4.234086 0.37042)
+			(xy -4.250238 0)
+			(xy -4.234086 -0.37042)
+			(xy -4.186747 -0.729619)
+			(xy -4.15 -0.972708)
+			(xy -4.15 -3.4)
+			(xy -3.783074 -3.4)
+			(xy -3.718807 -3.82514)
+			(xy -0.369227 -4.234138)
+			(xy 0 -4.250238)
 		)
 		(stroke
 			(width 0.05)

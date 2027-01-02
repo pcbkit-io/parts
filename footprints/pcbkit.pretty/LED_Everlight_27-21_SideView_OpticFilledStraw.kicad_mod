@@ -6,7 +6,7 @@
 	(descr "LED_Everlight_27-21_SideView_OpticFilledStraw. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Everlight 27-21 1706 side view")
 	(property "Reference" "REF**"
-		(at 0 -1.5 0)
+		(at 0 -1.82 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "LED_Everlight_27-21_SideView_OpticFilledStraw"
-		(at 0 1.5 0)
+		(at 0 1.29 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -0.85 -0.55)
-			(xy 0.85 -0.55)
-			(xy 0.85 0.55)
-			(xy -0.85 0.55)
+			(xy -0.85 -0.867)
+			(xy 0.85 -0.867)
+			(xy 0.85 0.253)
+			(xy -0.85 0.253)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 -0.307 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -1.26 -0.66)
-		(end 0.96 -0.66)
+		(start -1.26 -0.977)
+		(end 0.96 -0.977)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.26 -0.66)
-		(end -1.26 0.66)
+		(start -1.26 -0.977)
+		(end -1.26 0.595)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.26 0.66)
-		(end 0.96 0.66)
+		(start -1.26 0.595)
+		(end 0.96 0.595)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -81,15 +81,11 @@
 		(pts
 			(xy -1.25 -0.59)
 			(xy -1.1 -0.59)
-			(xy -1.1 -0.8)
-			(xy 1.1 -0.8)
+			(xy -1.1 -1.12)
+			(xy 1.1 -1.12)
 			(xy 1.1 -0.59)
 			(xy 1.25 -0.59)
 			(xy 1.25 0.59)
-			(xy 1.1 0.59)
-			(xy 1.1 0.8)
-			(xy -1.1 0.8)
-			(xy -1.1 0.59)
 			(xy -1.25 0.59)
 		)
 		(stroke

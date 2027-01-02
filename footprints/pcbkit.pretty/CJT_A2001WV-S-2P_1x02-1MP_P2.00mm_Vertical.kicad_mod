@@ -6,7 +6,7 @@
 	(descr "CJT_A2001WV-S-2P_1x02-1MP_P2.00mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -5.7 0)
+		(at 0 -6.2 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -4 -4.75)
-			(xy 4 -4.75)
-			(xy 4 0.65)
-			(xy -3 0.65)
-			(xy -4 -0.35)
+			(xy -4 -5.25)
+			(xy 4 -5.25)
+			(xy 4 0.15)
+			(xy -0.5 0.15)
+			(xy -1 -0.35)
+			(xy -1.5 0.15)
+			(xy -4 0.15)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -2.05 0)
+		(at 0 -2.55 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -4.11 -4.86)
-		(end 4.11 -4.86)
+		(start -4.11 -5.36)
+		(end 4.11 -5.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,7 +63,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.11 -4.86)
+		(start 4.11 -5.36)
 		(end 4.11 -4.01)
 		(stroke
 			(width 0.12)
@@ -71,7 +73,7 @@
 	)
 	(fp_line
 		(start 4.11 -0.49)
-		(end 4.11 0.76)
+		(end 4.11 0.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +81,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.11 0.76)
-		(end -1.76 0.76)
+		(start -4.11 0.26)
+		(end -1.76 0.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +90,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.24 0.76)
-		(end 0.24 0.76)
+		(start -0.24 0.26)
+		(end 0.24 0.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +99,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.76 0.76)
-		(end 4.11 0.76)
+		(start 1.76 0.26)
+		(end 4.11 0.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,7 +108,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.11 -4.86)
+		(start -4.11 -5.36)
 		(end -4.11 -4.01)
 		(stroke
 			(width 0.12)
@@ -116,7 +118,7 @@
 	)
 	(fp_line
 		(start -4.11 -0.49)
-		(end -4.11 0.76)
+		(end -4.11 0.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -125,9 +127,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2 0.71)
-			(xy -2.24 1.04)
-			(xy -1.76 1.04)
+			(xy -2 0.21)
+			(xy -2.24 0.54)
+			(xy -1.76 0.54)
 		)
 		(stroke
 			(width 0.12)
@@ -140,8 +142,8 @@
 		(pts
 			(xy -4.45 -4)
 			(xy -4.25 -4)
-			(xy -4.25 -5)
-			(xy 4.25 -5)
+			(xy -4.25 -5.5)
+			(xy 4.25 -5.5)
 			(xy 4.25 -4)
 			(xy 4.45 -4)
 			(xy 4.45 3)

@@ -6,7 +6,7 @@
 	(descr "RJ45_Ckmtw_R-RJ45R08P-A004_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "R-RJ45R08P-A004 RJ45 8P8C jack RJ45 unshielded")
 	(property "Reference" "REF**"
-		(at 0 -10.47 0)
+		(at 0 -10.85 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "RJ45_Ckmtw_R-RJ45R08P-A004_Horizontal"
-		(at 0 6.53 0)
+		(at 0 6.15 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -7.95 -9.52)
-			(xy 6.95 -9.52)
-			(xy 7.95 -8.52)
-			(xy 7.95 5.58)
-			(xy -7.95 5.58)
+			(xy -7.95 -9.9)
+			(xy 6.95 -9.9)
+			(xy 7.95 -8.9)
+			(xy 7.95 5.2)
+			(xy -7.95 5.2)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -1.97 0)
+		(at 0 -2.35 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -8.06 -9.63)
-		(end 8.06 -9.63)
+		(start -8.06 -10.01)
+		(end 8.06 -10.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,7 +61,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.06 -9.63)
+		(start 8.06 -10.01)
 		(end 8.06 -1.885)
 		(stroke
 			(width 0.12)
@@ -71,7 +71,7 @@
 	)
 	(fp_line
 		(start 8.06 1.885)
-		(end 8.06 5.69)
+		(end 8.06 5.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.06 5.69)
-		(end 8.06 5.69)
+		(start -8.06 5.31)
+		(end 8.06 5.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -8.06 -9.63)
+		(start -8.06 -10.01)
 		(end -8.06 -1.885)
 		(stroke
 			(width 0.12)
@@ -98,7 +98,7 @@
 	)
 	(fp_line
 		(start -8.06 1.885)
-		(end -8.06 5.69)
+		(end -8.06 5.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 3.19 -9.58)
-			(xy 2.95 -9.91)
-			(xy 3.43 -9.91)
+			(xy 8.01 -2.54)
+			(xy 8.34 -2.78)
+			(xy 8.34 -2.3)
 		)
 		(stroke
 			(width 0.12)
@@ -122,14 +122,14 @@
 		(pts
 			(xy -8.23 -5.33)
 			(xy -8.2 -5.33)
-			(xy -8.2 -9.77)
-			(xy 8.2 -9.77)
+			(xy -8.2 -10.15)
+			(xy 8.2 -10.15)
 			(xy 8.2 -5.33)
 			(xy 8.23 -5.33)
 			(xy 8.23 1.88)
 			(xy 8.2 1.88)
-			(xy 8.2 5.83)
-			(xy -8.2 5.83)
+			(xy 8.2 5.45)
+			(xy -8.2 5.45)
 			(xy -8.2 1.88)
 			(xy -8.23 1.88)
 		)

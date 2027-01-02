@@ -6,7 +6,7 @@
 	(descr "LED_Everlight_48-213_RA_SideView. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Everlight 48-213 RA 1.8 mm side-view LED")
 	(property "Reference" "REF**"
-		(at 0 -1.8 0)
+		(at 0 -1.7 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -0.9 -0.85)
-			(xy 0.9 -0.85)
-			(xy 0.9 0.15)
-			(xy -0.9 0.15)
+			(xy -0.9 -0.75)
+			(xy 0.9 -0.75)
+			(xy 0.9 0.25)
+			(xy -0.9 0.25)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -0.35 0)
+		(at 0 -0.25 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -1.385 -0.96)
-		(end 1.01 -0.96)
+		(start -1.385 -0.86)
+		(end 1.01 -0.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,7 +60,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.385 -0.96)
+		(start -1.385 -0.86)
 		(end -1.385 0.62)
 		(stroke
 			(width 0.12)
@@ -81,8 +81,8 @@
 		(pts
 			(xy -1.38 -0.61)
 			(xy -1.15 -0.61)
-			(xy -1.15 -1.1)
-			(xy 1.15 -1.1)
+			(xy -1.15 -1)
+			(xy 1.15 -1)
 			(xy 1.15 -0.61)
 			(xy 1.38 -0.61)
 			(xy 1.38 0.61)

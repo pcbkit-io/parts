@@ -80,7 +80,7 @@
 	)
 	(fp_line
 		(start 8.46 -14.16)
-		(end 8.46 -9.56)
+		(end 8.46 -9.66)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 8.46 -5.44)
+		(start 8.46 -5.34)
 		(end 8.46 -0.84)
 		(stroke
 			(width 0.12)
@@ -116,7 +116,7 @@
 	)
 	(fp_line
 		(start -3.46 -14.16)
-		(end -3.46 -9.56)
+		(end -3.46 -9.66)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -124,7 +124,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.46 -5.44)
+		(start -3.46 -5.34)
 		(end -3.46 -0.84)
 		(stroke
 			(width 0.12)
@@ -191,14 +191,14 @@
 	)
 	(pad "MP" thru_hole oval
 		(at -2.15 -7.5)
-		(size 2.8 3.6)
-		(drill oval 1.8 2.6)
+		(size 2.8 3.8)
+		(drill oval 1.8 2.8)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "MP" thru_hole oval
 		(at 7.15 -7.5)
-		(size 2.8 3.6)
-		(drill oval 1.8 2.6)
+		(size 2.8 3.8)
+		(drill oval 1.8 2.8)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Potentiometer_Bourns_PRS11R-4xxF-S_Horizontal_L25.stpZ"

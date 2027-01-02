@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Omron_XF2M-4015-1A_1x40-1MP_P0.50mm_Horizontal"
-		(at 0 6.31 0)
+		(at 0 5.8 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -11.75 1.46)
-			(xy -10.75 0.46)
-			(xy 11.75 0.46)
-			(xy 11.75 5.36)
-			(xy -11.75 5.36)
+			(xy -11.75 0.95)
+			(xy -10.75 -0.05)
+			(xy 11.75 -0.05)
+			(xy 11.75 4.85)
+			(xy -11.75 4.85)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.91 0)
+		(at 0 2.4 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -11.86 0.35)
-		(end -10.135 0.35)
+		(start -11.86 -0.16)
+		(end -10.135 -0.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 10.135 0.35)
-		(end 11.86 0.35)
+		(start 10.135 -0.16)
+		(end 11.86 -0.16)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +70,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.86 0.35)
+		(start 11.86 -0.16)
 		(end 11.86 2.89)
 		(stroke
 			(width 0.12)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.86 4.91)
-		(end 11.86 5.47)
+		(start -11.86 4.96)
+		(end 11.86 4.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,26 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.86 5.47)
-		(end 11.86 5.47)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -11.86 0.35)
+		(start -11.86 -0.16)
 		(end -11.86 2.89)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -11.86 4.91)
-		(end -11.86 5.47)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -116,9 +98,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -10.375 0.4)
-			(xy -10.615 0.07)
-			(xy -10.135 0.07)
+			(xy -10.375 -0.11)
+			(xy -10.615 -0.44)
+			(xy -10.135 -0.44)
 		)
 		(stroke
 			(width 0.12)
@@ -133,8 +115,8 @@
 			(xy 12.5 -0.8)
 			(xy 12.5 4.9)
 			(xy 12 4.9)
-			(xy 12 5.61)
-			(xy -12 5.61)
+			(xy 12 5.1)
+			(xy -12 5.1)
 			(xy -12 4.9)
 			(xy -12.5 4.9)
 		)

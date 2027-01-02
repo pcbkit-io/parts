@@ -6,7 +6,7 @@
 	(descr "RV_Littelfuse_TMOV14RP275E_Staggered_P7.50mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "TMOV14RP275E TMOV 14 mm staggered 7.5 mm red thermally protected MOV")
 	(property "Reference" "REF**"
-		(at 0 -3.03 0)
+		(at 0 -2.32 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "RV_Littelfuse_TMOV14RP275E_Staggered_P7.50mm"
-		(at 0 6.28 0)
+		(at 0 5.96 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,55 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -3.9 -2.075)
-			(xy 11.4 -2.075)
-			(xy 11.4 5.325)
-			(xy -3.9 5.325)
+			(xy -3.8875 1.62)
+			(xy -3.83582 0.77485)
+			(xy -3.68117 0.38846)
+			(xy -3.42443 0.09292)
+			(xy -3.06712 -0.14903)
+			(xy -2.61107 -0.35127)
+			(xy -0.524276 -1.265715)
+			(xy -0.440372 -1.297294)
+			(xy -0.354582 -1.323318)
+			(xy -0.267274 -1.343676)
+			(xy -0.178821 -1.358279)
+			(xy -0.089602 -1.367067)
+			(xy 0 -1.37)
+			(xy 0.089602 -1.367067)
+			(xy 7.32597 -0.85964)
+			(xy 8.16711 -0.773)
+			(xy 8.91018 -0.66037)
+			(xy 9.55824 -0.52051)
+			(xy 10.11107 -0.35127)
+			(xy 10.56712 -0.14903)
+			(xy 10.92443 0.09292)
+			(xy 11.18117 0.38846)
+			(xy 11.33582 0.77485)
+			(xy 11.3875 1.62)
+			(xy 11.33582 2.46515)
+			(xy 11.18117 2.85154)
+			(xy 10.23221 4.16555)
+			(xy 10.08254 4.34927)
+			(xy 9.87423 4.49967)
+			(xy 9.60837 4.62538)
+			(xy 9.28608 4.73059)
+			(xy 8.90827 4.81753)
+			(xy 8.47508 4.88754)
+			(xy 7.98472 4.9414)
+			(xy 7.43063 4.97959)
+			(xy 6.79127 5.00241)
+			(xy 5.9 5.01)
+			(xy 5.00873 5.00241)
+			(xy 4.36937 4.97959)
+			(xy 3.81528 4.9414)
+			(xy 3.32492 4.88754)
+			(xy 2.89173 4.81753)
+			(xy -1.41018 3.90037)
+			(xy -2.05824 3.76051)
+			(xy -2.61107 3.59127)
+			(xy -3.06712 3.38903)
+			(xy -3.42443 3.14708)
+			(xy -3.68117 2.85154)
+			(xy -3.83582 2.46515)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +86,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 3.75 1.625 0)
+		(at 3.75 1.82 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +96,8 @@
 		)
 	)
 	(fp_line
-		(start -4.01 -2.185)
-		(end 11.51 -2.185)
+		(start 11.276392 0.330342)
+		(end 11.444533 0.750438)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +105,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.51 -2.185)
-		(end 11.51 5.435)
+		(start 11.444533 0.750438)
+		(end 11.497705 1.62)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +114,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.01 5.435)
-		(end 11.51 5.435)
+		(start 11.497705 1.62)
+		(end 11.444533 2.489562)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +123,317 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.01 -2.185)
-		(end -4.01 5.435)
+		(start 11.444533 2.489562)
+		(end 11.278267 2.904974)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 11.278267 2.904974)
+		(end 10.319513 4.232546)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.319513 4.232546)
+		(end 10.158674 4.429976)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.158674 4.429976)
+		(end 9.930408 4.594784)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.930408 4.594784)
+		(end 9.649111 4.727793)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.649111 4.727793)
+		(end 9.315541 4.836685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start 9.315541 4.836685)
+		(mid 8.489869 4.996577)
+		(end 7.436375 5.089455)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start 7.436375 5.089455)
+		(mid 5.9 5.120004)
+		(end 4.363625 5.089455)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.363625 5.089455)
+		(end 3.805489 5.050986)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.805489 5.050986)
+		(end 3.310131 4.996577)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.310131 4.996577)
+		(end 2.871474 4.925684)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.871474 4.925684)
+		(end -1.433251 4.007924)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.433251 4.007924)
+		(end -2.085992 3.867053)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.085992 3.867053)
+		(end -2.649605 3.694512)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.649605 3.694512)
+		(end -3.120677 3.485611)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.120677 3.485611)
+		(end -3.498029 3.230089)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.498029 3.230089)
+		(end -3.776392 2.909658)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.776392 2.909658)
+		(end -3.944533 2.489562)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.944533 2.489562)
+		(end -3.997705 1.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.997705 1.62)
+		(end -3.944533 0.750438)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.944533 0.750438)
+		(end -3.776392 0.330342)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.776392 0.330342)
+		(end -3.498029 0.009911)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.498029 0.009911)
+		(end -3.120677 -0.245611)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.120677 -0.245611)
+		(end -2.655441 -0.451924)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.655441 -0.451924)
+		(end -1.474314 -0.969501)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start -0.241524 -1.460221)
+		(mid -0.063686 -1.478672)
+		(end 0.095251 -1.476941)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.095251 -1.476941)
+		(end 0.334597 -1.460158)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.471488 -1.380437)
+		(end 7.335455 -0.969245)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.335455 -0.969245)
+		(end 8.180996 -0.882152)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 8.180996 -0.882152)
+		(end 8.930044 -0.768616)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 8.930044 -0.768616)
+		(end 9.585992 -0.627053)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.585992 -0.627053)
+		(end 10.149605 -0.454512)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.149605 -0.454512)
+		(end 10.620677 -0.245611)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.620677 -0.245611)
+		(end 10.998029 0.009911)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.998029 0.009911)
+		(end 11.276392 0.330342)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,10 +442,58 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.15 -2.33)
-			(xy 11.65 -2.33)
-			(xy 11.65 5.58)
-			(xy -4.15 5.58)
+			(xy 0.10244 -1.616781)
+			(xy 7.347527 -1.108742)
+			(xy 8.198668 -1.021072)
+			(xy 8.955326 -0.906383)
+			(xy 9.621313 -0.762654)
+			(xy 10.198651 -0.585911)
+			(xy 10.688839 -0.368532)
+			(xy 11.0917 -0.095738)
+			(xy 11.397584 0.256374)
+			(xy 11.582894 0.719367)
+			(xy 11.637967 1.62)
+			(xy 11.582894 2.520633)
+			(xy 11.401845 2.972982)
+			(xy 10.430626 4.317813)
+			(xy 10.255572 4.532692)
+			(xy 10.001908 4.715837)
+			(xy 9.700962 4.858137)
+			(xy 9.353036 4.971716)
+			(xy 8.956297 5.063012)
+			(xy 8.508692 5.135352)
+			(xy 8.006972 5.190459)
+			(xy 7.443687 5.229283)
+			(xy 6.796794 5.252372)
+			(xy 5.9 5.260009)
+			(xy 5.003206 5.252372)
+			(xy 4.356313 5.229283)
+			(xy 3.793028 5.190459)
+			(xy 3.291308 5.135352)
+			(xy 2.845694 5.063334)
+			(xy -1.462614 4.14481)
+			(xy -2.121313 4.002654)
+			(xy -2.698651 3.825911)
+			(xy -3.188839 3.608532)
+			(xy -3.5917 3.335738)
+			(xy -3.897584 2.983626)
+			(xy -4.082894 2.520633)
+			(xy -4.137967 1.62)
+			(xy -4.082894 0.719367)
+			(xy -3.897584 0.256374)
+			(xy -3.5917 -0.095738)
+			(xy -3.188839 -0.368532)
+			(xy -2.711914 -0.580029)
+			(xy -1.45 -1.133006)
+			(xy -1.45 -1.45)
+			(xy -0.726611 -1.45)
+			(xy -0.618543 -1.497356)
+			(xy -0.520774 -1.534153)
+			(xy -0.419322 -1.564929)
+			(xy -0.316073 -1.589004)
+			(xy -0.21147 -1.606273)
+			(xy -0.105962 -1.616665)
+			(xy 0 -1.620134)
 		)
 		(stroke
 			(width 0.05)

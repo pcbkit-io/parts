@@ -51,7 +51,7 @@
 		)
 	)
 	(fp_line
-		(start -4 -0.51)
+		(start -4.06 -0.51)
 		(end -3.46 -0.51)
 		(stroke
 			(width 0.12)
@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start 3.46 -0.51)
-		(end 4 -0.51)
+		(end 4.06 -0.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -115,14 +115,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -6.25 -0.85)
-			(xy 6.25 -0.85)
-			(xy 6.25 4.6)
+			(xy -6.35 -0.85)
+			(xy 6.35 -0.85)
+			(xy 6.35 4.6)
 			(xy 4.72 4.6)
 			(xy 4.72 6.65)
 			(xy -4.72 6.65)
 			(xy -4.72 4.6)
-			(xy -6.25 4.6)
+			(xy -6.35 4.6)
 		)
 		(stroke
 			(width 0.05)
@@ -162,23 +162,23 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "SH" smd rect
-		(at -5.13 0)
-		(size 1.74 1)
+		(at -5.21 0)
+		(size 1.78 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "SH" smd rect
-		(at 5.13 0)
-		(size 1.74 1)
+		(at 5.21 0)
+		(size 1.78 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "SH" smd rect
-		(at -5.13 3.6)
-		(size 1.74 1.5)
+		(at -5.21 3.6)
+		(size 1.78 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "SH" smd rect
-		(at 5.13 3.6)
-		(size 1.74 1.5)
+		(at 5.21 3.6)
+		(size 1.78 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/USB_C_TYPE-C 6P QT073.stpZ"

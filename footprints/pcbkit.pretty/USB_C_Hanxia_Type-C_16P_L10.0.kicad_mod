@@ -6,7 +6,7 @@
 	(descr "USB_C_Hanxia_Type-C_16P_L10.0. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -5.37 0)
+		(at 0 -5.22 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_C_Hanxia_Type-C_16P_L10.0"
-		(at 0 6.53 0)
+		(at 0 7.27 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -4.47 -3.42)
-			(xy -3.47 -4.42)
-			(xy 4.47 -4.42)
-			(xy 4.47 5.58)
-			(xy -4.47 5.58)
+			(xy -4.47 -3.68)
+			(xy -3.7 -3.68)
+			(xy -3.2 -3.18)
+			(xy -2.7 -3.68)
+			(xy 4.47 -3.68)
+			(xy 4.47 6.32)
+			(xy -4.47 6.32)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0.58 90)
+		(at 0 1.32 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -50,15 +52,6 @@
 				(thickness 0.15)
 			)
 		)
-	)
-	(fp_line
-		(start -4.58 -4.53)
-		(end 4.58 -4.53)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
 	)
 	(fp_line
 		(start 4.58 -1.82)
@@ -71,7 +64,7 @@
 	)
 	(fp_line
 		(start 4.58 2.21)
-		(end 4.58 5.69)
+		(end 4.58 6.43)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +72,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.58 5.69)
-		(end 4.58 5.69)
+		(start -4.58 6.43)
+		(end 4.58 6.43)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,7 +91,7 @@
 	)
 	(fp_line
 		(start -4.58 2.21)
-		(end -4.58 5.69)
+		(end -4.58 6.43)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +100,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4 -4.48)
-			(xy -4.24 -4.81)
-			(xy -3.76 -4.81)
+			(xy -3.2 -4.53)
+			(xy -3.44 -4.86)
+			(xy -2.96 -4.86)
 		)
 		(stroke
 			(width 0.12)
@@ -121,15 +114,11 @@
 	(fp_poly
 		(pts
 			(xy -5.07 -4.52)
-			(xy -4.72 -4.52)
-			(xy -4.72 -4.67)
-			(xy 4.72 -4.67)
-			(xy 4.72 -4.52)
 			(xy 5.07 -4.52)
 			(xy 5.07 2.2)
 			(xy 4.72 2.2)
-			(xy 4.72 5.83)
-			(xy -4.72 5.83)
+			(xy 4.72 6.57)
+			(xy -4.72 6.57)
 			(xy -4.72 2.2)
 			(xy -5.07 2.2)
 		)

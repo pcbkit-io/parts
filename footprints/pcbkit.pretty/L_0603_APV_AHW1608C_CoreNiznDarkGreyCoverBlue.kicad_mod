@@ -4,9 +4,9 @@
 	(generator_version "1")
 	(layer "F.Cu")
 	(descr "L_0603_APV_AHW1608C_CoreNiznDarkGreyCoverBlue. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
-	(tags "0603 1608 metric AHW1608C")
+	(tags "AHW1608FE")
 	(property "Reference" "REF**"
-		(at 0 -1.51 0)
+		(at 0 -1.58 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "L_0603_APV_AHW1608C_CoreNiznDarkGreyCoverBlue"
-		(at 0 1.51 0)
+		(at 0 1.58 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -0.9 -0.56)
-			(xy 0.9 -0.56)
-			(xy 0.9 0.56)
-			(xy -0.9 0.56)
+			(xy -0.9 -0.625)
+			(xy 0.9 -0.625)
+			(xy 0.9 0.625)
+			(xy -0.9 0.625)
 		)
 		(stroke
 			(width 0.1)
@@ -54,14 +54,14 @@
 		(pts
 			(xy -1.21 -0.76)
 			(xy -1.15 -0.76)
-			(xy -1.15 -0.81)
-			(xy 1.15 -0.81)
+			(xy -1.15 -0.88)
+			(xy 1.15 -0.88)
 			(xy 1.15 -0.76)
 			(xy 1.21 -0.76)
 			(xy 1.21 0.76)
 			(xy 1.15 0.76)
-			(xy 1.15 0.81)
-			(xy -1.15 0.81)
+			(xy 1.15 0.88)
+			(xy -1.15 0.88)
 			(xy -1.15 0.76)
 			(xy -1.21 0.76)
 		)

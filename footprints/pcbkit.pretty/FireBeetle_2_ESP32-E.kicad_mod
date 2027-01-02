@@ -28,11 +28,13 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -12.7 -29)
-			(xy -11.7 -30)
+			(xy -12.7 -30)
 			(xy 12.7 -30)
 			(xy 12.7 30)
 			(xy -12.7 30)
+			(xy -12.7 -17.88)
+			(xy -12.2 -18.38)
+			(xy -12.7 -18.88)
 		)
 		(stroke
 			(width 0.1)
@@ -377,9 +379,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -11.2875 -30.06)
-			(xy -11.5275 -30.39)
-			(xy -11.0475 -30.39)
+			(xy -13.79 -19.415)
+			(xy -14.03 -19.745)
+			(xy -13.55 -19.745)
 		)
 		(stroke
 			(width 0.12)
@@ -390,12 +392,12 @@
 	)
 	(fp_poly
 		(pts
-			(xy -13.54 -29.97)
-			(xy -12.95 -29.97)
+			(xy -13.54 -29.9)
+			(xy -12.95 -29.9)
 			(xy -12.95 -30.25)
 			(xy 12.95 -30.25)
-			(xy 12.95 -29.97)
-			(xy 13.54 -29.97)
+			(xy 12.95 -29.9)
+			(xy 13.54 -29.9)
 			(xy 13.54 29.55)
 			(xy 12.95 29.55)
 			(xy 12.95 30.25)
@@ -615,46 +617,46 @@
 		(roundrect_rratio 0.15)
 	)
 	(pad "35" smd roundrect
-		(at 1.99 -27.77)
+		(at 1.49 -27.7)
 		(size 1.6 3.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
 	)
 	(pad "36" smd roundrect
-		(at -1.69 -27.77)
+		(at -1.55 -27.65)
 		(size 1.6 3.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
 	)
 	(pad "37" smd roundrect
-		(at 2.62 23.83)
+		(at 2.43 23)
 		(size 4 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
 	)
 	(pad "38" smd roundrect
-		(at -2.34 23.83)
+		(at -2.57 23)
 		(size 4 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
 	)
 	(pad "39" smd circle
-		(at 9.63 -23.31)
+		(at 9 -23.2)
 		(size 1.4 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "40" smd circle
-		(at -9.68 -23.31)
+		(at -9.14 -23.1)
 		(size 1.4 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "41" smd circle
-		(at -0.77 -2.78)
+		(at -1.07 -2.79)
 		(size 1.4 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "42" smd circle
-		(at 1.18 -2.78)
+		(at 0.95 -2.79)
 		(size 1.4 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

@@ -6,7 +6,7 @@
 	(descr "USB_A_SHOUHAN_AF-SS-JB17.6_Stacked_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "AF SS-JB17.6")
 	(property "Reference" "REF**"
-		(at 0 -0.95 0)
+		(at 0 -1.33 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_A_SHOUHAN_AF-SS-JB17.6_Stacked_Horizontal"
-		(at 0 18.45 0)
+		(at 0 18.4 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -7.63 0)
-			(xy 7.63 0)
-			(xy 7.63 17.5)
-			(xy -7.63 17.5)
+			(xy -7.43 -0.38)
+			(xy 7.43 -0.38)
+			(xy 7.43 17.12)
+			(xy -7.43 17.12)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 8.75 90)
+		(at 0 8.37 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -7.74 -0.11)
-		(end 7.74 -0.11)
+		(start -7.54 -0.49)
+		(end 7.54 -0.49)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.74 -0.11)
-		(end 7.74 8.29)
+		(start 7.54 -0.49)
+		(end 7.54 8.29)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.74 11.91)
-		(end 7.74 14.09)
+		(start 7.54 11.91)
+		(end 7.54 14.09)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.76 17.61)
-		(end 4.76 17.61)
+		(start -4.76 17.23)
+		(end 4.76 17.23)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -87,8 +87,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.74 -0.11)
-		(end -7.74 8.29)
+		(start -7.54 -0.49)
+		(end -7.54 8.29)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -96,8 +96,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.74 11.91)
-		(end -7.74 14.09)
+		(start -7.54 11.91)
+		(end -7.54 14.09)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,16 +107,12 @@
 	(fp_poly
 		(pts
 			(xy -8.37 8.3)
-			(xy -7.88 8.3)
-			(xy -7.88 -0.25)
-			(xy 7.88 -0.25)
-			(xy 7.88 8.3)
+			(xy -7.68 8.3)
+			(xy -7.68 -0.63)
+			(xy 7.68 -0.63)
+			(xy 7.68 8.3)
 			(xy 8.37 8.3)
 			(xy 8.37 17.7)
-			(xy 7.88 17.7)
-			(xy 7.88 17.75)
-			(xy -7.88 17.75)
-			(xy -7.88 17.7)
 			(xy -8.37 17.7)
 		)
 		(stroke
@@ -127,49 +123,49 @@
 		(layer "F.CrtYd")
 	)
 	(pad "UP1" thru_hole circle
-		(at 3.5 15.37)
+		(at 3.5 15.55)
 		(size 1.62 1.62)
 		(drill 0.95)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "UP2" thru_hole circle
-		(at 1 15.37)
+		(at 1 15.55)
 		(size 1.62 1.62)
 		(drill 0.95)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "UP3" thru_hole circle
-		(at -1 15.37)
+		(at -1 15.55)
 		(size 1.62 1.62)
 		(drill 0.95)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "UP4" thru_hole circle
-		(at -3.5 15.37)
+		(at -3.5 15.55)
 		(size 1.62 1.62)
 		(drill 0.95)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "LO1" thru_hole circle
-		(at 3.5 12.75)
+		(at 3.5 12.93)
 		(size 1.62 1.62)
 		(drill 0.95)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "LO2" thru_hole circle
-		(at 1 12.75)
+		(at 1 12.93)
 		(size 1.62 1.62)
 		(drill 0.95)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "LO3" thru_hole circle
-		(at -1 12.75)
+		(at -1 12.93)
 		(size 1.62 1.62)
 		(drill 0.95)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "LO4" thru_hole circle
-		(at -3.5 12.75)
+		(at -3.5 12.93)
 		(size 1.62 1.62)
 		(drill 0.95)
 		(layers "*.Cu" "*.Mask")

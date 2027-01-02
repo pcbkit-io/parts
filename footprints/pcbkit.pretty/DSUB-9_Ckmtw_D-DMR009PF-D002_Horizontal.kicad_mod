@@ -6,7 +6,7 @@
 	(descr "DSUB-9_Ckmtw_D-DMR009PF-D002_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "D-DMR009PF-D002")
 	(property "Reference" "REF**"
-		(at 0 -3.35 0)
+		(at 0 -3.83 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "DSUB-9_Ckmtw_D-DMR009PF-D002_Horizontal"
-		(at 0 16.95 0)
+		(at 0 16.47 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -15.405 -2.4)
-			(xy 14.405 -2.4)
-			(xy 15.405 -1.4)
-			(xy 15.405 16)
-			(xy -15.405 16)
+			(xy -15.405 -2.88)
+			(xy 14.405 -2.88)
+			(xy 15.405 -1.88)
+			(xy 15.405 15.52)
+			(xy -15.405 15.52)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 6.8 0)
+		(at 0 6.32 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -15.515 -2.51)
-		(end -6.695 -2.51)
+		(start -15.515 -2.99)
+		(end 15.515 -2.99)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.385 -2.51)
-		(end -3.925 -2.51)
+		(start 15.515 -2.99)
+		(end 15.515 15.63)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.615 -2.51)
-		(end -1.155 -2.51)
+		(start -15.515 15.63)
+		(end 15.515 15.63)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,53 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.155 -2.51)
-		(end 1.615 -2.51)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 3.925 -2.51)
-		(end 4.385 -2.51)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 6.695 -2.51)
-		(end 15.515 -2.51)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 15.515 -2.51)
-		(end 15.515 16.11)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -15.515 16.11)
-		(end 15.515 16.11)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -15.515 -2.51)
-		(end -15.515 16.11)
+		(start -15.515 -2.99)
+		(end -15.515 15.63)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -134,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 6.935 -2.46)
-			(xy 6.695 -2.79)
-			(xy 7.175 -2.79)
+			(xy 5.0925 -2.94)
+			(xy 4.8525 -3.27)
+			(xy 5.3325 -3.27)
 		)
 		(stroke
 			(width 0.12)
@@ -147,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -15.66 -2.65)
-			(xy 15.66 -2.65)
-			(xy 15.66 16.25)
-			(xy -15.66 16.25)
+			(xy -15.66 -3.13)
+			(xy 15.66 -3.13)
+			(xy 15.66 15.77)
+			(xy -15.66 15.77)
 		)
 		(stroke
 			(width 0.05)

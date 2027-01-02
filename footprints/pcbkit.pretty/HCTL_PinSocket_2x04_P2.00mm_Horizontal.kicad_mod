@@ -6,7 +6,7 @@
 	(descr "HCTL_PinSocket_2x04_P2.00mm_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "PM200-2-04-W-4.3 2x4 right-angle pin socket 2 mm")
 	(property "Reference" "REF**"
-		(at 0 -4.95 0)
+		(at 0 -5.15 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "HCTL_PinSocket_2x04_P2.00mm_Horizontal"
-		(at 0 4.95 0)
+		(at 0 5.15 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -9 -4)
-			(xy 1 -4)
-			(xy 2 -3)
-			(xy 2 4)
-			(xy -9 4)
+			(xy -9 -4.2)
+			(xy 0.25 -4.2)
+			(xy 1.25 -3.2)
+			(xy 1.25 4.2)
+			(xy -9 4.2)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at -3.5 0 0)
+		(at -3.875 0 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -9.11 -4.11)
-		(end 2.11 -4.11)
+		(start -9.11 -4.31)
+		(end 1.36 -4.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.11 -4.11)
-		(end 2.11 4.11)
+		(start 1.36 -4.31)
+		(end 1.36 -3.935)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.11 4.11)
-		(end 2.11 4.11)
+		(start 1.36 3.935)
+		(end 1.36 4.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,17 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.11 -4.11)
-		(end -9.11 4.11)
+		(start -9.11 4.31)
+		(end 1.36 4.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 -4.31)
+		(end -9.11 4.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +98,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.6625 -4.06)
-			(xy 0.4225 -4.39)
-			(xy 0.9025 -4.39)
+			(xy 0.6625 -4.26)
+			(xy 0.4225 -4.59)
+			(xy 0.9025 -4.59)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +111,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -9.25 -4.25)
-			(xy 2.25 -4.25)
-			(xy 2.25 4.25)
-			(xy -9.25 4.25)
+			(xy -9.25 -4.45)
+			(xy 1.5 -4.45)
+			(xy 1.5 -3.93)
+			(xy 1.93 -3.93)
+			(xy 1.93 3.93)
+			(xy 1.5 3.93)
+			(xy 1.5 4.45)
+			(xy -9.25 4.45)
 		)
 		(stroke
 			(width 0.05)

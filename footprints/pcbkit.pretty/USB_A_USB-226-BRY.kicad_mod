@@ -6,7 +6,7 @@
 	(descr "USB_A_USB-226-BRY. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -2.63 0)
+		(at 0 -2.43 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_A_USB-226-BRY"
-		(at 0 19.25 0)
+		(at 0 19.45 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -3.55 -0.2)
-			(xy -2.55 -1.2)
-			(xy 3.55 -1.2)
-			(xy 3.55 18.3)
-			(xy -3.55 18.3)
+			(xy -3.55 0)
+			(xy -2.55 -1)
+			(xy 3.55 -1)
+			(xy 3.55 18.5)
+			(xy -3.55 18.5)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 8.55 90)
+		(at 0 8.75 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.565 -1.31)
-		(end 1.565 -1.31)
+		(start -1.565 -1.11)
+		(end 1.565 -1.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.66 0.735)
-		(end 3.66 5.065)
+		(start 3.66 0.935)
+		(end 3.66 5.265)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 3.66 7.735)
-		(end 3.66 18.41)
+		(start 3.66 7.935)
+		(end 3.66 18.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.66 18.41)
-		(end 3.66 18.41)
+		(start -3.66 18.61)
+		(end 3.66 18.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.66 0.735)
-		(end -3.66 5.065)
+		(start -3.66 0.935)
+		(end -3.66 5.265)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +97,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.66 7.735)
-		(end -3.66 18.41)
+		(start -3.66 7.935)
+		(end -3.66 18.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +107,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.4125 -1.26)
-			(xy -0.6525 -1.59)
-			(xy -0.1725 -1.59)
+			(xy -1.085 6)
+			(xy -1.415 5.76)
+			(xy -1.415 6.24)
 		)
 		(stroke
 			(width 0.12)
@@ -120,14 +120,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.23 -1.93)
-			(xy 4.23 -1.93)
-			(xy 4.23 7.73)
-			(xy 3.8 7.73)
-			(xy 3.8 18.55)
-			(xy -3.8 18.55)
-			(xy -3.8 7.73)
-			(xy -4.23 7.73)
+			(xy -4.23 -1.73)
+			(xy 4.23 -1.73)
+			(xy 4.23 7.93)
+			(xy 3.8 7.93)
+			(xy 3.8 18.75)
+			(xy -3.8 18.75)
+			(xy -3.8 7.93)
+			(xy -4.23 7.93)
 		)
 		(stroke
 			(width 0.05)
@@ -161,25 +161,25 @@
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "SH" thru_hole circle
-		(at -2.9 -0.6)
+		(at -2.9 -0.4)
 		(size 2.15 2.15)
 		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "SH" thru_hole circle
-		(at -2.9 6.4)
+		(at -2.9 6.6)
 		(size 2.15 2.15)
 		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "SH" thru_hole circle
-		(at 2.9 -0.6)
+		(at 2.9 -0.4)
 		(size 2.15 2.15)
 		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "SH" thru_hole circle
-		(at 2.9 6.4)
+		(at 2.9 6.6)
 		(size 2.15 2.15)
 		(drill 1.4)
 		(layers "*.Cu" "*.Mask")

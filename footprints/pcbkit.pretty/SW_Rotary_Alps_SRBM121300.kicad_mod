@@ -28,10 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -5.25 -5)
-			(xy 5.25 -5)
-			(xy 5.25 7.5)
-			(xy -5.25 7.5)
+			(xy -5 -5)
+			(xy 5 -5)
+			(xy 5 7.5)
+			(xy -5 7.5)
 		)
 		(stroke
 			(width 0.1)
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -5.36 -5.11)
-		(end 5.36 -5.11)
+		(start -5.11 -5.11)
+		(end 5.11 -5.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.36 -5.11)
-		(end 5.36 -3.535)
+		(start 5.11 -5.11)
+		(end 5.11 -3.535)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.36 -1.465)
-		(end 5.36 1.465)
+		(start 5.11 -1.465)
+		(end 5.11 1.465)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.36 3.535)
-		(end 5.36 7.61)
+		(start 5.11 3.535)
+		(end 5.11 7.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -87,8 +87,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.36 7.61)
-		(end 5.36 7.61)
+		(start -5.11 7.61)
+		(end 5.11 7.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -96,8 +96,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.36 -5.11)
-		(end -5.36 -3.535)
+		(start -5.11 -5.11)
+		(end -5.11 -3.535)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -105,8 +105,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.36 -1.465)
-		(end -5.36 1.465)
+		(start -5.11 -1.465)
+		(end -5.11 1.465)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -114,8 +114,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.36 3.535)
-		(end -5.36 7.61)
+		(start -5.11 3.535)
+		(end -5.11 7.61)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -125,16 +125,16 @@
 	(fp_poly
 		(pts
 			(xy -6.03 -3.53)
-			(xy -5.5 -3.53)
-			(xy -5.5 -5.25)
-			(xy 5.5 -5.25)
-			(xy 5.5 -3.53)
+			(xy -5.25 -3.53)
+			(xy -5.25 -5.25)
+			(xy 5.25 -5.25)
+			(xy 5.25 -3.53)
 			(xy 6.03 -3.53)
 			(xy 6.03 3.53)
-			(xy 5.5 3.53)
-			(xy 5.5 7.75)
-			(xy -5.5 7.75)
-			(xy -5.5 3.53)
+			(xy 5.25 3.53)
+			(xy 5.25 7.75)
+			(xy -5.25 7.75)
+			(xy -5.25 3.53)
 			(xy -6.03 3.53)
 		)
 		(stroke

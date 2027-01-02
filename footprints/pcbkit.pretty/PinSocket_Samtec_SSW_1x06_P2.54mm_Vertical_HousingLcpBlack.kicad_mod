@@ -6,7 +6,7 @@
 	(descr "PinSocket_Samtec_SSW_1x06_P2.54mm_Vertical_HousingLcpBlack. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "Samtec SSW 1x6 6-position Tiger Buy socket")
 	(property "Reference" "REF**"
-		(at 0 -8.57 0)
+		(at 0 -8.83 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "PinSocket_Samtec_SSW_1x06_P2.54mm_Vertical_HousingLcpBlack"
-		(at 0 8.57 0)
+		(at 0 8.83 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -1.27 -6.985)
-			(xy -0.635 -7.62)
-			(xy 1.27 -7.62)
-			(xy 1.27 7.62)
-			(xy -1.27 7.62)
+			(xy -1.27 -7.239)
+			(xy -0.635 -7.874)
+			(xy 1.27 -7.874)
+			(xy 1.27 7.874)
+			(xy -1.27 7.874)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.38 -7.73)
-		(end 1.38 -7.73)
+		(start -1.38 -7.984)
+		(end 1.38 -7.984)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.38 -7.73)
-		(end 1.38 7.73)
+		(start 1.38 -7.984)
+		(end 1.38 7.984)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 7.73)
-		(end 1.38 7.73)
+		(start -1.38 7.984)
+		(end 1.38 7.984)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.38 -7.73)
-		(end -1.38 7.73)
+		(start -1.38 -7.984)
+		(end -1.38 7.984)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.425 -7.68)
-			(xy -0.665 -8.01)
-			(xy -0.185 -8.01)
+			(xy -0.425 -7.934)
+			(xy -0.665 -8.264)
+			(xy -0.185 -8.264)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.52 -7.87)
-			(xy 1.52 -7.87)
-			(xy 1.52 7.87)
-			(xy -1.52 7.87)
+			(xy -1.52 -8.13)
+			(xy 1.52 -8.13)
+			(xy 1.52 8.13)
+			(xy -1.52 8.13)
 		)
 		(stroke
 			(width 0.05)

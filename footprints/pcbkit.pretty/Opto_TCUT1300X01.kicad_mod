@@ -6,7 +6,7 @@
 	(descr "Opto_TCUT1300X01. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -2.95 0)
+		(at 0 -3.2 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Opto_TCUT1300X01"
-		(at 0 2.95 0)
+		(at 0 3.2 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -2.86 -2.11)
-		(end 2.86 -2.11)
+		(start -1.24 -2.11)
+		(end 1.24 -2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.86 2.11)
-		(end 2.86 2.11)
+		(start -1.24 2.11)
+		(end 1.24 2.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -71,9 +71,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.975 -2.06)
-			(xy -2.215 -2.39)
-			(xy -1.735 -2.39)
+			(xy -3.9 -2.06)
+			(xy -4.14 -2.39)
+			(xy -3.66 -2.39)
 		)
 		(stroke
 			(width 0.12)
@@ -84,18 +84,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.65 -2)
-			(xy -3 -2)
-			(xy -3 -2.25)
-			(xy 3 -2.25)
-			(xy 3 -2)
-			(xy 3.65 -2)
-			(xy 3.65 2)
-			(xy 3 2)
-			(xy 3 2.25)
-			(xy -3 2.25)
-			(xy -3 2)
-			(xy -3.65 2)
+			(xy -3.65 -2.5)
+			(xy 3.65 -2.5)
+			(xy 3.65 2.5)
+			(xy -3.65 2.5)
 		)
 		(stroke
 			(width 0.05)
@@ -104,41 +96,79 @@
 		(fill no)
 		(layer "F.CrtYd")
 	)
-	(pad "1" smd roundrect
-		(at -2.45 -1.4)
-		(size 1.9 0.7)
+	(pad "1" smd custom
+		(at -2.45 -1.65)
+		(size 0.2 0.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.15)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy 0.95 0.6) (xy -0.95 0.6) (xy -0.95 0.3) (xy -0.93271 0.12442) (xy -0.88149 -0.04442) (xy -0.79832 -0.20001) (xy -0.6864 -0.3364) (xy -0.55001 -0.44832) (xy -0.39442 -0.53149) (xy -0.22558 -0.58271) (xy -0.05 -0.6) (xy -0.05 -0.1) (xy 0.95 -0.1))
+				(width 0)
+				(fill yes)
+			)
+		)
 	)
-	(pad "2" smd roundrect
+	(pad "2" smd rect
 		(at -2.45 0)
-		(size 1.9 0.7)
+		(size 1.9 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.15)
 	)
-	(pad "3" smd roundrect
-		(at -2.45 1.4)
-		(size 1.9 0.7)
+	(pad "3" smd custom
+		(at -2.45 1.65)
+		(size 0.2 0.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.15)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy 0.95 -0.6) (xy -0.95 -0.6) (xy -0.95 -0.3) (xy -0.93271 -0.12442) (xy -0.88149 0.04442) (xy -0.79832 0.20001) (xy -0.6864 0.3364) (xy -0.55001 0.44832) (xy -0.39442 0.53149) (xy -0.22558 0.58271) (xy -0.05 0.6) (xy -0.05 0.1) (xy 0.95 0.1))
+				(width 0)
+				(fill yes)
+			)
+		)
 	)
-	(pad "6" smd roundrect
-		(at 2.45 -1.4)
-		(size 1.9 0.7)
+	(pad "6" smd custom
+		(at 2.45 -1.65)
+		(size 0.2 0.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.15)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy -0.95 0.6) (xy 0.95 0.6) (xy 0.95 0.3) (xy 0.93271 0.12442) (xy 0.88149 -0.04442) (xy 0.79832 -0.20001) (xy 0.6864 -0.3364) (xy 0.55001 -0.44832) (xy 0.39442 -0.53149) (xy 0.22558 -0.58271) (xy 0.05 -0.6) (xy 0.05 -0.1) (xy -0.95 -0.1))
+				(width 0)
+				(fill yes)
+			)
+		)
 	)
-	(pad "5" smd roundrect
+	(pad "5" smd rect
 		(at 2.45 0)
 		(size 1.9 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.15)
 	)
-	(pad "4" smd roundrect
-		(at 2.45 1.4)
-		(size 1.9 0.7)
+	(pad "4" smd custom
+		(at 2.45 1.65)
+		(size 0.2 0.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.15)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy -0.95 -0.6) (xy 0.95 -0.6) (xy 0.95 -0.3) (xy 0.93271 -0.12442) (xy 0.88149 0.04442) (xy 0.79832 0.20001) (xy 0.6864 0.3364) (xy 0.55001 0.44832) (xy 0.39442 0.53149) (xy 0.22558 0.58271) (xy 0.05 0.6) (xy 0.05 0.1) (xy -0.95 0.1))
+				(width 0)
+				(fill yes)
+			)
+		)
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Opto_TCUT1300X01.stpZ"
 		(offset

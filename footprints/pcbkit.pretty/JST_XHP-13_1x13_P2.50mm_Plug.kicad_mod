@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "JST_XHP-13_1x13_P2.50mm_Plug"
-		(at 0 8.45 0)
+		(at 0 8.7 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -30,8 +30,8 @@
 		(pts
 			(xy -17.4 0)
 			(xy 17.4 0)
-			(xy 17.4 7.5)
-			(xy -17.4 7.5)
+			(xy 17.4 7.75)
+			(xy -17.4 7.75)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 3.75 0)
+		(at 0 3.875 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start 17.51 -0.11)
-		(end 17.51 7.61)
+		(end 17.51 7.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -17.51 7.61)
-		(end 17.51 7.61)
+		(start -17.51 7.86)
+		(end 17.51 7.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,7 +79,7 @@
 	)
 	(fp_line
 		(start -17.51 -0.11)
-		(end -17.51 7.61)
+		(end -17.51 7.86)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -90,8 +90,8 @@
 		(pts
 			(xy -17.65 -0.25)
 			(xy 17.65 -0.25)
-			(xy 17.65 7.75)
-			(xy -17.65 7.75)
+			(xy 17.65 8)
+			(xy -17.65 8)
 		)
 		(stroke
 			(width 0.05)

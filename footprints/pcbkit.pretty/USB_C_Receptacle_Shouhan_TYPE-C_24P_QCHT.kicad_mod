@@ -6,7 +6,7 @@
 	(descr "USB_C_Receptacle_Shouhan_TYPE-C_24P_QCHT. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -4.27 0)
+		(at 0 -2.63 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_C_Receptacle_Shouhan_TYPE-C_24P_QCHT"
-		(at 0 7.48 0)
+		(at 0 9.12 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -4.82 -2.32)
-			(xy -3.82 -3.32)
-			(xy 4.82 -3.32)
-			(xy 4.82 6.53)
-			(xy -4.82 6.53)
+			(xy -4.615 -0.68)
+			(xy -3.615 -1.68)
+			(xy 4.615 -1.68)
+			(xy 4.615 8.17)
+			(xy -4.615 8.17)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 1.605 90)
+		(at 0 3.245 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -4.93 -3.43)
-		(end 4.93 -3.43)
+		(start -4.725 -1.79)
+		(end 4.725 -1.79)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.93 -3.43)
-		(end 4.93 4.63)
+		(start 4.725 -1.79)
+		(end 4.725 0.24)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.765 6.64)
-		(end 3.765 6.64)
+		(start 4.725 2.26)
+		(end 4.725 4.63)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,44 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.93 -3.43)
-		(end -4.93 4.63)
+		(start 4.725 6.65)
+		(end 4.725 8.28)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.725 8.28)
+		(end 4.725 8.28)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.725 -1.79)
+		(end -4.725 0.24)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.725 2.26)
+		(end -4.725 4.63)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.725 6.65)
+		(end -4.725 8.28)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +125,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.675 -3.38)
-			(xy -2.915 -3.71)
-			(xy -2.435 -3.71)
+			(xy -2.675 -1.74)
+			(xy -2.915 -2.07)
+			(xy -2.435 -2.07)
 		)
 		(stroke
 			(width 0.12)
@@ -103,16 +139,16 @@
 	(fp_poly
 		(pts
 			(xy -5.21 -1.26)
-			(xy -5.07 -1.26)
-			(xy -5.07 -3.57)
-			(xy 5.07 -3.57)
-			(xy 5.07 -1.26)
+			(xy -4.87 -1.26)
+			(xy -4.87 -1.93)
+			(xy 4.87 -1.93)
+			(xy 4.87 -1.26)
 			(xy 5.21 -1.26)
 			(xy 5.21 6.64)
-			(xy 5.07 6.64)
-			(xy 5.07 6.78)
-			(xy -5.07 6.78)
-			(xy -5.07 6.64)
+			(xy 4.87 6.64)
+			(xy 4.87 8.42)
+			(xy -4.87 8.42)
+			(xy -4.87 6.64)
 			(xy -5.21 6.64)
 		)
 		(stroke
@@ -183,73 +219,73 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "B12" thru_hole circle
-		(at -2.875 0.65)
+		(at -2.8 0.65)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "B11" thru_hole circle
-		(at -2.475 1.35)
+		(at -2.4 1.35)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "B10" thru_hole circle
-		(at -1.675 1.35)
+		(at -1.6 1.35)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "B9" thru_hole circle
-		(at -1.275 0.65)
+		(at -1.2 0.65)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "B8" thru_hole circle
-		(at -0.875 1.35)
+		(at -0.8 1.35)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "B7" thru_hole circle
-		(at -0.475 0.65)
+		(at -0.4 0.65)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "B6" thru_hole circle
-		(at 0.325 0.65)
+		(at 0.4 0.65)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "B5" thru_hole circle
-		(at 0.725 1.35)
+		(at 0.8 1.35)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "B4" thru_hole circle
-		(at 1.125 0.65)
+		(at 1.2 0.65)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "B3" thru_hole circle
-		(at 1.525 1.35)
+		(at 1.6 1.35)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "B2" thru_hole circle
-		(at 2.325 1.35)
+		(at 2.4 1.35)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "B1" thru_hole circle
-		(at 2.725 0.65)
+		(at 2.8 0.65)
 		(size 0.65 0.65)
 		(drill 0.35)
 		(layers "*.Cu" "*.Mask")
@@ -279,13 +315,13 @@
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at -3.675 0)
+		(at -3.6 0)
 		(size 0.65 0.65)
 		(drill 0.65)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "" np_thru_hole circle
-		(at 3.675 0)
+		(at 3.75 0)
 		(size 0.65 0.65)
 		(drill 0.65)
 		(layers "*.Cu" "*.Mask")

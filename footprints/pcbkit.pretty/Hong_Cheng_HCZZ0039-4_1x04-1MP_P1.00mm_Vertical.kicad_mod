@@ -6,7 +6,7 @@
 	(descr "Hong_Cheng_HCZZ0039-4_1x04-1MP_P1.00mm_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "HCZZ0039-4")
 	(property "Reference" "REF**"
-		(at 0 -4.83 0)
+		(at 0 -4.65 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -3.15 -3.88)
-			(xy 3.15 -3.88)
-			(xy 3.15 -0.18)
-			(xy -2.225 -0.18)
-			(xy -3.15 -1.105)
+			(xy -3.15 -3.25)
+			(xy 3.15 -3.25)
+			(xy 3.15 -0.3)
+			(xy -2.4125 -0.3)
+			(xy -3.15 -1.0375)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -2.03 0)
+		(at 0 -1.775 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -3.26 -3.99)
-		(end 3.26 -3.99)
+		(start -2.04 -3.36)
+		(end 2.04 -3.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -62,7 +62,7 @@
 	)
 	(fp_line
 		(start 3.26 -1.94)
-		(end 3.26 -0.07)
+		(end 3.26 -0.19)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.26 -0.07)
-		(end -2.01 -0.07)
+		(start -3.26 -0.19)
+		(end -2.01 -0.19)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.01 -0.07)
-		(end 3.26 -0.07)
+		(start 2.01 -0.19)
+		(end 3.26 -0.19)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,7 +89,7 @@
 	)
 	(fp_line
 		(start -3.26 -1.94)
-		(end -3.26 -0.07)
+		(end -3.26 -0.19)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +98,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.25 -0.12)
-			(xy -2.49 0.21)
-			(xy -2.01 0.21)
+			(xy -2.25 -0.24)
+			(xy -2.49 0.09)
+			(xy -2.01 0.09)
 		)
 		(stroke
 			(width 0.12)
@@ -111,14 +111,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.4 -4.13)
-			(xy 3.4 -4.13)
-			(xy 3.4 0.07)
-			(xy 3.35 0.07)
+			(xy -3.4 -3.5)
+			(xy -3.35 -3.5)
+			(xy -3.35 -3.95)
+			(xy 3.35 -3.95)
+			(xy 3.35 -3.5)
+			(xy 3.4 -3.5)
+			(xy 3.4 -0.05)
+			(xy 3.35 -0.05)
 			(xy 3.35 0.85)
 			(xy -3.35 0.85)
-			(xy -3.35 0.07)
-			(xy -3.4 0.07)
+			(xy -3.35 -0.05)
+			(xy -3.4 -0.05)
 		)
 		(stroke
 			(width 0.05)

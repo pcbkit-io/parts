@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start 5.41 -3.385)
-		(end 5.41 -1.36)
+		(end 5.41 -1.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,7 +69,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.41 1.36)
+		(start 5.41 1.51)
 		(end 5.41 3.385)
 		(stroke
 			(width 0.12)
@@ -88,7 +88,7 @@
 	)
 	(fp_line
 		(start 0.19 -3.385)
-		(end 0.19 -1.36)
+		(end 0.19 -1.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -96,7 +96,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 0.19 1.36)
+		(start 0.19 1.51)
 		(end 0.19 3.385)
 		(stroke
 			(width 0.12)
@@ -106,18 +106,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1 -1.35)
-			(xy 0.05 -1.35)
+			(xy -1 -1.5)
+			(xy 0.05 -1.5)
 			(xy 0.05 -3.53)
 			(xy 5.55 -3.53)
-			(xy 5.55 -1.35)
-			(xy 6.6 -1.35)
-			(xy 6.6 1.35)
-			(xy 5.55 1.35)
+			(xy 5.55 -1.5)
+			(xy 6.6 -1.5)
+			(xy 6.6 1.5)
+			(xy 5.55 1.5)
 			(xy 5.55 3.53)
 			(xy 0.05 3.53)
-			(xy 0.05 1.35)
-			(xy -1 1.35)
+			(xy 0.05 1.5)
+			(xy -1 1.5)
 		)
 		(stroke
 			(width 0.05)
@@ -128,14 +128,14 @@
 	)
 	(pad "1" thru_hole oval
 		(at 0 0)
-		(size 1.5 2.2)
-		(drill oval 0.8 1.5)
+		(size 1.5 2.5)
+		(drill oval 0.8 1.8)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "1" thru_hole oval
 		(at 5.6 0)
-		(size 1.5 2.2)
-		(drill oval 0.8 1.5)
+		(size 1.5 2.5)
+		(drill oval 0.8 1.8)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Fuseholder_Clip_XFCN_XF-003.stpZ"

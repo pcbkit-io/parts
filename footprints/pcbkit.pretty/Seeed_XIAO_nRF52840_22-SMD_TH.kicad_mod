@@ -6,7 +6,7 @@
 	(descr "Seeed_XIAO_nRF52840_22-SMD_TH. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Seeed Studio, MIT, https://github.com/Seeed-Studio/OSHW-XIAO-Series. Copyright (c) 2024 Seeed-Projects.")
 	(tags "XIAO BLE carrier Seeed XIAO nRF52840 castellated module 102010448")
 	(property "Reference" "REF**"
-		(at 0 -11.45 0)
+		(at 0 -11.75 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Seeed_XIAO_nRF52840_22-SMD_TH"
-		(at 0 11.45 0)
+		(at 0 11.12 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -8.9 -9.5)
-			(xy -7.9 -10.5)
-			(xy 8.9 -10.5)
-			(xy 8.9 10.5)
-			(xy -8.9 10.5)
+			(xy -8.89 -9.7955)
+			(xy -7.89 -10.7955)
+			(xy 8.89 -10.7955)
+			(xy 8.89 10.1595)
+			(xy -8.89 10.1595)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 90)
+		(at 0 -0.318 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -9.01 -10.61)
-		(end 9.01 -10.61)
+		(start -9 -10.9055)
+		(end 9 -10.9055)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 9.01 -10.61)
-		(end 9.01 -9.198)
+		(start 9 -10.9055)
+		(end 9 -9.198)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 9.01 8.562)
-		(end 9.01 10.61)
+		(start 9 8.562)
+		(end 9 10.2695)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.01 10.61)
-		(end 9.01 10.61)
+		(start -9 10.2695)
+		(end 3 10.2695)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +88,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.01 -10.61)
-		(end -9.01 -9.198)
+		(start 4.62 10.2695)
+		(end 4.905 10.2695)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +97,26 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -9.01 8.562)
-		(end -9.01 10.61)
+		(start 6.525 10.2695)
+		(end 9 10.2695)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9 -10.9055)
+		(end -9 -9.198)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9 8.562)
+		(end -9 10.2695)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +125,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -7.3675 -10.56)
-			(xy -7.6075 -10.89)
-			(xy -7.1275 -10.89)
+			(xy -7.3675 -10.8555)
+			(xy -7.6075 -11.1855)
+			(xy -7.1275 -11.1855)
 		)
 		(stroke
 			(width 0.12)
@@ -121,16 +139,12 @@
 	(fp_poly
 		(pts
 			(xy -9.68 -9.99)
-			(xy -9.15 -9.99)
-			(xy -9.15 -10.75)
-			(xy 9.15 -10.75)
-			(xy 9.15 -9.99)
+			(xy -9.14 -9.99)
+			(xy -9.14 -11.05)
+			(xy 9.14 -11.05)
+			(xy 9.14 -9.99)
 			(xy 9.74 -9.99)
 			(xy 9.74 10.42)
-			(xy 9.15 10.42)
-			(xy 9.15 10.75)
-			(xy -9.15 10.75)
-			(xy -9.15 10.42)
 			(xy -9.68 10.42)
 		)
 		(stroke

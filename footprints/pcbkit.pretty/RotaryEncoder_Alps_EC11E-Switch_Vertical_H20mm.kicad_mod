@@ -52,7 +52,7 @@
 	)
 	(fp_line
 		(start 1.39 -3.46)
-		(end 5.64 -3.46)
+		(end 5.54 -3.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,7 +60,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 9.36 -3.46)
+		(start 9.46 -3.46)
 		(end 13.61 -3.46)
 		(stroke
 			(width 0.12)
@@ -97,7 +97,7 @@
 	)
 	(fp_line
 		(start 1.39 8.46)
-		(end 5.64 8.46)
+		(end 5.54 8.46)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -105,7 +105,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 9.36 8.46)
+		(start 9.46 8.46)
 		(end 13.61 8.46)
 		(stroke
 			(width 0.12)
@@ -168,14 +168,14 @@
 	)
 	(pad "MP" thru_hole rect
 		(at 7.5 -3)
-		(size 3.2 2.1)
-		(drill oval 2.6 1.5)
+		(size 3.4 2.1)
+		(drill oval 2.8 1.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "MP" thru_hole rect
 		(at 7.5 8)
-		(size 3.2 2.1)
-		(drill oval 2.6 1.5)
+		(size 3.4 2.1)
+		(drill oval 2.8 1.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm.stpZ"

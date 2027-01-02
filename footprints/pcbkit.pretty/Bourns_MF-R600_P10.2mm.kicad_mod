@@ -6,7 +6,7 @@
 	(descr "Bourns_MF-R600_P10.2mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -2.45 0)
+		(at 0 -3.08 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Bourns_MF-R600_P10.2mm"
-		(at 0 2.45 0)
+		(at 0 3.08 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,6 +52,15 @@
 	)
 	(fp_line
 		(start -9.76 -1.61)
+		(end -6.56 -1.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.64 -1.61)
 		(end 9.76 -1.61)
 		(stroke
 			(width 0.12)
@@ -70,6 +79,15 @@
 	)
 	(fp_line
 		(start -9.76 1.61)
+		(end 3.64 1.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.56 1.61)
 		(end 9.76 1.61)
 		(stroke
 			(width 0.12)
@@ -89,8 +107,16 @@
 	(fp_poly
 		(pts
 			(xy -9.9 -1.75)
+			(xy -6.55 -1.75)
+			(xy -6.55 -2.38)
+			(xy 6.55 -2.38)
+			(xy 6.55 -1.75)
 			(xy 9.9 -1.75)
 			(xy 9.9 1.75)
+			(xy 6.55 1.75)
+			(xy 6.55 2.38)
+			(xy -6.55 2.38)
+			(xy -6.55 1.75)
 			(xy -9.9 1.75)
 		)
 		(stroke
@@ -101,13 +127,13 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" thru_hole circle
-		(at -5.1 0)
+		(at -5.1 -0.925)
 		(size 2.4 2.4)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "2" thru_hole circle
-		(at 5.1 0)
+		(at 5.1 0.925)
 		(size 2.4 2.4)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")

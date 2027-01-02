@@ -31,8 +31,10 @@
 			(xy -7.075 -1)
 			(xy 7.075 -1)
 			(xy 7.075 1)
-			(xy -6.575 1)
-			(xy -7.075 0.5)
+			(xy -3.25 1)
+			(xy -3.5 0.75)
+			(xy -3.75 1)
+			(xy -7.075 1)
 		)
 		(stroke
 			(width 0.1)
@@ -181,18 +183,8 @@
 		(size 0.4 1.245)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(pad "2" smd rect
-		(at -2.5 -1.1225)
-		(size 0.4 1.245)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
 	(pad "3" smd rect
 		(at -1.5 1.1225)
-		(size 0.4 1.245)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "4" smd rect
-		(at -0.5 -1.1225)
 		(size 0.4 1.245)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
@@ -201,13 +193,23 @@
 		(size 0.4 1.245)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(pad "6" smd rect
-		(at 1.5 -1.1225)
+	(pad "7" smd rect
+		(at 2.5 1.1225)
 		(size 0.4 1.245)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(pad "7" smd rect
-		(at 2.5 1.1225)
+	(pad "2" smd rect
+		(at -2.5 -1.1225)
+		(size 0.4 1.245)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at -0.5 -1.1225)
+		(size 0.4 1.245)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 1.5 -1.1225)
 		(size 0.4 1.245)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

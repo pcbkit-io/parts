@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "FFC-FPC_JUSHUO_AFC07-S10FCC-00_1x10-1MP_P0.50mm_Horizontal"
-		(at 0 5.6 0)
+		(at 0 5.75 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -5.3 1.25)
-			(xy -4.3 0.25)
-			(xy 5.3 0.25)
-			(xy 5.3 4.65)
-			(xy -5.3 4.65)
+			(xy -5.3 0.47)
+			(xy -2.75 0.47)
+			(xy -2.25 0.97)
+			(xy -1.75 0.47)
+			(xy 5.3 0.47)
+			(xy 5.3 4.8)
+			(xy -5.3 4.8)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.45 0)
+		(at 0 2.635 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +54,8 @@
 		)
 	)
 	(fp_line
-		(start -5.41 0.14)
-		(end -2.66 0.14)
+		(start -5.41 0.36)
+		(end -2.66 0.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +63,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.66 0.14)
-		(end 5.41 0.14)
+		(start 2.66 0.36)
+		(end 5.41 0.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +72,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.41 0.14)
-		(end 5.41 4.76)
+		(start 5.41 0.36)
+		(end 5.41 4.91)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +81,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.41 4.76)
-		(end 5.41 4.76)
+		(start -5.41 4.91)
+		(end 5.41 4.91)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +90,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.41 0.14)
-		(end -5.41 4.76)
+		(start -5.41 0.36)
+		(end -5.41 4.91)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -98,9 +100,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.9 0.19)
-			(xy -3.14 -0.14)
-			(xy -2.66 -0.14)
+			(xy -2.9 0.41)
+			(xy -3.14 0.08)
+			(xy -2.66 0.08)
 		)
 		(stroke
 			(width 0.12)
@@ -111,14 +113,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -5.55 0)
-			(xy -5 0)
+			(xy -5.55 0.22)
+			(xy -5 0.22)
 			(xy -5 -0.9)
 			(xy 5 -0.9)
-			(xy 5 0)
-			(xy 5.55 0)
-			(xy 5.55 4.9)
-			(xy -5.55 4.9)
+			(xy 5 0.22)
+			(xy 5.55 0.22)
+			(xy 5.55 5.05)
+			(xy -5.55 5.05)
 		)
 		(stroke
 			(width 0.05)

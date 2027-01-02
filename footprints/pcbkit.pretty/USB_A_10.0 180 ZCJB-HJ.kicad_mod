@@ -6,7 +6,7 @@
 	(descr "USB_A_10.0 180 ZCJB-HJ. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -3.33 0)
+		(at 0 -3.63 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_A_10.0 180 ZCJB-HJ"
-		(at 0 5.39 0)
+		(at 0 5.69 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,31 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -6.6 -1.38)
-			(xy -5.6 -2.38)
-			(xy 6.6 -2.38)
-			(xy 6.6 4.44)
-			(xy -6.6 4.44)
+			(xy -7.15 -0.87)
+			(xy -6.6 -2.1)
+			(xy -6.1 -2.68)
+			(xy 6.1 -2.68)
+			(xy 6.6 -2.1)
+			(xy 7.15 -0.87)
+			(xy 7.15 2.93)
+			(xy 6.6 4.18)
+			(xy 6.1 4.74)
+			(xy -6.1 4.74)
+			(xy -6.6 4.18)
+			(xy -7.15 2.93)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -7.273433 -0.593958)
+			(xy -6.589671 -0.909246)
+			(xy -6.86523 -1.506849)
 		)
 		(stroke
 			(width 0.1)
@@ -52,8 +72,8 @@
 		)
 	)
 	(fp_line
-		(start -6.71 -2.49)
-		(end 6.71 -2.49)
+		(start 7.26 -0.893474)
+		(end 7.26 -0.634376)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +81,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.71 -2.49)
-		(end 6.71 -0.63)
+		(start 7.26 2.694032)
+		(end 7.26 2.95313)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +90,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 6.71 2.69)
-		(end 6.71 4.55)
+		(start 7.26 2.95313)
+		(end 6.693664 4.240258)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +99,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.71 4.55)
-		(end 6.71 4.55)
+		(start 6.693664 4.240258)
+		(end 6.149251 4.85)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +108,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.71 -2.49)
-		(end -6.71 -0.63)
+		(start 6.149251 4.85)
+		(end -6.149251 4.85)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +117,80 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -6.71 2.69)
-		(end -6.71 4.55)
+		(start -6.149251 4.85)
+		(end -6.693664 4.240258)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.693664 4.240258)
+		(end -7.26 2.95313)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.26 2.95313)
+		(end -7.26 2.694032)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.26 -0.634376)
+		(end -7.26 -0.893474)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.26 -0.893474)
+		(end -6.693839 -2.159616)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.693839 -2.159616)
+		(end -6.150404 -2.79)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.150404 -2.79)
+		(end 6.150404 -2.79)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.150404 -2.79)
+		(end 6.693839 -2.159616)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.693839 -2.159616)
+		(end 7.26 -0.893474)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -107,9 +199,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.075 -2.44)
-			(xy -3.315 -2.77)
-			(xy -2.835 -2.77)
+			(xy -3.075 -2.74)
+			(xy -3.315 -3.07)
+			(xy -2.835 -3.07)
 		)
 		(stroke
 			(width 0.12)
@@ -120,18 +212,26 @@
 	)
 	(fp_poly
 		(pts
-			(xy -7.5 -1.1)
-			(xy -6.85 -1.1)
-			(xy -6.85 -2.63)
-			(xy 6.85 -2.63)
-			(xy 6.85 -1.1)
-			(xy 7.5 -1.1)
+			(xy 6.81327 -2.235491)
+			(xy 7.4 -0.923349)
+			(xy 7.4 -0.598573)
+			(xy 7.5 -0.582022)
 			(xy 7.5 2.68)
-			(xy 6.85 2.68)
-			(xy 6.85 4.69)
-			(xy -6.85 4.69)
-			(xy -6.85 2.68)
+			(xy 7.4 2.68)
+			(xy 7.4 2.982568)
+			(xy 6.812872 4.31695)
+			(xy 6.211934 4.99)
+			(xy -6.211934 4.99)
+			(xy -6.812872 4.31695)
+			(xy -7.4 2.982568)
+			(xy -7.4 2.68)
 			(xy -7.5 2.68)
+			(xy -7.5 -0.582022)
+			(xy -7.4 -0.598573)
+			(xy -7.4 -0.923349)
+			(xy -6.81327 -2.235491)
+			(xy -6.214555 -2.93)
+			(xy 6.214555 -2.93)
 		)
 		(stroke
 			(width 0.05)

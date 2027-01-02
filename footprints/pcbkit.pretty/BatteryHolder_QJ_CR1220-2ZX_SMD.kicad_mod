@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -7.1 -7.4)
-			(xy 7.1 -7.4)
-			(xy 7.1 7.4)
-			(xy -7.1 7.4)
+			(xy -7.39 -7.4)
+			(xy 7.9 -7.4)
+			(xy 7.9 7.4)
+			(xy -7.39 7.4)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 90)
+		(at 0.255 0 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -51,8 +51,8 @@
 		)
 	)
 	(fp_line
-		(start -7.21 -7.51)
-		(end 7.21 -7.51)
+		(start -7.5 -7.51)
+		(end 8.01 -7.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +60,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.21 -7.51)
-		(end 7.21 -1.41)
+		(start 8.01 -7.51)
+		(end 8.01 -1.41)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.21 1.41)
-		(end 7.21 7.51)
+		(start 8.01 1.41)
+		(end 8.01 7.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +78,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.21 7.51)
-		(end 7.21 7.51)
+		(start -7.5 7.51)
+		(end 8.01 7.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -87,8 +87,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.21 -7.51)
-		(end -7.21 -1.41)
+		(start -7.5 -7.51)
+		(end -7.5 -1.41)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -96,8 +96,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.21 1.41)
-		(end -7.21 7.51)
+		(start -7.5 1.41)
+		(end -7.5 7.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -105,8 +105,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.215 0)
-		(end 12.415 0)
+		(start 10.71 0)
+		(end 11.91 0)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -114,8 +114,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 11.815 -0.6)
-		(end 11.815 0.6)
+		(start 11.31 -0.6)
+		(end 11.31 0.6)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -125,16 +125,16 @@
 	(fp_poly
 		(pts
 			(xy -10.27 -1.4)
-			(xy -7.35 -1.4)
-			(xy -7.35 -7.65)
-			(xy 7.35 -7.65)
-			(xy 7.35 -1.4)
-			(xy 10.9 -1.4)
-			(xy 10.9 1.4)
-			(xy 7.35 1.4)
-			(xy 7.35 7.65)
-			(xy -7.35 7.65)
-			(xy -7.35 1.4)
+			(xy -7.64 -1.4)
+			(xy -7.64 -7.65)
+			(xy 8.15 -7.65)
+			(xy 8.15 -1.4)
+			(xy 10.39 -1.4)
+			(xy 10.39 1.4)
+			(xy 8.15 1.4)
+			(xy 8.15 7.65)
+			(xy -7.64 7.65)
+			(xy -7.64 1.4)
 			(xy -10.27 1.4)
 		)
 		(stroke
@@ -145,7 +145,7 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" smd rect
-		(at 8.47 0)
+		(at 7.965 0)
 		(size 4.35 2.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)

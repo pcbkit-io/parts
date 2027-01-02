@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "BOOMELE_XHB-2Y_1x02_P2.50mm_Plug"
-		(at 0 8.45 0)
+		(at 0 9.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -30,8 +30,8 @@
 		(pts
 			(xy -3.65 0)
 			(xy 3.65 0)
-			(xy 3.65 7.5)
-			(xy -3.65 7.5)
+			(xy 3.65 9)
+			(xy -3.65 9)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 3.75 90)
+		(at 0 4.5 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start 3.76 -0.11)
-		(end 3.76 7.61)
+		(end 3.76 9.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -3.76 7.61)
-		(end 3.76 7.61)
+		(start -3.76 9.11)
+		(end 3.76 9.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,7 +79,7 @@
 	)
 	(fp_line
 		(start -3.76 -0.11)
-		(end -3.76 7.61)
+		(end -3.76 9.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -90,8 +90,8 @@
 		(pts
 			(xy -3.9 -0.25)
 			(xy 3.9 -0.25)
-			(xy 3.9 7.75)
-			(xy -3.9 7.75)
+			(xy 3.9 9.25)
+			(xy -3.9 9.25)
 		)
 		(stroke
 			(width 0.05)

@@ -6,7 +6,7 @@
 	(descr "Sencoch_GZP191_SIP-4_29.3x8.1mm_P2.54mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "GZP191 XPSEN01 Sencoch unibody single port")
 	(property "Reference" "REF**"
-		(at 0 -5.71 0)
+		(at 0 -4.75 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -14.65 -3.755)
-			(xy -13.65 -4.755)
-			(xy 14.65 -4.755)
-			(xy 14.65 4.755)
-			(xy -14.65 4.755)
+			(xy -14.65 -2.797)
+			(xy -13.65 -3.797)
+			(xy 14.65 -3.797)
+			(xy 14.65 4.753)
+			(xy -14.65 4.753)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 0.478 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -14.76 -4.865)
-		(end 14.76 -4.865)
+		(start -14.76 -3.907)
+		(end 14.76 -3.907)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 14.76 -4.865)
-		(end 14.76 4.865)
+		(start 14.76 -3.907)
+		(end 14.76 4.863)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -14.76 4.865)
-		(end 14.76 4.865)
+		(start -14.76 4.863)
+		(end 14.76 4.863)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -14.76 -4.865)
-		(end -14.76 4.865)
+		(start -14.76 -3.907)
+		(end -14.76 4.863)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.385 -4.915)
-			(xy -3.625 -4.585)
-			(xy -3.145 -4.585)
+			(xy -3.385 -3.857)
+			(xy -3.625 -4.187)
+			(xy -3.145 -4.187)
 		)
 		(stroke
 			(width 0.12)
@@ -102,8 +102,8 @@
 	)
 	(fp_poly
 		(pts
-			(xy -14.9 -5.01)
-			(xy 14.9 -5.01)
+			(xy -14.9 -4.05)
+			(xy 14.9 -4.05)
 			(xy 14.9 5.01)
 			(xy -14.9 5.01)
 		)

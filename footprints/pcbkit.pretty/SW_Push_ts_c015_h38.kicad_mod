@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.36 -0.74)
-		(end 2.36 0.74)
+		(start 2.36 -0.79)
+		(end 2.36 0.79)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.36 -0.74)
-		(end -2.36 0.74)
+		(start -2.36 -0.79)
+		(end -2.36 0.79)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -102,18 +102,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.85 -2.25)
-			(xy -2.5 -2.25)
+			(xy -3.85 -2.2)
+			(xy -2.5 -2.2)
 			(xy -2.5 -2.5)
 			(xy 2.5 -2.5)
-			(xy 2.5 -2.25)
-			(xy 3.85 -2.25)
-			(xy 3.85 2.25)
-			(xy 2.5 2.25)
+			(xy 2.5 -2.2)
+			(xy 3.85 -2.2)
+			(xy 3.85 2.2)
+			(xy 2.5 2.2)
 			(xy 2.5 2.5)
 			(xy -2.5 2.5)
-			(xy -2.5 2.25)
-			(xy -3.85 2.25)
+			(xy -2.5 2.2)
+			(xy -3.85 2.2)
 		)
 		(stroke
 			(width 0.05)
@@ -124,22 +124,22 @@
 	)
 	(pad "1" smd rect
 		(at -2.925 -1.5)
-		(size 1.35 1)
+		(size 1.35 0.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "1" smd rect
 		(at 2.925 -1.5)
-		(size 1.35 1)
+		(size 1.35 0.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
 		(at -2.925 1.5)
-		(size 1.35 1)
+		(size 1.35 0.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
 		(at 2.925 1.5)
-		(size 1.35 1)
+		(size 1.35 0.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SW_Push_ts_c015_h38.stpZ"

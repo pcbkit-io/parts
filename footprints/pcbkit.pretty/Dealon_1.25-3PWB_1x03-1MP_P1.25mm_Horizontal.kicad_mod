@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Dealon_1.25-3PWB_1x03-1MP_P1.25mm_Horizontal"
-		(at 0 5.45 0)
+		(at 0 5.65 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -2.825 1.2)
-			(xy -1.825 0.2)
-			(xy 2.825 0.2)
-			(xy 2.825 4.5)
-			(xy -2.825 4.5)
+			(xy -2.825 1.37)
+			(xy -1.825 0.37)
+			(xy 2.825 0.37)
+			(xy 2.825 4.7)
+			(xy -2.825 4.7)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.35 0)
+		(at 0 2.535 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -2.935 0.09)
-		(end -1.86 0.09)
+		(start -2.935 0.26)
+		(end -1.86 0.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 1.86 0.09)
-		(end 2.935 0.09)
+		(start 1.86 0.26)
+		(end 2.935 0.26)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,7 +70,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 2.935 0.09)
+		(start 2.935 0.26)
 		(end 2.935 1.14)
 		(stroke
 			(width 0.12)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.49 4.61)
-		(end 2.49 4.61)
+		(start -2.935 4.81)
+		(end 2.935 4.81)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,7 +88,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -2.935 0.09)
+		(start -2.935 0.26)
 		(end -2.935 1.14)
 		(stroke
 			(width 0.12)
@@ -98,9 +98,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.1 0.14)
-			(xy -2.34 -0.19)
-			(xy -1.86 -0.19)
+			(xy -2.1 0.31)
+			(xy -2.34 -0.02)
+			(xy -1.86 -0.02)
 		)
 		(stroke
 			(width 0.12)
@@ -115,8 +115,8 @@
 			(xy 5.1 -1.05)
 			(xy 5.1 4.65)
 			(xy 3.08 4.65)
-			(xy 3.08 4.75)
-			(xy -3.08 4.75)
+			(xy 3.08 4.95)
+			(xy -3.08 4.95)
 			(xy -3.08 4.65)
 			(xy -5.1 4.65)
 		)

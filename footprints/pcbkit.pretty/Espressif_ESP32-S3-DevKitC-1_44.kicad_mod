@@ -6,7 +6,7 @@
 	(descr "Espressif_ESP32-S3-DevKitC-1_44. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "ESP32-S3 DevKitC ESP32-S3-DevKitC-1")
 	(property "Reference" "REF**"
-		(at 0 -32.32 0)
+		(at 0 -32.69 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Espressif_ESP32-S3-DevKitC-1_44"
-		(at 0 32.32 0)
+		(at 0 31.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -12.7 -30.37)
-			(xy -11.7 -31.37)
-			(xy 12.7 -31.37)
-			(xy 12.7 31.37)
-			(xy -12.7 31.37)
+			(xy -12.7 -30.74)
+			(xy -11.7 -31.74)
+			(xy 12.7 -31.74)
+			(xy 12.7 31)
+			(xy -12.7 31)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 90)
+		(at 0 -0.37 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -12.81 -31.48)
-		(end 12.81 -31.48)
+		(start -12.81 -31.85)
+		(end 12.81 -31.85)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 12.81 -31.48)
-		(end 12.81 31.48)
+		(start 12.81 -31.85)
+		(end 12.81 31.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -12.81 31.48)
-		(end 12.81 31.48)
+		(start -12.81 31.11)
+		(end 12.81 31.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -12.81 -31.48)
-		(end -12.81 31.48)
+		(start -12.81 -31.85)
+		(end -12.81 31.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -12.78 -31.43)
-			(xy -13.02 -31.76)
-			(xy -12.54 -31.76)
+			(xy -11.005 -31.8)
+			(xy -11.245 -32.13)
+			(xy -10.765 -32.13)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -12.95 -31.62)
-			(xy 12.95 -31.62)
-			(xy 12.95 31.62)
-			(xy -12.95 31.62)
+			(xy -12.95 -31.99)
+			(xy 12.95 -31.99)
+			(xy 12.95 31.25)
+			(xy -12.95 31.25)
 		)
 		(stroke
 			(width 0.05)

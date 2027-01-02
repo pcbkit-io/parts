@@ -28,10 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -2.6 -0.425)
-			(xy 2.6 -0.425)
-			(xy 2.6 0.425)
-			(xy -2.6 0.425)
+			(xy -2.6 -0.6)
+			(xy 2.6 -0.6)
+			(xy 2.6 0.6)
+			(xy -2.6 0.6)
 		)
 		(stroke
 			(width 0.1)
@@ -45,8 +45,8 @@
 		(layer "F.Fab")
 		(effects
 			(font
-				(size 0.51 0.51)
-				(thickness 0.0765)
+				(size 0.72 0.72)
+				(thickness 0.108)
 			)
 		)
 	)

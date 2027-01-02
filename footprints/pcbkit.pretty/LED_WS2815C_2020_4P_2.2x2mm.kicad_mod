@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -1.21 -1.11)
-		(end 1.21 -1.11)
+		(start -0.305 -1.11)
+		(end 0.305 -1.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.21 1.11)
-		(end 1.21 1.11)
+		(start -0.305 1.11)
+		(end 0.305 1.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -71,9 +71,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 0.74 1.06)
-			(xy 0.5 1.39)
-			(xy 0.98 1.39)
+			(xy 1.765 1.06)
+			(xy 1.525 1.39)
+			(xy 2.005 1.39)
 		)
 		(stroke
 			(width 0.12)
@@ -84,18 +84,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -1.52 -1.05)
-			(xy -1.35 -1.05)
+			(xy -1.52 -1.15)
+			(xy -1.35 -1.15)
 			(xy -1.35 -1.25)
 			(xy 1.35 -1.25)
-			(xy 1.35 -1.05)
-			(xy 1.52 -1.05)
-			(xy 1.52 1.05)
-			(xy 1.35 1.05)
+			(xy 1.35 -1.15)
+			(xy 1.52 -1.15)
+			(xy 1.52 1.15)
+			(xy 1.35 1.15)
 			(xy 1.35 1.25)
 			(xy -1.35 1.25)
-			(xy -1.35 1.05)
-			(xy -1.52 1.05)
+			(xy -1.35 1.15)
+			(xy -1.52 1.15)
 		)
 		(stroke
 			(width 0.05)
@@ -105,23 +105,23 @@
 		(layer "F.CrtYd")
 	)
 	(pad "3" smd rect
-		(at -0.915 -0.5)
-		(size 0.7 0.6)
+		(at -0.915 -0.55)
+		(size 0.7 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd rect
-		(at -0.915 0.5)
-		(size 0.7 0.6)
+		(at -0.915 0.55)
+		(size 0.7 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "1" smd rect
-		(at 0.915 0.5)
-		(size 0.7 0.6)
+		(at 0.915 0.55)
+		(size 0.7 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd rect
-		(at 0.915 -0.5)
-		(size 0.7 0.6)
+		(at 0.915 -0.55)
+		(size 0.7 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/LED_WS2815C_2020_4P_2.2x2mm.stpZ"

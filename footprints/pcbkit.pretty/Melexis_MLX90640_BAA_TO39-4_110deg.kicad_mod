@@ -6,7 +6,7 @@
 	(descr "Melexis_MLX90640_BAA_TO39-4_110deg. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "MLX90640 110 degree MLX90640 BAA Melexis SF wide")
 	(property "Reference" "REF**"
-		(at 0 -5.97 0)
+		(at 0 -6.4 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Melexis_MLX90640_BAA_TO39-4_110deg"
-		(at 0 5.97 0)
+		(at 0 5.6 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,42 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -4.65 -4.015)
-			(xy -3.65 -5.015)
-			(xy 4.65 -5.015)
-			(xy 4.65 5.015)
-			(xy -4.65 5.015)
+			(xy -4.62 0)
+			(xy -4.46258 -1.19574)
+			(xy -4.00104 -2.31)
+			(xy -3.26683 -3.26683)
+			(xy -2.31 -4.00104)
+			(xy -0.4 -5.45)
+			(xy 0.4 -5.45)
+			(xy 2.31 -4.00104)
+			(xy 3.26683 -3.26683)
+			(xy 4.00104 -2.31)
+			(xy 4.46258 -1.19574)
+			(xy 4.62 0)
+			(xy 4.46258 1.19574)
+			(xy 4.00104 2.31)
+			(xy 3.26683 3.26683)
+			(xy 2.31 4.00104)
+			(xy 1.19574 4.46258)
+			(xy 0 4.62)
+			(xy -1.19574 4.46258)
+			(xy -2.31 4.00104)
+			(xy -3.26683 3.26683)
+			(xy -4.00104 2.31)
+			(xy -4.46258 1.19574)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -2.299486 -4.009016)
+			(xy -1.682557 -3.861518)
+			(xy -1.502794 -4.613401)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +73,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 90)
+		(at 0 -0.4 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +83,8 @@
 		)
 	)
 	(fp_line
-		(start -4.76 -5.125)
-		(end 4.76 -5.125)
+		(start -0.437003 -5.56)
+		(end 0.437003 -5.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +92,28 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 4.76 -5.125)
-		(end 4.76 5.125)
+		(start 0.437003 -5.56)
+		(end 2.376724 -4.088493)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start 2.376724 -4.088493)
+		(mid 4.097125 2.365475)
+		(end -2.365475 4.097125)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start -2.365475 4.097125)
+		(mid -4.730949 0)
+		(end -2.376724 -4.088493)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,17 +121,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.76 5.125)
-		(end 4.76 5.125)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start -4.76 -5.125)
-		(end -4.76 5.125)
+		(start -2.376724 -4.088493)
+		(end -0.437003 -5.56)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +131,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.7795 -5.075)
-			(xy -1.0195 -5.405)
-			(xy -0.5395 -5.405)
+			(xy -0.7795 -5.51)
+			(xy -1.0195 -5.84)
+			(xy -0.5395 -5.84)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +144,29 @@
 	)
 	(fp_poly
 		(pts
-			(xy -4.9 -5.27)
-			(xy 4.9 -5.27)
-			(xy 4.9 5.27)
-			(xy -4.9 5.27)
+			(xy 2.461645 -4.199797)
+			(xy 3.445132 -3.445132)
+			(xy 4.219414 -2.436079)
+			(xy 4.706145 -1.261003)
+			(xy 4.872157 0)
+			(xy 4.706145 1.261003)
+			(xy 4.219414 2.436079)
+			(xy 3.445132 3.445132)
+			(xy 2.436079 4.219414)
+			(xy 1.261003 4.706145)
+			(xy 0 4.872157)
+			(xy -1.261003 4.706145)
+			(xy -2.436079 4.219414)
+			(xy -3.445132 3.445132)
+			(xy -4.219414 2.436079)
+			(xy -4.706145 1.261003)
+			(xy -4.872157 0)
+			(xy -4.706145 -1.261003)
+			(xy -4.219414 -2.436079)
+			(xy -3.445132 -3.445132)
+			(xy -2.461645 -4.199797)
+			(xy -0.484097 -5.7)
+			(xy 0.484097 -5.7)
 		)
 		(stroke
 			(width 0.05)

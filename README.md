@@ -12,9 +12,9 @@ that follow a published design are listed with their authors in [BOARDS.md](BOAR
 
 | | |
 | --- | --- |
-| Symbols | 29,864, each linked to its footprint and datasheet. Those of one orderable part also carry its manufacturer, part number and, where there is one, LCSC number |
-| Footprints | 11,398 |
-| 3D models | 11,423 STEP models with colours, compressed (`.stpZ`), which KiCad reads as they are |
+| Symbols | 29,872, each linked to its footprint and datasheet. Those of one orderable part also carry its manufacturer, part number and, where there is one, LCSC number |
+| Footprints | 11,437 |
+| 3D models | 11,462 STEP models with colours, compressed (`.stpZ`), which KiCad reads as they are |
 
 Look through the parts and download single ones at [parts.pcbkit.io](https://parts.pcbkit.io/).
 Their ratings and pinouts are at [pcbkit.io/parts](https://pcbkit.io/parts).
@@ -33,7 +33,7 @@ links, install the full library below.
 
 ## Install in KiCad 10
 
-You need KiCad 10 and about 3 GB of free disk space; the download is 1.3 GB.
+You need KiCad 10 and about 3 GB of free disk space; the download is 1.4 GB.
 
 1. In KiCad's main window open **Plugin and Content Manager** and press **Manage...**
 2. Add this address and save:
@@ -48,12 +48,12 @@ You need KiCad 10 and about 3 GB of free disk space; the download is 1.3 GB.
 KiCad adds the library as `PCM_pcbkit` and offers new versions as they come out.
 
 **From a file**: download
-[pcbkit-library-0.2.0.zip](https://kicad.pcbkit.io/pcbkit-library-0.2.0.zip) and choose **Install from File...** in
+[pcbkit-library-0.3.0.zip](https://kicad.pcbkit.io/pcbkit-library-0.3.0.zip) and choose **Install from File...** in
 the same window. Leave the archive packed.
 
 **Without the 3D models**: PCBKit Parts Light, in the same list or
-[as a file](https://kicad.pcbkit.io/pcbkit-library-light-0.2.0.zip), has all the symbols and footprints in a
-download of 17 MB. Install one of the two, not both. If you want the models later, uninstall Light and install
+[as a file](https://kicad.pcbkit.io/pcbkit-library-light-0.3.0.zip), has all the symbols and footprints in a
+download of 18 MB. Install one of the two, not both. If you want the models later, uninstall Light and install
 PCBKit Parts: boards you have already made will find them.
 
 <details>

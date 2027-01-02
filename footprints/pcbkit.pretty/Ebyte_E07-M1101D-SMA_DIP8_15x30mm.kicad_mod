@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Ebyte_E07-M1101D-SMA_DIP8_15x30mm"
-		(at 0 29.35 0)
+		(at 0 27.35 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -31,8 +31,8 @@
 			(xy -11.3 -1.6)
 			(xy 2.7 -1.6)
 			(xy 3.7 -0.6)
-			(xy 3.7 28.4)
-			(xy -11.3 28.4)
+			(xy 3.7 26.4)
+			(xy -11.3 26.4)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at -3.8 13.4 90)
+		(at -3.8 12.4 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -62,7 +62,7 @@
 	)
 	(fp_line
 		(start 3.81 -1.71)
-		(end 3.81 28.51)
+		(end 3.81 26.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -11.41 28.51)
-		(end 3.81 28.51)
+		(start -11.41 26.51)
+		(end 3.81 26.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -80,7 +80,7 @@
 	)
 	(fp_line
 		(start -11.41 -1.71)
-		(end -11.41 28.51)
+		(end -11.41 26.51)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -104,8 +104,8 @@
 		(pts
 			(xy -11.55 -1.85)
 			(xy 3.95 -1.85)
-			(xy 3.95 28.65)
-			(xy -11.55 28.65)
+			(xy 3.95 26.65)
+			(xy -11.55 26.65)
 		)
 		(stroke
 			(width 0.05)
@@ -163,13 +163,13 @@
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "9" thru_hole circle
-		(at -8.5 21.2)
+		(at -8.6 18.55)
 		(size 4.2 4.2)
 		(drill 3)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "10" thru_hole circle
-		(at 0.9 21.2)
+		(at 1 18.55)
 		(size 4.2 4.2)
 		(drill 3)
 		(layers "*.Cu" "*.Mask")

@@ -3,7 +3,7 @@
 	(generator "pcbkit")
 	(generator_version "1")
 	(layer "F.Cu")
-	(descr "XIAO_ESP32_S3_SMD_TH. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Seeed Studio, CC-BY-SA-4.0, https://wiki.seeedstudio.com/SeeedStudio_XIAO_Series_Introduction/. Drawn after a design by Seeed Studio, CC-BY-SA-4.0, https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/.")
+	(descr "XIAO_ESP32_S3_SMD_TH. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Seeed Studio, CC-BY-SA-4.0, https://wiki.seeedstudio.com/SeeedStudio_XIAO_Series_Introduction/.")
 	(tags "XIAO ESP32-S3 SMD carrier 113991114")
 	(property "Reference" "REF**"
 		(at 0 -0.95 0)

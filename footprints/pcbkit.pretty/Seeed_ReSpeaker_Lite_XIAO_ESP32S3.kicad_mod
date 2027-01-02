@@ -3,7 +3,7 @@
 	(generator "pcbkit")
 	(generator_version "1")
 	(layer "F.Cu")
-	(descr "Seeed_ReSpeaker_Lite_XIAO_ESP32S3. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Seeed Studio, CC-BY-SA-4.0, https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/.")
+	(descr "Seeed_ReSpeaker_Lite_XIAO_ESP32S3. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "ReSpeaker Lite with XIAO ESP32S3 Seeed 110061601")
 	(property "Reference" "REF**"
 		(at 0 -17.96 0)
@@ -31,8 +31,10 @@
 			(xy -42.752 -17.0035)
 			(xy 42.59 -17.0035)
 			(xy 42.59 17.0035)
-			(xy -41.752 17.0035)
-			(xy -42.752 16.0035)
+			(xy -42.752 17.0035)
+			(xy -42.752 8.112)
+			(xy -42.252 7.612)
+			(xy -42.752 7.112)
 		)
 		(stroke
 			(width 0.1)
@@ -89,9 +91,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -37.707 17.0635)
-			(xy -37.947 17.3935)
-			(xy -37.467 17.3935)
+			(xy -42.812 7.612)
+			(xy -43.142 7.372)
+			(xy -43.142 7.852)
 		)
 		(stroke
 			(width 0.12)

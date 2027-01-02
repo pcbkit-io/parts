@@ -6,7 +6,7 @@
 	(descr "GU16A01L05_Probe_D37mm_H40.5mm_Lead2500mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "GU16A01L05-A43 GU16A01L05-A043")
 	(property "Reference" "REF**"
-		(at 0 -19.45 0)
+		(at 0 -17.95 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "GU16A01L05_Probe_D37mm_H40.5mm_Lead2500mm"
-		(at 0 19.45 0)
+		(at 0 17.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,10 +28,18 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -18.5 -18.5)
-			(xy 18.5 -18.5)
-			(xy 18.5 18.5)
-			(xy -18.5 18.5)
+			(xy -18.37 -2.182227)
+			(xy -11.073802 -14.819612)
+			(xy -7.29726 -17)
+			(xy 7.29726 -17)
+			(xy 11.073802 -14.819612)
+			(xy 18.37 -2.182227)
+			(xy 18.37 2.182227)
+			(xy 11.073802 14.819612)
+			(xy 7.29726 17)
+			(xy -7.29726 17)
+			(xy -11.073802 14.819612)
+			(xy -18.37 2.182227)
 		)
 		(stroke
 			(width 0.1)
@@ -51,8 +59,8 @@
 		)
 	)
 	(fp_line
-		(start -18.61 -18.61)
-		(end 18.61 -18.61)
+		(start 11.154328 -14.900138)
+		(end 18.48 -2.211701)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -60,8 +68,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 18.61 -18.61)
-		(end 18.61 18.61)
+		(start 18.48 -2.211701)
+		(end 18.48 2.211701)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +77,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -18.61 18.61)
-		(end 18.61 18.61)
+		(start 18.48 2.211701)
+		(end 11.154328 14.900138)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -78,8 +86,80 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -18.61 -18.61)
-		(end -18.61 18.61)
+		(start 11.154328 14.900138)
+		(end 7.326734 17.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.326734 17.11)
+		(end -7.326734 17.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.326734 17.11)
+		(end -11.154328 14.900138)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -11.154328 14.900138)
+		(end -18.48 2.211701)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -18.48 2.211701)
+		(end -18.48 -2.211701)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -18.48 -2.211701)
+		(end -11.154328 -14.900138)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -11.154328 -14.900138)
+		(end -7.326734 -17.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.326734 -17.11)
+		(end 7.326734 -17.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.326734 -17.11)
+		(end 11.154328 -14.900138)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,10 +168,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -18.75 -18.75)
-			(xy 18.75 -18.75)
-			(xy 18.75 18.75)
-			(xy -18.75 18.75)
+			(xy 11.256815 -15.002625)
+			(xy 18.62 -2.249214)
+			(xy 18.62 2.249214)
+			(xy 11.256815 15.002625)
+			(xy 7.364247 17.25)
+			(xy -7.364247 17.25)
+			(xy -11.256815 15.002625)
+			(xy -18.62 2.249214)
+			(xy -18.62 -2.249214)
+			(xy -11.256815 -15.002625)
+			(xy -7.364247 -17.25)
+			(xy 7.364247 -17.25)
 		)
 		(stroke
 			(width 0.05)

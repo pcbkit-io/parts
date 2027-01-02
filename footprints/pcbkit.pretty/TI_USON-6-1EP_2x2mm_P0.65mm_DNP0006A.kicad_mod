@@ -141,7 +141,7 @@
 	)
 	(pad "" smd roundrect
 		(at 0 0)
-		(size 0.52 1.09)
+		(size 0.62 1.25)
 		(layers "F.Paste")
 		(roundrect_rratio 0.25)
 	)

@@ -28,8 +28,10 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -5.8 -1.5)
-			(xy -4.8 -2.5)
+			(xy -5.8 -2.5)
+			(xy -0.5 -2.5)
+			(xy 0 -2)
+			(xy 0.5 -2.5)
 			(xy 5.8 -2.5)
 			(xy 5.8 6.5)
 			(xy -5.8 6.5)
@@ -71,7 +73,7 @@
 	)
 	(fp_line
 		(start 5.91 -2.61)
-		(end 5.91 -0.46)
+		(end 5.91 -0.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,7 +81,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.91 2.36)
+		(start 5.91 2.86)
 		(end 5.91 6.61)
 		(stroke
 			(width 0.12)
@@ -98,7 +100,7 @@
 	)
 	(fp_line
 		(start -5.91 -2.61)
-		(end -5.91 -0.46)
+		(end -5.91 -0.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,7 +108,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -5.91 2.36)
+		(start -5.91 2.86)
 		(end -5.91 6.61)
 		(stroke
 			(width 0.12)
@@ -161,14 +163,14 @@
 	)
 	(pad "MP" thru_hole oval
 		(at -4.5 0.95)
-		(size 2.6 2.3)
-		(drill oval 1.8 1.5)
+		(size 2.6 3.3)
+		(drill oval 1.8 2.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "MP" thru_hole oval
 		(at 4.5 0.95)
-		(size 2.6 2.3)
-		(drill oval 1.8 1.5)
+		(size 2.6 3.3)
+		(drill oval 1.8 2.5)
 		(layers "*.Cu" "*.Mask")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Potentiometer_Alps_RD708A_Slide_Vertical.stpZ"

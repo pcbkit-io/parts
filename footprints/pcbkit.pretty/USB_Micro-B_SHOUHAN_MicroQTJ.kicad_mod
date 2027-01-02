@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "USB_Micro-B_SHOUHAN_MicroQTJ"
-		(at 0 6.55 0)
+		(at 0 6.84 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,13 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -4 0.75)
-			(xy -3 -0.25)
+			(xy -4 -0.25)
+			(xy -1.8 -0.25)
+			(xy -1.3 0.25)
+			(xy -0.8 -0.25)
 			(xy 4 -0.25)
-			(xy 4 5.6)
-			(xy -4 5.6)
+			(xy 4 5.89)
+			(xy -4 5.89)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +44,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.675 0)
+		(at 0 2.82 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -98,7 +100,7 @@
 	)
 	(fp_line
 		(start 4.11 3.61)
-		(end 4.11 5.71)
+		(end 4.11 6)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -106,8 +108,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -4.11 5.71)
-		(end 4.11 5.71)
+		(start -4.11 6)
+		(end 4.11 6)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -125,7 +127,7 @@
 	)
 	(fp_line
 		(start -4.11 3.61)
-		(end -4.11 5.71)
+		(end -4.11 6)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -151,8 +153,8 @@
 			(xy 4.45 -0.9)
 			(xy 4.45 3.6)
 			(xy 4.25 3.6)
-			(xy 4.25 5.85)
-			(xy -4.25 5.85)
+			(xy 4.25 6.14)
+			(xy -4.25 6.14)
 			(xy -4.25 3.6)
 			(xy -4.45 3.6)
 		)

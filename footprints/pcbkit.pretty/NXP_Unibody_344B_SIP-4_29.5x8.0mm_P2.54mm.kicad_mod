@@ -6,7 +6,7 @@
 	(descr "NXP_Unibody_344B_SIP-4_29.5x8.0mm_P2.54mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "SOT1753-1 case 344B MPX bridge single port")
 	(property "Reference" "REF**"
-		(at 0 -6.34 0)
+		(at 0 -3.85 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "NXP_Unibody_344B_SIP-4_29.5x8.0mm_P2.54mm"
-		(at 0 6.34 0)
+		(at 0 6.54 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,11 +28,11 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -14.735 -4.39)
-			(xy -13.735 -5.39)
-			(xy 14.735 -5.39)
-			(xy 14.735 5.39)
-			(xy -14.735 5.39)
+			(xy -14.735 -1.9)
+			(xy -13.735 -2.9)
+			(xy 14.735 -2.9)
+			(xy 14.735 5.59)
+			(xy -14.735 5.59)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +42,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 1.345 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +52,8 @@
 		)
 	)
 	(fp_line
-		(start -14.845 -5.5)
-		(end 14.845 -5.5)
+		(start -14.845 -3.01)
+		(end 14.845 -3.01)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +61,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 14.845 -5.5)
-		(end 14.845 5.5)
+		(start 14.845 -3.01)
+		(end 14.845 5.7)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +70,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -14.845 5.5)
-		(end 14.845 5.5)
+		(start -14.845 5.7)
+		(end 14.845 5.7)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +79,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -14.845 -5.5)
-		(end -14.845 5.5)
+		(start -14.845 -3.01)
+		(end -14.845 5.7)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -3.385 -5.55)
-			(xy -3.625 -5.22)
-			(xy -3.145 -5.22)
+			(xy -3.385 -2.96)
+			(xy -3.625 -3.29)
+			(xy -3.145 -3.29)
 		)
 		(stroke
 			(width 0.12)
@@ -102,10 +102,10 @@
 	)
 	(fp_poly
 		(pts
-			(xy -14.99 -5.64)
-			(xy 14.99 -5.64)
-			(xy 14.99 5.64)
-			(xy -14.99 5.64)
+			(xy -14.99 -3.15)
+			(xy 14.99 -3.15)
+			(xy 14.99 5.84)
+			(xy -14.99 5.84)
 		)
 		(stroke
 			(width 0.05)

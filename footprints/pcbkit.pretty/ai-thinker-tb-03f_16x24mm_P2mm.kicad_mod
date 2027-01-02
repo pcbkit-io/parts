@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "ai-thinker-tb-03f_16x24mm_P2mm"
-		(at 0 13.73 0)
+		(at 0 13.65 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -287,9 +287,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -7.05 -12.06)
-			(xy -7.29 -12.39)
-			(xy -6.81 -12.39)
+			(xy -9.2 -4.26)
+			(xy -9.44 -4.59)
+			(xy -8.96 -4.59)
 		)
 		(stroke
 			(width 0.12)
@@ -300,14 +300,14 @@
 	)
 	(fp_poly
 		(pts
-			(xy -9.1 -4.25)
+			(xy -8.95 -4.25)
 			(xy -8.25 -4.25)
 			(xy -8.25 -12.25)
 			(xy 8.25 -12.25)
 			(xy 8.25 -4.25)
-			(xy 9.1 -4.25)
-			(xy 9.1 13.03)
-			(xy -9.1 13.03)
+			(xy 8.95 -4.25)
+			(xy 8.95 12.95)
+			(xy -8.95 12.95)
 		)
 		(stroke
 			(width 0.05)
@@ -318,112 +318,112 @@
 	)
 	(pad "1" smd oval
 		(at -7.65 -3.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "2" smd oval
 		(at -7.65 -1.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd oval
 		(at -7.65 0.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "4" smd oval
 		(at -7.65 2.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "5" smd oval
 		(at -7.65 4.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "6" smd oval
 		(at -7.65 6.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "7" smd oval
 		(at -7.65 8.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "8" smd oval
 		(at -7.65 10.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "9" smd oval
-		(at -5 11.58)
-		(size 1 2.4)
+		(at -5 12.025)
+		(size 1 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "10" smd oval
-		(at -3 11.58)
-		(size 1 2.4)
+		(at -3 12.025)
+		(size 1 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "11" smd oval
-		(at -1 11.58)
-		(size 1 2.4)
+		(at -1 12.025)
+		(size 1 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "12" smd oval
-		(at 1 11.58)
-		(size 1 2.4)
+		(at 1 12.025)
+		(size 1 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "13" smd oval
-		(at 3 11.58)
-		(size 1 2.4)
+		(at 3 12.025)
+		(size 1 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "14" smd oval
-		(at 5 11.58)
-		(size 1 2.4)
+		(at 5 12.025)
+		(size 1 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "15" smd oval
 		(at 7.65 10.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "16" smd oval
 		(at 7.65 8.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "17" smd oval
 		(at 7.65 6.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "18" smd oval
 		(at 7.65 4.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "19" smd oval
 		(at 7.65 2.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "20" smd oval
 		(at 7.65 0.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "21" smd oval
 		(at 7.65 -1.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "22" smd oval
 		(at 7.65 -3.5)
-		(size 2.4 1)
+		(size 2.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(zone

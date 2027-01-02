@@ -89,9 +89,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy 9.4 5.56)
-			(xy 9.16 5.89)
-			(xy 9.64 5.89)
+			(xy 10.5 5.56)
+			(xy 10.26 5.89)
+			(xy 10.74 5.89)
 		)
 		(stroke
 			(width 0.12)
@@ -115,25 +115,25 @@
 		(layer "F.CrtYd")
 	)
 	(pad "1" thru_hole rect
-		(at 9.85 1.27)
+		(at 10.95 1.73)
 		(size 1.8 1.8)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "2" thru_hole circle
-		(at 9.85 -1.27)
+		(at 10.95 -0.81)
 		(size 1.8 1.8)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "3" thru_hole rect
-		(at -9.85 1.27)
+		(at -10.95 1.73)
 		(size 1.8 1.8)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 	)
 	(pad "4" thru_hole circle
-		(at -9.85 -1.27)
+		(at -10.95 -0.81)
 		(size 1.8 1.8)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")

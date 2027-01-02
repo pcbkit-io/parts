@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "JST_XADRP-36V_2x18_P2.50mm_Plug"
-		(at 0 12.35 0)
+		(at 0 12.95 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -30,8 +30,8 @@
 		(pts
 			(xy -24.85 0)
 			(xy 24.85 0)
-			(xy 24.85 11.4)
-			(xy -24.85 11.4)
+			(xy 24.85 12)
+			(xy -24.85 12)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 5.7 0)
+		(at 0 6 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start 24.96 -0.11)
-		(end 24.96 11.51)
+		(end 24.96 12.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -24.96 11.51)
-		(end 24.96 11.51)
+		(start -24.96 12.11)
+		(end 24.96 12.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,7 +79,7 @@
 	)
 	(fp_line
 		(start -24.96 -0.11)
-		(end -24.96 11.51)
+		(end -24.96 12.11)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -90,8 +90,8 @@
 		(pts
 			(xy -25.1 -0.25)
 			(xy 25.1 -0.25)
-			(xy 25.1 11.65)
-			(xy -25.1 11.65)
+			(xy 25.1 12.25)
+			(xy -25.1 12.25)
 		)
 		(stroke
 			(width 0.05)

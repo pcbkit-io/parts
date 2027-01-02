@@ -3,10 +3,10 @@
 	(generator "pcbkit")
 	(generator_version "1")
 	(layer "F.Cu")
-	(descr "Hirose_DF40C-30DP-0.4V. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Seeed Studio, CC-BY-SA-4.0, https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/.")
+	(descr "Hirose_DF40C-30DP-0.4V. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "DF40C-30DP-0.4V(51) DF40C 30 position plug")
 	(property "Reference" "REF**"
-		(at 0 -2.44 0)
+		(at 0 -2.64 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Hirose_DF40C-30DP-0.4V"
-		(at 0 2.44 0)
+		(at 0 2.64 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -28,8 +28,10 @@
 	(attr smd)
 	(fp_poly
 		(pts
-			(xy -3.76 -0.7425)
-			(xy -3.0175 -1.485)
+			(xy -3.76 -1.485)
+			(xy -3.17125 -1.485)
+			(xy -2.8 -1.11375)
+			(xy -2.42875 -1.485)
 			(xy 3.76 -1.485)
 			(xy 3.76 1.485)
 			(xy -3.76 1.485)
@@ -71,9 +73,9 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.8 -1.735)
-			(xy -3.04 -2.065)
-			(xy -2.56 -2.065)
+			(xy -2.8 -1.945)
+			(xy -3.04 -2.275)
+			(xy -2.56 -2.275)
 		)
 		(stroke
 			(width 0.12)
@@ -85,8 +87,16 @@
 	(fp_poly
 		(pts
 			(xy -4.01 -1.74)
+			(xy -3.7 -1.74)
+			(xy -3.7 -1.94)
+			(xy 3.7 -1.94)
+			(xy 3.7 -1.74)
 			(xy 4.01 -1.74)
 			(xy 4.01 1.74)
+			(xy 3.7 1.74)
+			(xy 3.7 1.94)
+			(xy -3.7 1.94)
+			(xy -3.7 1.74)
 			(xy -4.01 1.74)
 		)
 		(stroke
@@ -96,174 +106,174 @@
 		(fill no)
 		(layer "F.CrtYd")
 	)
-	(pad "2" smd rect
-		(at -2.8 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "4" smd rect
-		(at -2.4 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "6" smd rect
-		(at -2 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "8" smd rect
-		(at -1.6 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "10" smd rect
-		(at -1.2 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "12" smd rect
-		(at -0.8 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "14" smd rect
-		(at -0.4 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "16" smd rect
-		(at 0 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "18" smd rect
-		(at 0.4 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "20" smd rect
-		(at 0.8 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "22" smd rect
-		(at 1.2 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "24" smd rect
-		(at 1.6 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "26" smd rect
-		(at 2 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "28" smd rect
-		(at 2.4 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "30" smd rect
-		(at 2.8 1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "29" smd rect
-		(at 2.8 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "27" smd rect
-		(at 2.4 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "25" smd rect
-		(at 2 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "23" smd rect
-		(at 1.6 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "21" smd rect
-		(at 1.2 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "19" smd rect
-		(at 0.8 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "17" smd rect
-		(at 0.4 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "15" smd rect
-		(at 0 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "13" smd rect
-		(at -0.4 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "11" smd rect
-		(at -0.8 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "9" smd rect
-		(at -1.2 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "7" smd rect
-		(at -1.6 -1.15)
-		(size 0.18 0.65)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-	)
-	(pad "5" smd rect
-		(at -2 -1.15)
-		(size 0.18 0.65)
+	(pad "1" smd rect
+		(at -2.8 -1.355)
+		(size 0.23 0.66)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "3" smd rect
-		(at -2.4 -1.15)
-		(size 0.18 0.65)
+		(at -2.4 -1.355)
+		(size 0.23 0.66)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
-	(pad "1" smd rect
-		(at -2.8 -1.15)
-		(size 0.18 0.65)
+	(pad "5" smd rect
+		(at -2 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at -1.6 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at -1.2 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "11" smd rect
+		(at -0.8 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "13" smd rect
+		(at -0.4 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "15" smd rect
+		(at 0 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "17" smd rect
+		(at 0.4 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "19" smd rect
+		(at 0.8 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "21" smd rect
+		(at 1.2 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "23" smd rect
+		(at 1.6 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "25" smd rect
+		(at 2 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "27" smd rect
+		(at 2.4 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "29" smd rect
+		(at 2.8 -1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -2.8 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at -2.4 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at -2 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at -1.6 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at -1.2 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "12" smd rect
+		(at -0.8 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "14" smd rect
+		(at -0.4 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "16" smd rect
+		(at 0 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "18" smd rect
+		(at 0.4 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "20" smd rect
+		(at 0.8 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "22" smd rect
+		(at 1.2 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "24" smd rect
+		(at 1.6 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "26" smd rect
+		(at 2 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "28" smd rect
+		(at 2.4 1.355)
+		(size 0.23 0.66)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "30" smd rect
+		(at 2.8 1.355)
+		(size 0.23 0.66)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at -3.275 1.15)
+		(at -3.275 -1.355)
 		(size 0.35 0.66)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at 3.275 1.15)
+		(at 3.275 -1.355)
 		(size 0.35 0.66)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at 3.275 -1.15)
-		(size 0.35 0.65)
+		(at -3.275 1.355)
+		(size 0.35 0.66)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "MP" smd rect
-		(at -3.275 -1.15)
-		(size 0.35 0.65)
+		(at 3.275 1.355)
+		(size 0.35 0.66)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Hirose_DF40C-30DP-0.4V.stpZ"

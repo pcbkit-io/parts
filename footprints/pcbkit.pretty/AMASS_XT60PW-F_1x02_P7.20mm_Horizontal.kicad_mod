@@ -6,7 +6,7 @@
 	(descr "AMASS_XT60PW-F_1x02_P7.20mm_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
 	(tags "")
 	(property "Reference" "REF**"
-		(at 0 -16.8 0)
+		(at 0 -16.3 0)
 		(layer "F.SilkS")
 		(effects
 			(font
@@ -28,11 +28,27 @@
 	(attr through_hole)
 	(fp_poly
 		(pts
-			(xy -7.75 -15.85)
-			(xy 7.75 -15.85)
-			(xy 7.75 0.85)
-			(xy 6.75 1.85)
-			(xy -7.75 1.85)
+			(xy -7.65 -8.165)
+			(xy -6.9 -15.35)
+			(xy 6.9 -15.35)
+			(xy 7.65 -8.165)
+			(xy 7.65 -7.29)
+			(xy 7.58 1.85)
+			(xy -7.58 1.85)
+			(xy -7.65 -7.29)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy 5.086667 1.85)
+			(xy 4.351373 1.408824)
+			(xy 4.086667 1.85)
 		)
 		(stroke
 			(width 0.1)
@@ -42,7 +58,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -7 90)
+		(at 0 -6.75 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -52,8 +68,8 @@
 		)
 	)
 	(fp_line
-		(start -7.86 -15.96)
-		(end 7.86 -15.96)
+		(start 7.689161 1.96)
+		(end 5.929353 1.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -61,8 +77,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 7.86 -15.96)
-		(end 7.86 1.96)
+		(start 1.289859 1.96)
+		(end -1.289859 1.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -70,8 +86,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.86 1.96)
-		(end -5.91 1.96)
+		(start -5.929353 1.96)
+		(end -7.689161 1.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,8 +95,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -1.29 1.96)
-		(end 1.29 1.96)
+		(start -7.689161 1.96)
+		(end -7.76 -7.289579)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -88,8 +104,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start 5.91 1.96)
-		(end 7.86 1.96)
+		(start -7.76 -7.289579)
+		(end -7.76 -8.170726)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -97,8 +113,44 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -7.86 -15.96)
-		(end -7.86 1.96)
+		(start -7.76 -8.170726)
+		(end -6.999115 -15.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.999115 -15.46)
+		(end 6.999115 -15.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.999115 -15.46)
+		(end 7.76 -8.170726)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.76 -8.170726)
+		(end 7.76 -7.289579)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.76 -7.289579)
+		(end 7.689161 1.96)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -120,14 +172,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -8 -16.1)
-			(xy 8 -16.1)
-			(xy 8 2.1)
-			(xy 7.48 2.1)
-			(xy 7.48 2.3)
-			(xy -7.48 2.3)
-			(xy -7.48 2.1)
-			(xy -8 2.1)
+			(xy 7.9 -8.178013)
+			(xy 7.9 -7.289043)
+			(xy 7.828093 2.1)
+			(xy 5.894996 2.1)
+			(xy 5.850156 2.3)
+			(xy -5.850156 2.3)
+			(xy -5.894996 2.1)
+			(xy -7.828093 2.1)
+			(xy -7.9 -7.289043)
+			(xy -7.9 -8.178013)
+			(xy -7.125262 -15.6)
+			(xy 7.125262 -15.6)
 		)
 		(stroke
 			(width 0.05)

@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "HCTL_HC-2510-8Y_1x08_P2.54mm_Plug"
-		(at 0 12.95 0)
+		(at 0 13.05 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -30,8 +30,8 @@
 		(pts
 			(xy -10.46 0)
 			(xy 10.46 0)
-			(xy 10.46 12)
-			(xy -10.46 12)
+			(xy 10.46 12.1)
+			(xy -10.46 12.1)
 		)
 		(stroke
 			(width 0.1)
@@ -41,7 +41,7 @@
 		(layer "F.Fab")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 6 0)
+		(at 0 6.05 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -61,7 +61,7 @@
 	)
 	(fp_line
 		(start 10.57 -0.11)
-		(end 10.57 12.11)
+		(end 10.57 12.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -69,8 +69,8 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -10.57 12.11)
-		(end 10.57 12.11)
+		(start -10.57 12.21)
+		(end 10.57 12.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -79,7 +79,7 @@
 	)
 	(fp_line
 		(start -10.57 -0.11)
-		(end -10.57 12.11)
+		(end -10.57 12.21)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -90,8 +90,8 @@
 		(pts
 			(xy -10.71 -0.25)
 			(xy 10.71 -0.25)
-			(xy 10.71 12.25)
-			(xy -10.71 12.25)
+			(xy 10.71 12.35)
+			(xy -10.71 12.35)
 		)
 		(stroke
 			(width 0.05)

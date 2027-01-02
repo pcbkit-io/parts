@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "RaspberryPi_Pico_2_SMD_TH"
-		(at 0 51.95 0)
+		(at 0 52.75 0)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -495,8 +495,8 @@
 			(xy 21.25 -0.25)
 			(xy 21.25 0.2)
 			(xy 22.04 0.2)
-			(xy 22.04 51.25)
-			(xy -1.04 51.25)
+			(xy 22.04 52.05)
+			(xy -1.04 52.05)
 		)
 		(stroke
 			(width 0.05)
@@ -746,18 +746,18 @@
 		(roundrect_rratio 0.25)
 	)
 	(pad "D1" smd rect
-		(at 7.96 49.4)
+		(at 7.96 50.2)
 		(size 1.6 3.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "D2" smd roundrect
-		(at 10.5 49.4)
+		(at 10.5 50.2)
 		(size 1.6 3.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)
 	(pad "D3" smd roundrect
-		(at 13.04 49.4)
+		(at 13.04 50.2)
 		(size 1.6 3.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)

@@ -102,18 +102,18 @@
 	)
 	(fp_poly
 		(pts
-			(xy -10 -7.41)
-			(xy -8.25 -7.41)
+			(xy -10 -7.59)
+			(xy -8.25 -7.59)
 			(xy -8.25 -8.85)
 			(xy 8.25 -8.85)
-			(xy 8.25 -7.41)
-			(xy 10 -7.41)
-			(xy 10 7.41)
-			(xy 8.25 7.41)
+			(xy 8.25 -7.59)
+			(xy 10 -7.59)
+			(xy 10 7.59)
+			(xy 8.25 7.59)
 			(xy 8.25 8.85)
 			(xy -8.25 8.85)
-			(xy -8.25 7.41)
-			(xy -10 7.41)
+			(xy -8.25 7.59)
+			(xy -10 7.59)
 		)
 		(stroke
 			(width 0.05)
@@ -122,218 +122,170 @@
 		(fill no)
 		(layer "F.CrtYd")
 	)
-	(pad "1" smd roundrect
+	(pad "1" smd rect
 		(at -9.1 -7)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "2" smd roundrect
+	(pad "2" smd rect
 		(at -9.1 -6)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "3" smd roundrect
+	(pad "3" smd rect
 		(at -9.1 -5)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "4" smd roundrect
+	(pad "4" smd rect
 		(at -9.1 -4)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "5" smd roundrect
+	(pad "5" smd rect
 		(at -9.1 -3)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "6" smd roundrect
+	(pad "6" smd rect
 		(at -9.1 -2)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "7" smd roundrect
+	(pad "7" smd rect
 		(at -9.1 -1)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "8" smd roundrect
+	(pad "8" smd rect
 		(at -9.1 0)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "9" smd roundrect
+	(pad "9" smd rect
 		(at -9.1 1)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "10" smd roundrect
+	(pad "10" smd rect
 		(at -9.1 2)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "11" smd roundrect
+	(pad "11" smd rect
 		(at -9.1 3)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "12" smd roundrect
+	(pad "12" smd rect
 		(at -9.1 4)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "13" smd roundrect
+	(pad "13" smd rect
 		(at -9.1 5)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "14" smd roundrect
+	(pad "14" smd rect
 		(at -9.1 6)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "15" smd roundrect
+	(pad "15" smd rect
 		(at -9.1 7)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "16" smd roundrect
+	(pad "16" smd rect
 		(at 9.1 7)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "17" smd roundrect
+	(pad "17" smd rect
 		(at 9.1 6)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "18" smd roundrect
+	(pad "18" smd rect
 		(at 9.1 5)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "19" smd roundrect
+	(pad "19" smd rect
 		(at 9.1 4)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "20" smd roundrect
+	(pad "20" smd rect
 		(at 9.1 3)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "21" smd roundrect
+	(pad "21" smd rect
 		(at 9.1 2)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "22" smd roundrect
+	(pad "22" smd rect
 		(at 9.1 1)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "23" smd roundrect
+	(pad "23" smd rect
 		(at 9.1 0)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "24" smd roundrect
+	(pad "24" smd rect
 		(at 9.1 -1)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "25" smd roundrect
+	(pad "25" smd rect
 		(at 9.1 -2)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "26" smd roundrect
+	(pad "26" smd rect
 		(at 9.1 -3)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "27" smd roundrect
+	(pad "27" smd rect
 		(at 9.1 -4)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "28" smd roundrect
+	(pad "28" smd rect
 		(at 9.1 -5)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "29" smd roundrect
+	(pad "29" smd rect
 		(at 9.1 -6)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
-	(pad "30" smd roundrect
+	(pad "30" smd rect
 		(at 9.1 -7)
-		(size 1.3 0.32)
+		(size 1.3 0.665)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
 	)
 	(pad "31" smd rect
-		(at -3 0)
-		(size 4.85 9.85)
-		(layers "F.Cu" "F.Mask")
-	)
-	(pad "" smd roundrect
-		(at -3 0)
-		(size 3.91 7.94)
-		(layers "F.Paste")
-		(roundrect_rratio 0.063939)
+		(at -3.05 0)
+		(size 5.25 10.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "32" smd rect
-		(at 3 -4.1)
-		(size 4.85 5.8)
-		(layers "F.Cu" "F.Mask")
-	)
-	(pad "" smd roundrect
-		(at 3 -4.1)
-		(size 3.91 4.68)
-		(layers "F.Paste")
-		(roundrect_rratio 0.063939)
+		(at 3.05 -4.165)
+		(size 5.25 6.23)
+		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(pad "33" smd rect
-		(at 3 4.1)
-		(size 4.85 5.8)
-		(layers "F.Cu" "F.Mask")
-	)
-	(pad "" smd roundrect
-		(at 3 4.1)
-		(size 3.91 4.68)
-		(layers "F.Paste")
-		(roundrect_rratio 0.063939)
+		(at 3.05 4.165)
+		(size 5.25 6.23)
+		(layers "F.Cu" "F.Mask" "F.Paste")
 	)
 	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/MultiPowerSO-30_16x17.2mm_P1.0mm_3EP.stpZ"
 		(offset
