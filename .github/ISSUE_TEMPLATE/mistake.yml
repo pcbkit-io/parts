@@ -49,4 +49,4 @@ body:
     id: version
     attributes:
       label: Library and KiCad versions
-      placeholder: Library 0.2.0, KiCad 10.0.8
+      placeholder: Library 0.3.0, KiCad 10.0.8
