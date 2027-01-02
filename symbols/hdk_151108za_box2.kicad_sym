@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HDK-151108ZA-BOX2"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HDK-151108ZA-BOX2" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_Dragonstate_HDK-151108ZA-BOX2_66.5x16.6mm_Wires10mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603356322184110080" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Dragonstate HDK-151108ZA-BOX2, a flat loudspeaker box of the kind a phone has, 66.5 by 16.6 by 4.35 mm, a 15 by 11 mm driver at one end and its closed back volume along the rest, on two 10 mm AWG 32 wires with bare ends to solder: 8 ohms, 0.8 W rated and 1.0 W for one minute at most, resonance 950 Hz in the box, 92 dB at 0.8 W and 0.1 m. For a slim handheld that has the width but not the depth for a speaker." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Dragonstate" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "HDK-151108ZA-BOX2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C22376122" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HDK-151108ZA-BOX2_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HDK-151108ZA-BOX2_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,187 @@
+(footprint "Potentiometer_Alps_RD712A_Slide_Vertical"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Potentiometer_Alps_RD712A_Slide_Vertical. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "RD712A, Alps RD7")
+	(property "Reference" "REF**"
+		(at 0 -3.9 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Potentiometer_Alps_RD712A_Slide_Vertical"
+		(at 0 7.45 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -5.8 -2.5)
+			(xy -0.5 -2.5)
+			(xy 0 -2)
+			(xy 0.5 -2.5)
+			(xy 5.8 -2.5)
+			(xy 5.8 6.5)
+			(xy -5.8 6.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -5.91 -2.61)
+		(end -3.66 -2.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.66 -2.61)
+		(end 5.91 -2.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.91 -2.61)
+		(end 5.91 -0.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.91 2.86)
+		(end 5.91 6.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.91 6.61)
+		(end 5.91 6.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.91 -2.61)
+		(end -5.91 -0.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.91 2.86)
+		(end -5.91 6.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 0 -3.21)
+			(xy -0.24 -3.54)
+			(xy 0.24 -3.54)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -6.05 -3.2)
+			(xy 6.05 -3.2)
+			(xy 6.05 6.75)
+			(xy -6.05 6.75)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "2" thru_hole circle
+		(at -2.5 -2.05)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "1" thru_hole circle
+		(at 0 -2.05)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at 2.5 -2.05)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "MP" thru_hole oval
+		(at -4.5 0.95)
+		(size 2.6 3.3)
+		(drill oval 1.8 2.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "MP" thru_hole oval
+		(at 4.5 0.95)
+		(size 2.6 3.3)
+		(drill oval 1.8 2.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Potentiometer_Alps_RD712A_Slide_Vertical.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

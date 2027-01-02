@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "PESD0603V05"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "PESD0603V05" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:D_0603_1608Metric_DOWO_BodyDarkBrown" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8602938819712856064" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Bidirectional 5 V ESD suppressor in a 0603 chip for high-speed links and antenna conductors. It adds 0.05 pF typical at 10 MHz and the typical residual clamp is 35 V on an 8 kV contact discharge. Its two ends are interchangeable." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "DOWO" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "PESD0603V05" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C19626257" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "PESD0603V05_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "PESD0603V05_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "T1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "T2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

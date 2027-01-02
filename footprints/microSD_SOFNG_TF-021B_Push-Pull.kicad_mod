@@ -1,0 +1,191 @@
+(footprint "microSD_SOFNG_TF-021B_Push-Pull"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "microSD_SOFNG_TF-021B_Push-Pull. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "TF-021B TF-021B-H265")
+	(property "Reference" "REF**"
+		(at 0 -6.45 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "microSD_SOFNG_TF-021B_Push-Pull"
+		(at 0 1.12 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -5.375 -5.5)
+			(xy 4.975 -5.5)
+			(xy 5.975 -4.5)
+			(xy 5.975 0)
+			(xy -5.375 0)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.3 -2.75 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -5.485 -5.61)
+		(end 6.085 -5.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.085 -5.61)
+		(end 6.085 -3.42)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.085 -1.5)
+		(end 6.085 0.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.165 0.11)
+		(end 6.085 0.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.485 -5.61)
+		(end -5.485 -3.89)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 3.675 -5.56)
+			(xy 3.435 -5.89)
+			(xy 3.915 -5.89)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -5.83 -5.08)
+			(xy -5.63 -5.08)
+			(xy -5.63 -5.75)
+			(xy 6.23 -5.75)
+			(xy 6.23 -5.08)
+			(xy 6.44 -5.08)
+			(xy 6.44 0.42)
+			(xy -5.83 0.42)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "8" smd rect
+		(at -3.85 -4.23)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at -2.75 -4.23)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at -1.65 -4.23)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at -0.55 -4.23)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 0.55 -4.23)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 1.65 -4.23)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 2.75 -4.23)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "1" smd rect
+		(at 3.85 -4.23)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at -5 -1.73)
+		(size 1.15 3.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at 5.46 -2.46)
+		(size 1.45 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/microSD_SOFNG_TF-021B_Push-Pull.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

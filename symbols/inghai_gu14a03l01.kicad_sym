@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "GU14A03L01-A26_ultrasonic_probe"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GU14A03L01-A26_ultrasonic_probe" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:GU14A03L01_Probe_D22mm_H18mm_Lead2500mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590169116272463872" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Closed-face 40 kHz ultrasonic probe of the car-bumper kind: a plastic body 19.9 mm across behind a Ø22 mm flange, 18 mm long in all, on a 2.5 m two-core cable with a plug. It sends and receives with one element: 110° by 70° beam, 2000 pF, bursts up to 140 V peak to peak, an echo of at least 200 mV in the maker's test, -40 to 80 °C." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "INGHAi" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "GU14A03L01-A26" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C242248" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "GU14A03L01-A26_ultrasonic_probe_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "GU14A03L01-A26_ultrasonic_probe_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

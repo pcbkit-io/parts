@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "TT_gearmotor__yellow__1_48_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TT_gearmotor__yellow__1_48_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Gearmotor_TT_70x22x18mm_Leads200mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.adafruit.com/product/3777" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The yellow TT gearmotor of robot car kits: a small brushed DC motor on a 1:48 plastic gearbox, 70 by 22 by 18 mm, its double-D output shaft out of both sides, two Ø3 mm holes through the gearbox for screws. 3 to 6 V, 150 mA unloaded, 90 rpm at 3 V and 200 rpm at 6 V; 200 mm leads. Sold by Adafruit (3777) and many others; turns the TT wheels." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "3777" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TT_gearmotor__yellow__1_48__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "TT_gearmotor__yellow__1_48__1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "M1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "M2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

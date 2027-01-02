@@ -1,0 +1,114 @@
+(footprint "BatteryContact_Keystone_5242_C_Dual_42.0x19.0mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "BatteryContact_Keystone_5242_C_Dual_42.0x19.0mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Keystone 5242")
+	(property "Reference" "REF**"
+		(at 0 -1.46 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BatteryContact_Keystone_5242_C_Dual_42.0x19.0mm"
+		(at 0 16.84 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -21 -0.51)
+			(xy 21 -0.51)
+			(xy 21 15.89)
+			(xy -21 15.89)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 7.69 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -21.11 -0.62)
+		(end 21.11 -0.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 21.11 -0.62)
+		(end 21.11 16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -21.11 16)
+		(end 21.11 16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -21.11 -0.62)
+		(end -21.11 16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -21.25 -0.76)
+			(xy 21.25 -0.76)
+			(xy 21.25 16.14)
+			(xy -21.25 16.14)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/BatteryContact_Keystone_5242_C_Dual_42.0x19.0mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

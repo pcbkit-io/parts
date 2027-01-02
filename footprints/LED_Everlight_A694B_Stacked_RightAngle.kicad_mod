@@ -1,0 +1,253 @@
+(footprint "LED_Everlight_A694B_Stacked_RightAngle"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "LED_Everlight_A694B_Stacked_RightAngle. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -8.53 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_Everlight_A694B_Stacked_RightAngle"
+		(at 0 4.87 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -2.15 3.92)
+			(xy -2.15 -5.08)
+			(xy -1.29904 -6.81077)
+			(xy -1.19003 -6.9781)
+			(xy -1.06066 -7.12939)
+			(xy -0.91314 -7.26209)
+			(xy -0.75 -7.37388)
+			(xy -0.57402 -7.46289)
+			(xy -0.38823 -7.52758)
+			(xy -0.19579 -7.56684)
+			(xy 0 -7.58)
+			(xy 0.19579 -7.56684)
+			(xy 0.38823 -7.52758)
+			(xy 0.57402 -7.46289)
+			(xy 0.75 -7.37388)
+			(xy 0.91314 -7.26209)
+			(xy 1.06066 -7.12939)
+			(xy 1.19003 -6.9781)
+			(xy 1.29904 -6.81077)
+			(xy 2.15 -5.08)
+			(xy 2.15 3.92)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy 2.15 0.768031)
+			(xy 1.864928 0.857259)
+			(xy 2.15 1.768031)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -1.83 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 2.26 -5.105579)
+		(end 2.26 -1.147494)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.26 1.151393)
+		(end 2.26 1.391277)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.26 3.690164)
+		(end 2.26 4.03)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.26 4.03)
+		(end -2.26 4.03)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.26 4.03)
+		(end -2.26 3.690164)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.26 1.391277)
+		(end -2.26 1.151393)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.26 -1.147494)
+		(end -2.26 -5.105579)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.26 -5.105579)
+		(end -1.394827 -6.865256)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start -1.394827 -6.865256)
+		(mid 0 -7.690248)
+		(end 1.394827 -6.865256)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.394827 -6.865256)
+		(end 2.26 -5.105579)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 2.405 0)
+			(xy 2.735 -0.24)
+			(xy 2.735 0.24)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 0.22931 -7.815151)
+			(xy 0.454617 -7.769186)
+			(xy 0.671976 -7.693504)
+			(xy 0.877635 -7.589482)
+			(xy 1.068067 -7.458991)
+			(xy 1.240025 -7.304308)
+			(xy 1.390614 -7.128203)
+			(xy 1.516739 -6.934603)
+			(xy 2.4 -5.138135)
+			(xy 2.4 4.17)
+			(xy -2.4 4.17)
+			(xy -2.4 -5.138135)
+			(xy -1.516739 -6.934603)
+			(xy -1.390614 -7.128203)
+			(xy -1.240025 -7.304308)
+			(xy -1.068067 -7.458991)
+			(xy -0.877635 -7.589482)
+			(xy -0.671976 -7.693504)
+			(xy -0.454617 -7.769186)
+			(xy -0.22931 -7.815151)
+			(xy 0 -7.830564)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole rect
+		(at 1.27 0)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at -1.27 0)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at 1.27 2.54)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole circle
+		(at -1.27 2.54)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/LED_Everlight_A694B_Stacked_RightAngle.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

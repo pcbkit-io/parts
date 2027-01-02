@@ -1,0 +1,114 @@
+(footprint "LinearActuator_Glideforce_LightDuty_150mm_Potentiometer_L297mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "LinearActuator_Glideforce_LightDuty_150mm_Potentiometer_L297mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Glideforce LACT and GF23 light-duty actuator, 150 mm stroke, with potentiometer")
+	(property "Reference" "REF**"
+		(at 0 -29.23 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LinearActuator_Glideforce_LightDuty_150mm_Potentiometer_L297mm"
+		(at 0 21.97 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -306 -28.28)
+			(xy 8 -28.28)
+			(xy 8 21.02)
+			(xy -306 21.02)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -149 -3.63 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -306.11 -28.39)
+		(end 8.11 -28.39)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 8.11 -28.39)
+		(end 8.11 21.13)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -306.11 21.13)
+		(end 8.11 21.13)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -306.11 -28.39)
+		(end -306.11 21.13)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -306.25 -28.53)
+			(xy 8.25 -28.53)
+			(xy 8.25 21.27)
+			(xy -306.25 21.27)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/LinearActuator_Glideforce_LightDuty_150mm_Potentiometer_L297mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "JL5EDGVHC-7.62"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "JL5EDGVHC-7.62" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:TerminalBlock_JILN_JL5EDGVHC-7.62_1x02_P7.62mm_Vertical" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590226990499463168" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Green vertical 7.62 mm pluggable terminal-block header for power, 41 A at 630 V under IEC (300 V under UL): the cable plug goes in from above, and every pole has three pins in the board. 29 mm high. For motor, mains and battery wiring that unplugs." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "JILN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "JL5EDGVHC-76202G01" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C2962916" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "JL5EDGVHC-7.62_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "JL5EDGVHC-7.62_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

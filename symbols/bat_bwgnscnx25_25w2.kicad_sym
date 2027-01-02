@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BWGNSCNX25-25W2"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BWGNSCNX25-25W2" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_BAT_BWGNSCNX25-25W2_25x25x2mm_Feed1P" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756570408319627264" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A thin passive GPS and BeiDou patch antenna, a ceramic plate of 25 by 25 mm and 2 mm thick with one feed pin and tape beneath: 1575 and 1561 MHz (±5), right-hand circular, 50 Ω, VSWR under 3, 1 dBi typical and 34 to 45 % efficient. For a flat device with a large ground plane, where the 4 mm plate does not fit." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "BAT WIRELESS" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BWGNSCNX25-25W2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C784397" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BWGNSCNX25-25W2_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "BWGNSCNX25-25W2_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "ANT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

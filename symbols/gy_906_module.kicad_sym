@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "GY-906_MLX90614_Infrared_Thermometer_Module"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GY-906_MLX90614_Infrared_Thermometer_Module" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:gy_906_module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://protosupplies.com/product/gy-906-mlx90614-non-contact-precision-thermometer-module/" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The 17 by 11.4 mm blue GY-906 breakout of the MLX90614 non-contact infrared thermometer in its TO-39 can (the BAA part with a 90 degree field of view on the sold board): object temperature from -70 to 380 C and the chip's own temperature over I2C/SMBus, with a 3 V regulator so 3.3 V or 5 V serves it and 4.7 kohm pull-ups on SDA and SCL. Four holes at 2.54 mm for VIN, GND, SCL and SDA; two 3 mm mounting holes. It measures a surface from a few centimetres away, for thermostats, food and machine temperatures." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "GY-906" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "GY-906_MLX90614_Infrared_Thermometer_Module_0_1"
+			(rectangle (start -7.62 7.62) (end 7.62 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "GY-906_MLX90614_Infrared_Thermometer_Module_1_1"
+			(pin input line (at -10.16 0 0) (length 2.54) (name "SCL" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 10.16 0 180) (length 2.54) (name "SDA" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

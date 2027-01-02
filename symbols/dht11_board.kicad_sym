@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "DHT11_temperature_and_humidity_module"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "DHT11_temperature_and_humidity_module" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:DHT11_Module_28x12.5mm_1x03_P2.54mm_Horizontal" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://components101.com/sensors/dht11-temperature-sensor" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Pin order unconfirmed. Check the manufacturer's pin diagram before fabrication. The common black 3-pin DHT11 board, 28 by 12.5 mm: the Aosong DHT11 lying flat with its grille up (0 to 50 °C and 20 to 90 %RH on a one-wire serial line), the data line's pull-up and a filter capacitor under it, one 3.0 mm hole and a 3-way 2.54 mm header bent out of one end (+, out, -). 3.5 to 5.5 V. The temperature and humidity sensor of Arduino weather stations; the pull-up on the board means it wires straight to a pin." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "DHT11 module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "DHT11_temperature_and_humidity_module_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "DHT11_temperature_and_humidity_module_1_1"
+			(pin bidirectional line (at 7.62 0 180) (length 2.54) (name "DATA" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "VCC" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

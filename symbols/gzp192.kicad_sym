@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "GZP192"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GZP192" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Sencoch_GZP192_SIP-4_29.3x10.3mm_P2.54mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603103089377492992" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Pressure sensor with two long barbed ports for the difference between two gases, its zero, span and drift trimmed inside: 0 to 40 mV on a 10 V supply for 10, 50, 100 or 200 kPa. A black plate 29 mm wide with two screw holes and four pins in a row. For breath flow, filters and suction, before an instrumentation amplifier or a bridge converter." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "GZP192_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "GZP192_1_1"
+			(pin output line (at 7.62 2.54 180) (length 2.54) (name "VOUT+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin output line (at 7.62 0 180) (length 2.54) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 12.7 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

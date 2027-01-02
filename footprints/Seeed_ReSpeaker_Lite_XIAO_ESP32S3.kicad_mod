@@ -1,0 +1,304 @@
+(footprint "Seeed_ReSpeaker_Lite_XIAO_ESP32S3"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Seeed_ReSpeaker_Lite_XIAO_ESP32S3. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ReSpeaker Lite with XIAO ESP32S3 Seeed 110061601")
+	(property "Reference" "REF**"
+		(at 0 -17.96 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Seeed_ReSpeaker_Lite_XIAO_ESP32S3"
+		(at 0 17.96 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -42.752 -17.0035)
+			(xy 42.59 -17.0035)
+			(xy 42.59 17.0035)
+			(xy -42.752 17.0035)
+			(xy -42.752 8.112)
+			(xy -42.252 7.612)
+			(xy -42.752 7.112)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.081 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -42.862 -17.1135)
+		(end 42.7 -17.1135)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 42.7 -17.1135)
+		(end 42.7 17.1135)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -42.862 17.1135)
+		(end 42.7 17.1135)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -42.862 -17.1135)
+		(end -42.862 17.1135)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -42.812 7.612)
+			(xy -43.142 7.372)
+			(xy -43.142 7.852)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -43.01 -17.26)
+			(xy 42.84 -17.26)
+			(xy 42.84 17.26)
+			(xy -43.01 17.26)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole rect
+		(at -38.082 7.612)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at -35.542 7.612)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at -33.002 7.612)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole circle
+		(at -30.462 7.612)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "5" thru_hole circle
+		(at -27.922 7.612)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "6" thru_hole circle
+		(at -25.382 7.612)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "7" thru_hole circle
+		(at -22.842 7.612)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "14" thru_hole circle
+		(at -38.082 -7.629)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "13" thru_hole circle
+		(at -35.542 -7.629)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "12" thru_hole circle
+		(at -33.002 -7.629)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "11" thru_hole circle
+		(at -30.462 -7.629)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "10" thru_hole circle
+		(at -27.922 -7.629)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "9" thru_hole circle
+		(at -25.382 -7.629)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "8" thru_hole circle
+		(at -22.842 -7.629)
+		(size 1.5 1.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "15" thru_hole rect
+		(at -22.53 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "16" thru_hole circle
+		(at -24.53 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "17" thru_hole circle
+		(at -26.53 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "18" thru_hole circle
+		(at -28.53 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "19" thru_hole circle
+		(at -30.53 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "20" thru_hole circle
+		(at -32.53 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "21" thru_hole circle
+		(at -34.53 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "22" thru_hole circle
+		(at -36.53 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "23" thru_hole rect
+		(at -10.787 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "24" thru_hole circle
+		(at -12.787 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "25" thru_hole circle
+		(at -14.787 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "26" thru_hole circle
+		(at -16.787 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "27" thru_hole circle
+		(at -18.787 15.212)
+		(size 1.4 1.4)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole circle
+		(at -38.52 -14.578)
+		(size 2.2 2.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole circle
+		(at 19.19 14.342)
+		(size 2.2 2.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Seeed_ReSpeaker_Lite_XIAO_ESP32S3.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

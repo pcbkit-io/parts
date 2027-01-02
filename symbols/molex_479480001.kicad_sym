@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "479480001"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "479480001" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_Molex_47948-0001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://datasheet.octopart.com/47948-0001-Molex-datasheet-138898007.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Molex 479480001 is a 2.4 GHz surface-mount MID chip antenna for a radio on a small PCB. The antenna is 3.20 mm square and 4.00 mm high, with one feed and three mechanical solder lands. Molex specifies its board geometry and matching trace on a 0.80 mm PCB." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Molex" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "479480001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C152351" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "479480001_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "479480001_1_1"
+			(pin passive line (at -7.62 5.08 0) (length 2.54) (name "FEED" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -10.16 90) (length 2.54) (name "MOUNT" (effects (font (size 1.27 1.27)))) (number "MP" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

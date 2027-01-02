@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "GSPK1915056BOXR-6R0.8W-L50S-1.25T"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GSPK1915056BOXR-6R0.8W-L50S-1.25T" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_INGHAi_GSPK1915056BOXR-6R0.8W-L50S-1.25T_15x19mm_Leads50mm_51021" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603350554298884096" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "INGHAi GSPK1915056BOXR, a micro speaker built into its own closed box of 19 by 15 by 5.6 mm, the sound leaving by two slots in one side, on a 50 mm twisted lead with a 2-way 1.25 mm plug: 6 ohms, 0.8 W rated and 1.0 W at most, resonance 880 Hz, 82 dB at 1 W and 0.1 m. It needs no back volume from the enclosure: lay it in a wearable, a tracker or a slim handheld and plug it in." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "INGHAi" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "GSPK1915056BOXR-6R0.8W-L50S-1.25T" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C22447100" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "GSPK1915056BOXR-6R0.8W-L50S-1.25T_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "GSPK1915056BOXR-6R0.8W-L50S-1.25T_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

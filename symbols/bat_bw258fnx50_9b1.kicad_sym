@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BW258FNX50-9B1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BW258FNX50-9B1" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_BAT_BW258FNX50-9B1_50.2x8.4mm_Cable120mm_IPEX1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756658881508315136" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A dual-band Wi-Fi stick-on antenna, a slim flexible black plate of 50.2 by 8.4 mm with 120 mm of thin coaxial cable and an IPEX-1 (U.FL, MHF1) plug: 2400 to 2500 and 5150 to 5850 MHz, 50 Ω, VSWR under 2, 3.4 dBi typical (1.7 to 2.9 dBi measured) and 54 to 71 % efficient. For a 2.4 and 5 GHz Wi-Fi module in a plastic case." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "BAT WIRELESS" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BW258FNX50-9B1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C496566" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BW258FNX50-9B1_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "BW258FNX50-9B1_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "ANT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

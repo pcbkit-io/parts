@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "GU1209C-40TR_ultrasonic_transceiver"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GU1209C-40TR_ultrasonic_transceiver" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Ultrasonic_D12.6mm_H9.5mm_P8.3mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588888168397070337" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Open 40 kHz ultrasonic transducer that both sends and receives, in an aluminium can 12.6 mm across and 9.5 mm deep with a mesh face and two 0.7 mm leads 8.3 mm apart. One is enough for a ranger: 0.1 to 12 m by the sheet, at least 110 dB at 30 cm on 10 Vrms, at least -75 dB sensitivity (per 10 V/µbar), a 65° beam at -6 dB, up to 20 Vrms at 40 kHz." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "INGHAi" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "GU1209C-40TR" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C242180" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "GU1209C-40TR_ultrasonic_transceiver_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "GU1209C-40TR_ultrasonic_transceiver_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

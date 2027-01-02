@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "5011"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "5011" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Keystone_5011_Multipurpose_Test_Loop" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588897715900465152" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Keystone black through-hole test point with a tall snap-in phosphor-bronze loop. The silver-plated loop is 8.1 mm tall on a 3.0 mm nylon base, 11.3 mm above the board in all, to accept a probe hook or clip in a dense assembly. It snaps into a 1.6 mm hole." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Keystone" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "5011" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C238127" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "5011_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "5011_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "TEST" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

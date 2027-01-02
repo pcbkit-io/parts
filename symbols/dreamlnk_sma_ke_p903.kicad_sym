@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "SMA-KE-P903"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "SMA-KE-P903" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:SMA_DreamLNK_SMA-KE-P903_EdgeMount_Bulkhead" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "http://jrrorwxhriorom5p.ldycdn.com/SMA-KE-P903+11.5%E7%89%99%E5%A4%96%E8%9E%BA%E7%BA%B9%E6%AF%8D%E9%92%88SMA%E2%80%94KE%E7%9B%B4%E8%A7%92%EF%BC%88180%E5%BA%A6%EF%BC%89P%E5%81%8F%E4%BD%8D%E5%9B%9B%E8%A7%92+V1.0-aidloBpoKprRoiSklpjollkj.pdf?dp=" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "DreamLNK's SMA jack for the edge of a board and a panel: gold-plated brass, a socket in the middle and an 11.5 mm threaded barrel outside, with nut and washer. Its four legs straddle a 1.6 mm board and the barrel leaves straight out through the case's wall. 50 ohm, DC to 3 GHz." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "DreamLNK" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "SMA-KE-P903" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C914558" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "SMA-KE-P903_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "SMA-KE-P903_1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "SIG" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

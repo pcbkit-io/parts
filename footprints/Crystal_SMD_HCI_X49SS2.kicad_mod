@@ -1,0 +1,172 @@
+(footprint "Crystal_SMD_HCI_X49SS2"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Crystal_SMD_HCI_X49SS2. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -3.3 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Crystal_SMD_HCI_X49SS2"
+		(at 0 3.3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -5.7 0.4)
+			(xy -5.4208 -0.6018)
+			(xy -5.1885 -1.1625)
+			(xy -4.819 -1.644)
+			(xy -4.3375 -2.0135)
+			(xy -3.7768 -2.2458)
+			(xy -3.175 -2.325)
+			(xy 5.7 -2.35)
+			(xy 5.7 -0.4)
+			(xy 5.4208 0.6018)
+			(xy 5.1885 1.1625)
+			(xy 4.819 1.644)
+			(xy 4.3375 2.0135)
+			(xy 3.7768 2.2458)
+			(xy 3.175 2.325)
+			(xy -5.7 2.35)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -5.81 2.46031)
+		(end -5.81 1.063438)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start -5.364298 -1.06698)
+		(mid -4.469349 -2.063628)
+		(end -3.182361 -2.43498)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.182361 -2.43498)
+		(end 5.81 -2.46031)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.81 -2.46031)
+		(end 5.81 -1.063438)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start 5.364298 1.06698)
+		(mid 4.469349 2.063628)
+		(end 3.182361 2.43498)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.182361 2.43498)
+		(end -5.81 2.46031)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 5.95 -1.05)
+			(xy 7.95 -1.05)
+			(xy 7.95 1.05)
+			(xy 5.505716 1.05)
+			(xy 5.406867 1.288591)
+			(xy 4.997301 1.822301)
+			(xy 4.463591 2.231867)
+			(xy 3.842067 2.489366)
+			(xy 3.191731 2.574954)
+			(xy -5.95 2.600705)
+			(xy -5.95 1.05)
+			(xy -7.95 1.05)
+			(xy -7.95 -1.05)
+			(xy -5.505716 -1.05)
+			(xy -5.406867 -1.288591)
+			(xy -4.997301 -1.822301)
+			(xy -4.463591 -2.231867)
+			(xy -3.842067 -2.489366)
+			(xy -3.191731 -2.574954)
+			(xy 5.95 -2.600705)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -4.95 0)
+		(size 5.5 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 4.95 0)
+		(size 5.5 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Crystal_SMD_HCI_X49SS2.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

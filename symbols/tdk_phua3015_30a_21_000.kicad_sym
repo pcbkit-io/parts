@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "PHUA3015-30A-21-000"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "PHUA3015-30A-21-000" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:PiezoHaptic_TDK_PHUA3015-30A-21-000_15x30mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8558031072131899392" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "TDK PiezoHapt haptic actuator, a piezo element on a metal plate 15 by 30 mm and only 0.3 mm thick, for wearables and small devices. Glued by its plate, it bends the surface it sits on: a click that answers at once, or any vibration pattern. It takes 12 V peak to peak (±6 V), far less than other piezo haptics, by a 12 mm flexible circuit. Neither a motor driver nor DC will do." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "TDK" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "PHUA3015-30A-21-000" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C17525640" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "PHUA3015-30A-21-000_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "PHUA3015-30A-21-000_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

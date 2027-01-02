@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"dsl14","maker":"Hongjiacheng","name":"DSL14","packages":[["D_SOD-123F",{"frame":[140.993,0.0,0.377],"high":[2.2,0.9,1.129],"low":[-2.2,-0.9,0.0]}]],"summary":"1 A Schottky rectifier in SOD-123FL, 40 to 60 V by the variant: a low-drop 1 A diode in the SOD-123FL: 0.45 V at 1 A at 40 V","symbols":["DSL14","DSL16"]}

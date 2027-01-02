@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Mini_submersible_water_pump_3-4.5_V__horizontal__JT-DC3W__Adafruit_4546_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Mini_submersible_water_pump_3-4.5_V__horizontal__JT-DC3W__Adafruit_4546_" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Pump_Submersible_JT-DC3W_Horizontal_D23.9x42.6mm_Leads1000mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4546/4546_C14438-001+horizontal+pump+specs.jpg" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The small white submersible DC pump of plant-watering and fountain projects: a brushed motor in a Ø23.9 by 42.6 mm sealed body (IP68) turning an impeller, water in through the Ø5 intake in its end and out of a 7.45 mm outlet for a 6 mm ID tube; 3 V at 0.12 A lifts 0.35 m at 80 L/h, 4.5 V 0.55 m at 100 L/h. On 1 m red and black leads, switched by a MOSFET or a relay from a microcontroller." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Mini_submersible_water_pump_3-4.5_V__horizontal__JT-DC3W__Adafruit_4546__0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Mini_submersible_water_pump_3-4.5_V__horizontal__JT-DC3W__Adafruit_4546__1_1"
+			(pin passive line (at 0 7.62 270) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

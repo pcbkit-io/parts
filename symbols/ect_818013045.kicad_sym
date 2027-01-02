@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "818013045_spring_contact"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "818013045_spring_contact" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Contact_ECT_818013045_2.7x1.1mm_H1.75mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589809014227181568" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "ECT's surface-mount antenna spring of gold-plated stainless steel, 2.7 by 1.1 mm and 1.75 mm high when free, which joins a board to an antenna or a shield above it. Made to be pressed to 1.0 mm, between 0.9 and 1.2 mm; 2 A and 10 V DC." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "ECT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "ECT818013045" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C729402" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "818013045_spring_contact_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "818013045_spring_contact_1_1"
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "CONTACT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

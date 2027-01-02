@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Feetech_STS3215_serial_bus_servo"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Feetech_STS3215_serial_bus_servo" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Feetech_STS3215_Servo_45.2x24.7x35mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://files.seeedstudio.com/products/Feetech/108090023_STS3215-C001_Datasheet.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Feetech's STS3215 (C001), the 7.4 V bus servo of SO-100 and SO-101 arms: 19.5 kg·cm stalled at 7.4 V (16.5 at 6 V), 1:345 metal gears, 0.192 s per 60° unloaded, a 12-bit magnetic encoder reading its whole turn (4096 steps over 360°), its position, speed, load, voltage, current and temperature read back. Many share one half-duplex TTL serial wire (IDs 0 to 253, 38.4 kbit/s to 1 Mbit/s): two 3-way 5264 sockets in its bottom, in parallel, take the chain's cable in and out. A 45.2 by 24.7 by 35 mm glass-filled nylon case with an output spline (25 teeth, Ø5.9, M3) and a back hub for a second horn, 55 g." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Feetech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "STS3215-C001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Feetech_STS3215_serial_bus_servo_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Feetech_STS3215_serial_bus_servo_1_1"
+			(pin bidirectional line (at -7.62 0 0) (length 2.54) (name "SIG" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "V+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

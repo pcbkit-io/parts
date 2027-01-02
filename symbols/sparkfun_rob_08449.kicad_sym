@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ROB-08449"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ROB-08449" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:VibrationMotor_Yuesui_ROB-08449_D10mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8602722635314700288" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "SparkFun flat coin vibration motor, 10 mm across and 3.4 mm high (3.55 mm with its tape), brushed 3 V DC with an eccentric mass inside its metal case: 13000 rpm, at most 60 mA running. It is stuck down by its adhesive tape and wired by two 45 mm AWG32 leads, red plus and blue minus." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "SparkFun" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "ROB-08449" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C17555028" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ROB-08449_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ROB-08449_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

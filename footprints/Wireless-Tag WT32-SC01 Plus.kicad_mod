@@ -1,0 +1,209 @@
+(footprint "Wireless-Tag WT32-SC01 Plus"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Wireless-Tag WT32-SC01 Plus. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "WT32-SC01 PLUS ZX3D50CE08S-USRC-4832 ZX3D50CE02S-USRC-4832")
+	(property "Reference" "REF**"
+		(at 0 -30.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Wireless-Tag WT32-SC01 Plus"
+		(at 0 30.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -46 -30)
+			(xy 46 -30)
+			(xy 46 30)
+			(xy -46 30)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -46.11 -30.11)
+		(end 46.11 -30.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 46.11 -30.11)
+		(end 46.11 30.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -46.11 30.11)
+		(end 46.11 30.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -46.11 -30.11)
+		(end -46.11 30.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -46.25 -30.25)
+			(xy 46.25 -30.25)
+			(xy 46.25 30.25)
+			(xy -46.25 30.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "j5.1" smd rect
+		(at 27.0574 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j5.2" smd rect
+		(at 25.8074 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j5.3" smd rect
+		(at 24.5574 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j5.4" smd rect
+		(at 23.3074 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j5.5" smd rect
+		(at 22.0574 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j5.6" smd rect
+		(at 20.8074 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j5.7" smd rect
+		(at 19.5574 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j5.8" smd rect
+		(at 18.3074 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j3.1" smd rect
+		(at 10.452 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j3.2" smd rect
+		(at 9.202 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j3.3" smd rect
+		(at 7.952 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j3.4" smd rect
+		(at 6.702 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j3.5" smd rect
+		(at 5.452 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j3.6" smd rect
+		(at 4.202 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j3.7" smd rect
+		(at 2.952 15.2843)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j7.1" smd rect
+		(at -20.8078 -2.3505)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j7.2" smd rect
+		(at -20.8078 -3.6005)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j7.3" smd rect
+		(at -20.8078 -4.8505)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "j7.4" smd rect
+		(at -20.8078 -6.1005)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Wireless-Tag WT32-SC01 Plus.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

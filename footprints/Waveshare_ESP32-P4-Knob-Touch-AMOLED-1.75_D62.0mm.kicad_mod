@@ -1,0 +1,466 @@
+(footprint "Waveshare_ESP32-P4-Knob-Touch-AMOLED-1.75_D62.0mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Waveshare_ESP32-P4-Knob-Touch-AMOLED-1.75_D62.0mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Waveshare ESP32-P4-Knob-Touch-AMOLED-1.75")
+	(property "Reference" "REF**"
+		(at 0 -31.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Waveshare_ESP32-P4-Knob-Touch-AMOLED-1.75_D62.0mm"
+		(at 0 31.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -31 0)
+			(xy -30.52904 -5.383094)
+			(xy -29.130471 -10.602624)
+			(xy -26.846788 -15.5)
+			(xy -23.747378 -19.926416)
+			(xy -19.926416 -23.747378)
+			(xy -16.720082 -26.921346)
+			(xy -12.46243 -29.137739)
+			(xy -5.383094 -30.52904)
+			(xy 0 -31)
+			(xy 5.383094 -30.52904)
+			(xy 10.602624 -29.130471)
+			(xy 15.5 -26.846788)
+			(xy 19.926416 -23.747378)
+			(xy 23.747378 -19.926416)
+			(xy 26.846788 -15.5)
+			(xy 29.130471 -10.602624)
+			(xy 30.52904 -5.383094)
+			(xy 31 0)
+			(xy 30.52904 5.383094)
+			(xy 29.130471 10.602624)
+			(xy 26.846788 15.5)
+			(xy 23.747378 19.926416)
+			(xy 19.926416 23.747378)
+			(xy 15.5 26.846788)
+			(xy 10.602624 29.130471)
+			(xy 5.383094 30.52904)
+			(xy 0 31)
+			(xy -5.383094 30.52904)
+			(xy -10.602624 29.130471)
+			(xy -15.5 26.846788)
+			(xy -19.926416 23.747378)
+			(xy -23.747378 19.926416)
+			(xy -26.846788 15.5)
+			(xy -29.130471 10.602624)
+			(xy -30.52904 5.383094)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -16.785639 -27.011231)
+		(end -12.499178 -29.242621)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.499178 -29.242621)
+		(end -5.398538 -30.638109)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.398538 -30.638109)
+		(end 0 -31.11042)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 -31.11042)
+		(end 5.402268 -30.637783)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.402268 -30.637783)
+		(end 10.64039 -29.234232)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.64039 -29.234232)
+		(end 15.55521 -26.942415)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 15.55521 -26.942415)
+		(end 19.997393 -23.831965)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 19.997393 -23.831965)
+		(end 23.831965 -19.997393)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 23.831965 -19.997393)
+		(end 26.942415 -15.55521)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 26.942415 -15.55521)
+		(end 29.234232 -10.64039)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 29.234232 -10.64039)
+		(end 30.637783 -5.402268)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 30.637783 -5.402268)
+		(end 31.11042 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 31.11042 0)
+		(end 30.637783 5.402268)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 30.637783 5.402268)
+		(end 29.234232 10.64039)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 29.234232 10.64039)
+		(end 26.942415 15.55521)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 26.942415 15.55521)
+		(end 23.831965 19.997393)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 23.831965 19.997393)
+		(end 19.997393 23.831965)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 19.997393 23.831965)
+		(end 15.55521 26.942415)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 15.55521 26.942415)
+		(end 10.64039 29.234232)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.64039 29.234232)
+		(end 5.402268 30.637783)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.402268 30.637783)
+		(end 0 31.11042)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 31.11042)
+		(end -5.402268 30.637783)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.402268 30.637783)
+		(end -10.64039 29.234232)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -10.64039 29.234232)
+		(end -15.55521 26.942415)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -15.55521 26.942415)
+		(end -19.997393 23.831965)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -19.997393 23.831965)
+		(end -23.831965 19.997393)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -23.831965 19.997393)
+		(end -26.942415 15.55521)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -26.942415 15.55521)
+		(end -29.234232 10.64039)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -29.234232 10.64039)
+		(end -30.637783 5.402268)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -30.637783 5.402268)
+		(end -31.11042 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -31.11042 0)
+		(end -30.637783 -5.402268)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -30.637783 -5.402268)
+		(end -29.234232 -10.64039)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -29.234232 -10.64039)
+		(end -26.942415 -15.55521)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -26.942415 -15.55521)
+		(end -23.831965 -19.997393)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -23.831965 -19.997393)
+		(end -20.004 -23.825357)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -20.004 -23.825357)
+		(end -16.785639 -27.011231)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 5.426672 -30.776182)
+			(xy 10.688456 -29.366292)
+			(xy 15.625477 -27.064121)
+			(xy 20.087727 -23.939621)
+			(xy 23.939621 -20.087727)
+			(xy 27.064121 -15.625477)
+			(xy 29.366292 -10.688456)
+			(xy 30.776182 -5.426672)
+			(xy 31.250955 0)
+			(xy 30.776182 5.426672)
+			(xy 29.366292 10.688456)
+			(xy 27.064121 15.625477)
+			(xy 23.939621 20.087727)
+			(xy 20.087727 23.939621)
+			(xy 15.625477 27.064121)
+			(xy 10.688456 29.366292)
+			(xy 5.426672 30.776182)
+			(xy 0 31.250955)
+			(xy -5.426672 30.776182)
+			(xy -10.688456 29.366292)
+			(xy -15.625477 27.064121)
+			(xy -20.087727 23.939621)
+			(xy -23.939621 20.087727)
+			(xy -27.064121 15.625477)
+			(xy -29.366292 10.688456)
+			(xy -30.776182 5.426672)
+			(xy -31.250955 0)
+			(xy -30.776182 -5.426672)
+			(xy -29.366292 -10.688456)
+			(xy -27.064121 -15.625477)
+			(xy -23.939621 -20.087727)
+			(xy -20.102744 -23.924603)
+			(xy -16.869075 -27.125631)
+			(xy -12.545949 -29.376107)
+			(xy -5.418194 -30.776924)
+			(xy 0 -31.250955)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Waveshare_ESP32-P4-Knob-Touch-AMOLED-1.75_D62.0mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

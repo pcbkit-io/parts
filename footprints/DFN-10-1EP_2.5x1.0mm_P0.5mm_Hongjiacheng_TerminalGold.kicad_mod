@@ -1,0 +1,168 @@
+(footprint "DFN-10-1EP_2.5x1.0mm_P0.5mm_Hongjiacheng_TerminalGold"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "DFN-10-1EP_2.5x1.0mm_P0.5mm_Hongjiacheng_TerminalGold. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "DFN2510-10L DFN2510-10 DFN2510 DFN-10 2.5x1.0 DFN2.5x1.0-10")
+	(property "Reference" "REF**"
+		(at 0 -2.2 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DFN-10-1EP_2.5x1.0mm_P0.5mm_Hongjiacheng_TerminalGold"
+		(at 0 2.2 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -0.5 -1)
+			(xy -0.25 -1.25)
+			(xy 0.5 -1.25)
+			(xy 0.5 1.25)
+			(xy -0.5 1.25)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.416667 0.416667)
+				(thickness 0.0625)
+			)
+		)
+	)
+	(fp_line
+		(start -0.61 -1.36)
+		(end 0.61 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.61 1.36)
+		(end 0.61 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.275 -1.31)
+			(xy -1.515 -1.64)
+			(xy -1.035 -1.64)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.03 -1.35)
+			(xy -0.75 -1.35)
+			(xy -0.75 -1.5)
+			(xy 0.75 -1.5)
+			(xy 0.75 -1.35)
+			(xy 1.03 -1.35)
+			(xy 1.03 1.35)
+			(xy 0.75 1.35)
+			(xy 0.75 1.5)
+			(xy -0.75 1.5)
+			(xy -0.75 1.35)
+			(xy -1.03 1.35)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -0.4375 -1)
+		(size 0.675 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -0.4375 -0.5)
+		(size 0.675 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -0.4375 0)
+		(size 0.675 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at -0.4375 0.5)
+		(size 0.675 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at -0.4375 1)
+		(size 0.675 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 0.4375 1)
+		(size 0.675 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at 0.4375 0.5)
+		(size 0.675 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at 0.4375 0)
+		(size 0.675 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at 0.4375 -0.5)
+		(size 0.675 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at 0.4375 -1)
+		(size 0.675 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/DFN-10-1EP_2.5x1.0mm_P0.5mm_Hongjiacheng_TerminalGold.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

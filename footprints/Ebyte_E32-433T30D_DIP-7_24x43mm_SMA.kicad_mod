@@ -1,0 +1,194 @@
+(footprint "Ebyte_E32-433T30D_DIP-7_24x43mm_SMA"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Ebyte_E32-433T30D_DIP-7_24x43mm_SMA. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ebyte_e32_433t30d")
+	(property "Reference" "REF**"
+		(at 0 -22.45 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Ebyte_E32-433T30D_DIP-7_24x43mm_SMA"
+		(at 0 34.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -12 -21.5)
+			(xy 11 -21.5)
+			(xy 12 -20.5)
+			(xy 12 34)
+			(xy -12 34)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 6.25 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -12.11 -21.61)
+		(end 12.11 -21.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 12.11 -21.61)
+		(end 12.11 34.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.11 34.11)
+		(end 12.11 34.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.11 -21.61)
+		(end -12.11 34.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 7.245 -21.56)
+			(xy 7.005 -21.89)
+			(xy 7.485 -21.89)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -12.25 -21.75)
+			(xy 12.25 -21.75)
+			(xy 12.25 34.25)
+			(xy -12.25 34.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole rect
+		(at 7.62 -20)
+		(size 1.5 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole oval
+		(at 5.08 -20)
+		(size 1.5 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole oval
+		(at 2.54 -20)
+		(size 1.5 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole oval
+		(at 0 -20)
+		(size 1.5 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "5" thru_hole oval
+		(at -2.54 -20)
+		(size 1.5 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "6" thru_hole oval
+		(at -5.08 -20)
+		(size 1.5 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "7" thru_hole oval
+		(at -7.62 -20)
+		(size 1.5 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "11" thru_hole oval
+		(at 7.8 18.5)
+		(size 1.5 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "10" thru_hole oval
+		(at 5.26 18.5)
+		(size 1.5 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "9" thru_hole oval
+		(at 2.72 18.5)
+		(size 1.5 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "8" thru_hole oval
+		(at 0.18 18.5)
+		(size 1.5 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Ebyte_E32-433T30D_DIP-7_24x43mm_SMA.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

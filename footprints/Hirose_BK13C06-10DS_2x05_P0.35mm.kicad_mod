@@ -1,0 +1,210 @@
+(footprint "Hirose_BK13C06-10DS_2x05_P0.35mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Hirose_BK13C06-10DS_2x05_P0.35mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "BK13C06-10DS/2-0.35V(800) BK13C06-10DS Hirose fine pitch receptacle")
+	(property "Reference" "REF**"
+		(at 0 -2 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Hirose_BK13C06-10DS_2x05_P0.35mm"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -1.99 -0.95)
+			(xy 1.99 -0.95)
+			(xy 1.99 0.95)
+			(xy -0.4625 0.95)
+			(xy -0.7 0.7125)
+			(xy -0.9375 0.95)
+			(xy -1.99 0.95)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.663333 0.663333)
+				(thickness 0.0995)
+			)
+		)
+	)
+	(fp_line
+		(start 2.1 -1.06)
+		(end 2.1 -0.78)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.1 0.78)
+		(end 2.1 1.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.1 -1.06)
+		(end -2.1 -0.78)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.1 0.78)
+		(end -2.1 1.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -0.7 1.31)
+			(xy -0.94 1.64)
+			(xy -0.46 1.64)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.38 -1.3)
+			(xy 2.38 -1.3)
+			(xy 2.38 1.3)
+			(xy -2.38 1.3)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -0.7 0.8875)
+		(size 0.18 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -0.35 0.8875)
+		(size 0.18 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 0 0.8875)
+		(size 0.18 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at 0.35 0.8875)
+		(size 0.18 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at 0.7 0.8875)
+		(size 0.18 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -0.7 -0.8875)
+		(size 0.18 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at -0.35 -0.8875)
+		(size 0.18 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 0 -0.8875)
+		(size 0.18 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at 0.35 -0.8875)
+		(size 0.18 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at 0.7 -0.8875)
+		(size 0.18 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1" smd rect
+		(at -2.015 0)
+		(size 0.215 1.04)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1" smd rect
+		(at -1.435 0.9325)
+		(size 0.75 0.235)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1" smd rect
+		(at -1.435 -0.9325)
+		(size 0.75 0.235)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P2" smd rect
+		(at 2.015 0)
+		(size 0.215 1.04)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P2" smd rect
+		(at 1.435 0.9325)
+		(size 0.75 0.235)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P2" smd rect
+		(at 1.435 -0.9325)
+		(size 0.75 0.235)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Hirose_BK13C06-10DS_2x05_P0.35mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

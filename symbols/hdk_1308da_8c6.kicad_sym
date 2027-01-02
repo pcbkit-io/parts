@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HDK-1308DA-8C6"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HDK-1308DA-8C6" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_Dragonstate_HDK-1308DA-8C6_D13mm_Leads100mm_51021" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603394481408389120" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Dragonstate HDK-1308DA-8C6, a 13 mm round dynamic speaker in a PBT case, 5.1 mm thick with its sponge ring and rear foam, on a 100 mm twisted pair with a 1.25 mm 51021-0200 plug: 8 ohms, 0.5 W rated and 0.8 W for one minute at most, resonance 950 Hz, 92 dB at 0.5 W and 0.1 m. A plug-in speaker for wearables, remotes and voice prompts." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Dragonstate" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "HDK-1308DA-8C6" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C24833952" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HDK-1308DA-8C6_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HDK-1308DA-8C6_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

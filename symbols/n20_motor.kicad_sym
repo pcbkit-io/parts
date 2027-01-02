@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "N20_micro_metal_gearmotor"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "N20_micro_metal_gearmotor" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Gearmotor_Micro_Metal_N20_12x10mm_L9mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.pololu.com/file/0J1487/pololu-micro-metal-gearmotors-rev-6-2.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The N20-size brushed DC gearmotor, a 12 by 10 mm can on a metal gearbox 9 mm long with a Ø3 mm D shaft 10 mm out and two M1.6 holes in its front plate, two solder tabs at the back. Sold in gear ratios from 5:1 to 1000:1 at 3 to 12 V; Pololu's micro metal gearmotors (6 V and 12 V) are the documented ones of the size. The small wheel and actuator motor of mini robots and locks." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Pololu" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "Micro Metal Gearmotor HPCB 6V" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "N20_micro_metal_gearmotor_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "N20_micro_metal_gearmotor_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "M1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "M2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

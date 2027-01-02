@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "DHT22__AM2302__Sensor_Module"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "DHT22__AM2302__Sensor_Module" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:dht22_module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588895288836689920" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The AM2302 (DHT22) temperature and humidity sensor on its small black three-pin board, as sold for Arduino and Raspberry Pi kits: the white vented sensor lies flat with its four leads bent down into the board's end, a 2.54 mm header (+, OUT, -) at the other end and one 2.6 mm mounting hole between them. 3.3 to 5.5 V, one data wire read every 2 s, -40 to 80 °C at ±0.5 °C and 0 to 99.9 %RH at ±2 %RH; the board carries the data line's pull-up and a supply capacitor, so no resistor is needed outside." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "DHT22 module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "DHT22__AM2302__Sensor_Module_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "DHT22__AM2302__Sensor_Module_1_1"
+			(pin bidirectional line (at 7.62 0 180) (length 2.54) (name "DATA" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "VCC" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

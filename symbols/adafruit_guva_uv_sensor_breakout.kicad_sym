@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Adafruit_Analog_UV_Light_Sensor_Breakout_-_GUVA-S12SD_1918"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Adafruit_Analog_UV_Light_Sensor_Breakout_-_GUVA-S12SD_1918" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:adafruit_guva_uv_sensor_breakout" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.adafruit.com/product/1918" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Adafruit's 10 by 19 mm analog UV breakout: a GUVA-S12SD UV-A photodiode read by an MCP6001 op-amp as a transimpedance amplifier, so the nanoamps of the diode come out as a volt-level voltage (4.3 V per µA of diode current, which is 0.1 V per UV index), on a 2.54 mm row of three holes (V+, OUT, GND) and a 2.5 mm mounting hole. Powered from 2.7 to 5.5 V and read by any ADC pin, the simple choice for a UV index display or a lamp monitor without an I2C setup." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "1918" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Adafruit_Analog_UV_Light_Sensor_Breakout_-_GUVA-S12SD_1918_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Adafruit_Analog_UV_Light_Sensor_Breakout_-_GUVA-S12SD_1918_1_1"
+			(pin output line (at 7.62 0 180) (length 2.54) (name "OUT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "V+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

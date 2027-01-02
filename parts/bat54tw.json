@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"bat54tw","maker":"Hongjiacheng","name":"BAT54TW","packages":[["SOT-363_SC-70-6",{"frame":[184.123,0.0,0.227],"high":[1.475,1.003,0.95],"low":[-1.475,-1.003,0.0]}]],"summary":"Three separate 30 V, 200 mA Schottky diodes in one SOT-363: three clamps or ORing diodes for a connector's lines, with no pin shared.","symbols":["BAT54TW"]}

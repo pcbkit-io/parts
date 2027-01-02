@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ICSRC3908SFR"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ICSRC3908SFR" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:ShieldClip_ICT_ICSRC3908SFR" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588905637959389185" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Shield clip, a spring contact of 0.15 mm SUS301 soldered flat on one pad: its two pairs of fingers grip the wall of a shield can pushed down onto it, 1.15 mm high; it has no electrical function but a ground contact when the board's pad is ground." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Moda Innochips" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "ICSRC3908SFR" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C238203" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ICSRC3908SFR_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ICSRC3908SFR_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "CLIP" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

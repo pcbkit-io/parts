@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "SC501AK1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "SC501AK1" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:SwitchCap_Khon_SC501AK1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/07688d97b902dfd4216a1f0c72a87156.pdf?productCode=C48928320" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Orange ABS cylindrical switch cap for a small tactile button, with a rounded top edge and a keyed underside. Its 4.5 mm nominal width and 5.5 mm height suit closely spaced panel controls. Match the stepped underside socket to the switch stem." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Khon" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "SC501AK1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C48928320" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "SC501AK1_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "SC501AK1_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

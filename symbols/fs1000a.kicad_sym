@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "FS1000A_433_MHz_ASK_transmitter"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "FS1000A_433_MHz_ASK_transmitter" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:FS1000A_Transmitter_433MHz_19x19mm_1x03_P2.54mm_Vertical" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.handsontec.com/dataspecs/module/433MHz-RF-Mod-2.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The cheap 433 MHz transmitter, 19 by 19 mm: a SAW-locked oscillator keyed on and off by DATA (3.5 to 12 V, 10 mW, about 4 kbit/s), with a 17 cm wire on its ANT hole. The sending half of Arduino weather sensors, doorbells and remote switches (the RadioHead ASK driver, rc-switch); the XY-MK-5V receives it." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FS1000A" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "FS1000A_433_MHz_ASK_transmitter_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "FS1000A_433_MHz_ASK_transmitter_1_1"
+			(pin input line (at -7.62 0 0) (length 2.54) (name "DATA" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "VCC" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

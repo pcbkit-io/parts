@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "TS34056055-0440"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TS34056055-0440" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Terminal_XFCN_TS34056055-0440_M3_SMT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590909142930841600" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Four-foot surface-mount terminal for connecting a ring lug to a PCB. A top-facing M3 tapped collar sits above the formed brass bridge. The 10 by 5.5 mm part is 4.4 mm high and the drawing gives a 30 A rating with 0.5 N·m screw torque." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "TS34056055-0440" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C19724594" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TS34056055-0440_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "TS34056055-0440_1_1"
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "Terminal" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

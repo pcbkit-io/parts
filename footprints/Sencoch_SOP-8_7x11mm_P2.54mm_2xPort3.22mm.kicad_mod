@@ -1,0 +1,176 @@
+(footprint "Sencoch_SOP-8_7x11mm_P2.54mm_2xPort3.22mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Sencoch_SOP-8_7x11mm_P2.54mm_2xPort3.22mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "GZP190 GZP6897A Sencoch differential SOP-8")
+	(property "Reference" "REF**"
+		(at 0 -6.45 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Sencoch_SOP-8_7x11mm_P2.54mm_2xPort3.22mm"
+		(at 0 6.45 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -3.5 -4.5)
+			(xy -2.5 -5.5)
+			(xy 3.5 -5.5)
+			(xy 3.5 5.5)
+			(xy -3.5 5.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.61 -5.61)
+		(end 3.61 -5.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.61 -5.61)
+		(end 3.61 5.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.61 5.61)
+		(end 3.61 5.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.61 -5.61)
+		(end -3.61 5.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -4.6275 -5.56)
+			(xy -4.8675 -5.89)
+			(xy -4.3875 -5.89)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -5.82 -4.51)
+			(xy -3.75 -4.51)
+			(xy -3.75 -5.75)
+			(xy 3.75 -5.75)
+			(xy 3.75 -4.51)
+			(xy 5.82 -4.51)
+			(xy 5.82 4.51)
+			(xy 3.75 4.51)
+			(xy 3.75 5.75)
+			(xy -3.75 5.75)
+			(xy -3.75 4.51)
+			(xy -5.82 4.51)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -4.94 -3.81)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -4.94 -1.27)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -4.94 1.27)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at -4.94 3.81)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 4.94 3.81)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 4.94 1.27)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at 4.94 -1.27)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at 4.94 -3.81)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Sencoch_SOP-8_7x11mm_P2.54mm_2xPort3.22mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

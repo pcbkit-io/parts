@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "W3000"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "W3000" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_Pulse_W3000_7x1.6mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588948489572634624" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Pulse's ceramic monopole chip antenna, 7 by 1.6 by 1.6 mm, that its matching parts tune to 868 MHz, to GPS at 1575 MHz or to 2.4 GHz. One end is fed, the other stands on a support pad. The sheet gives seven worked boards of 11 to 37 mm in width, each with its own values." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Pulse Electronics" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "W3000" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C515701" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "W3000_0_1"
+			(rectangle (start -10.16 2.54) (end 10.16 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "W3000_1_1"
+			(pin passive line (at -12.7 0 0) (length 2.54) (name "FEED" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 12.7 0 180) (length 2.54) (name "SUPPORT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

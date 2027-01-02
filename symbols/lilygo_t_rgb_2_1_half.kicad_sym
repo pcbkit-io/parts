@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "LilyGO_T-RGB_2.1_inch_Half_Circle"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LilyGO_T-RGB_2.1_inch_Half_Circle" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:LilyGO_T-RGB_2.1in_HalfCircle_59.5x61.5mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://github.com/Xinyuan-LilyGO/T-RGB" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A round 2.1 inch, 480 by 480 IPS colour display with capacitive touch under a black glass that is a circle with one flat end, and the whole computer on its back, 59.5 by 62 mm and 18.2 mm deep: an ESP32-S3R8 (two cores at 240 MHz, Wi-Fi, Bluetooth 5 LE, 8 MB of PSRAM) with 16 MB of flash, a microSD slot, a Grove socket, a lithium charger with a 1.25 mm battery socket, USB-C, a BOOT and a RESET key on its rim, and a bay for a flat cell between the board and the display. No screw holes, no sound. A thermostat, a dial's face, a clock, a gauge for a car or a boat." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "LilyGO" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "T-RGB 2.1 inch Half Circle" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LilyGO_T-RGB_2.1_inch_Half_Circle_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "LilyGO_T-RGB_2.1_inch_Half_Circle_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

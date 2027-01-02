@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "KY-003_Hall_Magnetic_Sensor_Module"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "KY-003_Hall_Magnetic_Sensor_Module" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:ky003_hall_module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://asset.conrad.com/media10/add/160267/c1/-/en/001695378DS01/datasheet-1695378-joy-it-sen-ky003hms-1-pcs.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The small black Keyes KY-003 board of Arduino sensor kits: an A3144 unipolar Hall-effect switch on three legs, a 680 ohm resistor and a green status LED, and a three-pin right-angle header for GND, +V and signal. It runs from 5 V; the output is active low, so the LED lights and the signal pin goes low while a magnet's field is at the chip. Two 2 mm mounting holes. It counts rotations, finds a magnet's position and wakes a microcontroller from a proximity of a magnet." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "KY-003" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "KY-003_Hall_Magnetic_Sensor_Module_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "KY-003_Hall_Magnetic_Sensor_Module_1_1"
+			(pin output line (at 7.62 0 180) (length 2.54) (name "OUT" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "VCC" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

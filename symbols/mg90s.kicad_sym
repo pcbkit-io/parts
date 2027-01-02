@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "TowerPro_MG90S_metal_gear_micro_servo"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TowerPro_MG90S_metal_gear_micro_servo" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:TowerPro_MG90S_Servo_22.5x12x35.5mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://w3.braude.ac.il/wp-content/uploads/2021/03/MG90.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Tower Pro's MG90S, the metal-gear micro servo with one bearing, 22.5 by 12 mm and 35.5 mm to its horn, 32.5 mm over its ears (21 mm up): about 180° of travel, 1.8 kgf·cm at 4.8 V and 2.2 kgf·cm at 6 V, 0.1 s per 60°, 13.4 g, a black case. Three leads (brown, red, orange) to a 3-way 2.54 mm female plug. The SG90's stronger twin for small arms and steering." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Tower Pro" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "MG90S" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TowerPro_MG90S_metal_gear_micro_servo_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "TowerPro_MG90S_metal_gear_micro_servo_1_1"
+			(pin input line (at -7.62 0 0) (length 2.54) (name "SIG" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "V+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

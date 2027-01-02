@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "308-102"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "308-102" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:VibrationMotor_PMD_308-102_D8mm_L18.3mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://precisionmicrodrives.com/cdn/catalog_product/826d8a66-dc5c-493a-8740-b0e05c5115ff/308-102-datasheet.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Precision Microdrives 8 mm cylinder vibration motor, a flat-sided iron-core can 14.5 mm long with its counterweight on the shaft (18.3 mm in all, 19.3 mm with its solder tags). Brushed 4.5 V DC, 19000 rpm and typically 5.5 g peak to peak on 100 g: a strong buzz for a hand-held tool or a game controller. 145 mA running, up to 640 mA starting. It is held by two M1.2 screws in its front or glued on its flat." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Precision Microdrives" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "308-102" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "308-102_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "308-102_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

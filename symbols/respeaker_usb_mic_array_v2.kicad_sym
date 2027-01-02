@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Seeed_ReSpeaker_USB_Mic_Array_v2.0"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Seeed_ReSpeaker_USB_Mic_Array_v2.0" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:ReSpeaker_USB_Mic_Array_v2.0_Case" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://wiki.seeedstudio.com/ReSpeaker-USB-Mic-Array/" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Seeed's far-field USB microphone array in a 77.6 mm round case, 13 mm thick: four ST MP34DT01-M digital MEMS microphones on a 45.7 mm square (64.6 mm across its diagonal) processed by an XMOS XVF-3000 (beamforming, echo cancellation, noise suppression, direction of arrival), twelve RGB LEDs in a ring, a 3.5 mm output jack and a WM8960 codec, seen by a computer as a USB Audio Class 1.0 device at up to 16 kHz. Fed 5 V by its micro-USB (180 mA with the LEDs on); voice assistants and conferencing on any computer." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Seeed" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "107990193" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Seeed_ReSpeaker_USB_Mic_Array_v2.0_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Seeed_ReSpeaker_USB_Mic_Array_v2.0_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "KH-GPS252504-WY"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "KH-GPS252504-WY" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Kinghelm_KH-GPS252504-WY_25x25x4mm_Feed1P" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589041531676471296" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "GPS patch antenna of a 25 by 25 mm ceramic 4 mm thick from Kinghelm: right-hand circular polarisation at 1575.42 MHz (L1), 10 MHz wide, 3.5 dBi gain, VSWR 1.5 or better at 50 Ω, fed by one pin out of its underside. It wants a ground plane about 50 mm square under it and sits up on a GNSS board whose receiver has no antenna of its own. The commonly sold 25 mm GPS patch; the 18 mm, 12 mm and 8 mm versions have the same feed and a lower gain." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Shenzhen Kinghelm Elec" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "KH-GPS252504-WY" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C962216" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "KH-GPS252504-WY_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "KH-GPS252504-WY_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "FEED" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

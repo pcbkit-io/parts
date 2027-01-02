@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "NCP15"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "TH" (at 2.54 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "NCP15" (at 2.54 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:R_0402_1005Metric_NTC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.murata.com/-/media/webrenewal/products/thermistor/ntc/ncp/ncp15.ashx?la=en" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Murata NCP15 chip NTC thermistors in 0402, from 330 Ω to 470 kΩ at 25 °C and ±0.5, ±3 or ±5 %, for sensing the temperature of rechargeable batteries and for compensating transistors, ICs and crystal oscillators. The common 1 % numbers of 10, 47 and 100 kΩ are in the library's 0402 NTC series; here are the other tolerances and values. −40 to 125 °C, 5 V at most, reflow soldering, no marking." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "NCP15_0_1"
+			(rectangle (start -0.889 2.667) (end 0.889 -2.667) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy -2.667 -1.778) (xy -1.778 -1.778) (xy 1.778 1.778)) (stroke (width 0) (type default)) (fill (type none)))
+			(text "-t°" (at -2.921 -0.508 0) (effects (font (size 1.27 1.27))))
+		)
+		(symbol "NCP15_1_1"
+			(pin passive line (at 0 3.81 270) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

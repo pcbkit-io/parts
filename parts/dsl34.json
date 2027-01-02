@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"dsl34","maker":"Hongjiacheng","name":"DSL34","packages":[["D_SOD-123F",{"frame":[140.993,0.0,0.377],"high":[2.2,0.9,1.129],"low":[-2.2,-0.9,0.0]}]],"summary":"3 A Schottky rectifier in SOD-123FL, 40 V by the variant: a low-drop 3 A diode in the SOD-123FL: 0.45 V at 3 A at 40 V","symbols":["DSL34"]}

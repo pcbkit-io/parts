@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "GU16A01L05-A043_ultrasonic_probe_for_trucks"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GU16A01L05-A043_ultrasonic_probe_for_trucks" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:GU16A01L05_Probe_D37mm_H40.5mm_Lead2500mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603371642769068032" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Threaded 40 kHz ultrasonic probe for a thick panel or a bracket: a 40.5 mm long body with a Ø30.8 mm head, a Ø26.5 mm thread and a 34 mm nut, on a 200 mm lead with a waterproof joint and a 2.3 m extension to a plug. One element sends and receives in a 40° by 40° beam; bursts up to 140 V peak to peak, an echo of at least 300 mV in the maker's test, -30 to 80 °C." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "INGHAi" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "GU16A01L05-A43" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C22447107" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "GU16A01L05-A043_ultrasonic_probe_for_trucks_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "GU16A01L05-A043_ultrasonic_probe_for_trucks_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

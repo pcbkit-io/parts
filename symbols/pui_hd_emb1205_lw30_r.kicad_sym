@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HD-EMB1205-LW30-R"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HD-EMB1205-LW30-R" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:VibrationMotor_PUI_HD-EMB1205-LW30-R_12.1x5mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603191108361076736" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "PUI Audio cylinder vibration motor in a flat-bottomed 5 mm sleeve 8.1 mm long, its counterweight on the shaft (12.1 mm in all), brushed 3 V DC: 10000 rpm, at most 90 mA running and 130 mA starting. Two 30 mm leads." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "PUI Audio" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "HD-EMB1205-LW30-R" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C17694214" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HD-EMB1205-LW30-R_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HD-EMB1205-LW30-R_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

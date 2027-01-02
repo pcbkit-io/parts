@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"lmbr140t1g","maker":"LRC","name":"LMBR140T1G","packages":[["D_SOD-123",{"frame":[148.28,0.0,0.299],"high":[2.09,0.802,1.104],"low":[-2.09,-0.802,0.0]}]],"summary":"1 A, 40 V Schottky rectifier in SOD-123, 0.56 V at 1 A, printing S7: a small polarity guard and ORing diode where an SS14 in SMA is too large.","symbols":["LMBR140T1G"]}

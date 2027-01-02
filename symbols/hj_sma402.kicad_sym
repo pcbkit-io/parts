@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HJ-SMA402"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HJ-SMA402" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:SMA_HJ-Tech_HJ-SMA402_RightAngle" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588894793170214912" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "HJ Tech's right-angle SMA jack for the board: gold-plated brass, a socket in the middle and the thread outside, 50 ohm, 0 to 6 GHz with a VSWR of 1.5 at most. A 7 mm block on four legs, its barrel threaded over 9.2 mm and its axis 6.2 mm over the board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "HJ Tech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "HJ-SMA402" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C1509207" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HJ-SMA402_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HJ-SMA402_1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "SIG" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

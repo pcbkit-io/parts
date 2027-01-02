@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Feetech_FS5103R_continuous_rotation_servo"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Feetech_FS5103R_continuous_rotation_servo" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Feetech_FS5103R_Servo_40.15x20.15x37.2mm_Cable300mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/154/P154+C50-003+FS5103R+SPEC.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Feetech's FS5103R, a standard-size continuous-rotation servo, a geared motor a pulse sets the speed and direction of: 80 rpm unloaded and 3.2 kg·cm stalled at 6 V, 65 rpm and 2.6 kg·cm at 4.8 V, 4 to 8.4 V, 1.1 A stalled, 1:210 plastic gears. 1500 µs stops it, 1200 to 1800 µs run it one way or the other; it knows no angle. A black 40.15 by 20.15 by 37.2 mm nylon case with ears, a 25-tooth 5.9 mm spline and a 30 cm lead to a 3-way plug, 41.5 g." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Feetech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FS5103R" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Feetech_FS5103R_continuous_rotation_servo_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Feetech_FS5103R_continuous_rotation_servo_1_1"
+			(pin input line (at -7.62 0 0) (length 2.54) (name "SIG" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "V+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HC-1.0-9Y"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HC-1.0-9Y" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:HCTL_HC-1.0-9Y_CrimpHousing_12mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590225230158733312" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "White PBT cable housing with nine contact cavities on 1 mm pitch. The 12 mm wide shell mates with the HC-1.0 header series and has retention details for separately fitted crimp terminals. Use it as a padless mechanical accessory." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "HCTL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "HC-1.0-9Y" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C2962280" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HC-1.0-9Y_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HC-1.0-9Y_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

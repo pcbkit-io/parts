@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Seeed_ReSpeaker_6-Mic_Circular_Array"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Seeed_ReSpeaker_6-Mic_Circular_Array" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:ReSpeaker_6-Mic_Circular_Array" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://wiki.seeedstudio.com/ReSpeaker_6-Mic_Circular_Array_kit_for_Raspberry_Pi/" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The microphone board of Seeed's ReSpeaker 6-Mic Circular Array kit: a hexagon of 88.0 mm across its flats and 100.1 mm across its corners with six MEMSensing MSM321A3729H9CP analog microphones at its corners (on a 94 mm circle), twelve APA102 RGB LEDs and a button, joined by a ribbon cable to its Voice Accessory HAT, whose two AC108 ADCs read the six channels at up to 48 kHz (-22 dBFS sensitivity, 59 dB SNR). It is held on four 3 mm holes; far-field voice capture and direction finding on a Raspberry Pi." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Seeed" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "107990055" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Seeed_ReSpeaker_6-Mic_Circular_Array_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Seeed_ReSpeaker_6-Mic_Circular_Array_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

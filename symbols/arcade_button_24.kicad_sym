@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "24_mm_mini_LED_arcade_button__Adafruit_3429_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW" (at 0 17.78 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "24_mm_mini_LED_arcade_button__Adafruit_3429_" (at 0 -17.78 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Button_Arcade_24mm_LED_Adafruit_3429" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.adafruit.com/product/3429" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Pin order unconfirmed. Check the manufacturer's pin diagram before fabrication. A screw-in mini arcade button for a 24 mm hole (panels up to about 15 mm): a translucent Ø27.6 mm bezel and Ø19.6 mm plunger lit by two built-in LEDs (5 V at 10 mA, or 2 mA at 3.3 V; resistors inside), a gold-contact micro-switch under it, 29 mm deep behind the panel with four tabs (switch and LED). The small button of arcade controllers, game pads, soundboards and macro keypads." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "3429" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "24_mm_mini_LED_arcade_button__Adafruit_3429__0_1"
+			(rectangle (start -5.08 12.7) (end 5.08 -12.7) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "24_mm_mini_LED_arcade_button__Adafruit_3429__1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "SW1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "SW2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 15.24 270) (length 2.54) (name "LED+" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -15.24 90) (length 2.54) (name "LED-" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

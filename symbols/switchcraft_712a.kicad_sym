@@ -1,0 +1,25 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "712A"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "712A" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:PowerJack_Switchcraft_712A_Panel_SolderLugs" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://datasheet.octopart.com/712A-Switchcraft-datasheet-181253811.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Switchcraft 712A, a panel-mount DC power jack for a 2.5 mm centre pin and its mating 760 plug: a nickel-plated 5/16-32 bushing 5.5 mm long that goes through a 9.5 mm hole in a case wall, a hex nut, a black 11 mm body and solder lugs for wires. A shunt contact opens when a plug goes in, which switches a battery out for an adapter. 5 A at 12 V DC." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Switchcraft" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "712A" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "712A_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "712A_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

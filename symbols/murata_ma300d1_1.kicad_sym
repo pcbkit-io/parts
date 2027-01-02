@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "MA300D1-1_ultrasonic_sensor"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "MA300D1-1_ultrasonic_sensor" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Ultrasonic_D9.9mm_H7.3mm_P5mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588892874452160512" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "300 kHz ultrasonic transducer for noticing two sheets fed at once: a pair faces each other across the path of paper or film, one sending and one receiving. A 9.9 mm body 7.3 mm high on two 0.64 mm square pins 5 mm apart, with a very narrow beam (5° half angle at -6 dB), 1300 pF, at most 50 V peak to peak. Not for measuring distance: the maker does not warrant its decay time." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Murata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "MA300D1-1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C527583" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "MA300D1-1_ultrasonic_sensor_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "MA300D1-1_ultrasonic_sensor_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

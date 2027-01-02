@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HF115F_1_Form_A_16_A"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "K" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HF115F_1_Form_A_16_A" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Relay_Hongfa_HF115F-L_1H_1coil" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://source.hongfa.com/Uploads/Product/PDF/HF115F_en.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Hongfa's mains relay with one make contact of 16 A at 250 V AC, 29 by 12.7 by 15.7 mm, sealed, with a coil of 5, 12 or 24 V that takes about 400 mW. Each side of the contact comes out on two pins. 5 kV between coil and contacts." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HF115F_1_Form_A_16_A_0_1"
+			(rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HF115F_1_Form_A_16_A_1_1"
+			(pin passive line (at -10.16 2.54 0) (length 2.54) (name "COIL1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "COIL2" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 2.54 180) (length 2.54) (name "COM" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 2.54 180) (length 2.54) (hide yes) (name "COM" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "NO" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 0 180) (length 2.54) (hide yes) (name "NO" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

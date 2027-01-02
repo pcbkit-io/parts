@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Adafruit_5035"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Adafruit_5035" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Battery_Adafruit_5035_10050mAh_56.5x69x19mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/5035/5035_10050mAh_3.7V_A1____20210511.pdf#page=8" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The 3.7 V 10050 mAh pack Adafruit sells as 5035, made by PKCELL: three 18650 cells side by side in blue PVC with its protection board, 56.5 mm across the three cells, 69.0 mm along them and 19.0 mm thick at most. Charged to 4.2 V at 2010 mA (3000 mA at most) and discharged at up to 3000 mA down to 2.5 V. Its 100 mm red and black AWG 24 leads end in a JST PHR-2 plug, red in contact 1. For a device that runs for days." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "5035" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Adafruit_5035_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Adafruit_5035_1_1"
+			(pin power_out line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

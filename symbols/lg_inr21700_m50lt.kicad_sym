@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "INR21700M50LT"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "INR21700M50LT" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Battery_LG_INR21700-M50LT_D21.44mm_L70.65mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.evwest.com/support/21700_M50LT_datasheet.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "LG's INR21700M50LT, a 3.69 V 4800 mAh (18.2 Wh) lithium-ion 21700 cell in a charcoal sleeve with a warning label, 21.44 mm across and 70.65 mm long at most, with a flat-topped positive disc flush with its shoulder in a white ring. It charges to 4.2 V at 1440 mA (0.3C, 4 hours) and gives up to 14.4 A at 10 to 25 C down to 2.5 V. A bare cell with no protection board, held by a 21700 holder or spot-welded in a pack, for e-bikes, power banks and portable devices." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "LG Energy Solution" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "INR21700M50LT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "INR21700M50LT_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "INR21700M50LT_1_1"
+			(pin power_out line (at 7.62 2.54 180) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

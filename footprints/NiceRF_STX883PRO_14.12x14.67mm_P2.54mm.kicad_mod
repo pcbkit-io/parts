@@ -1,0 +1,192 @@
+(footprint "NiceRF_STX883PRO_14.12x14.67mm_P2.54mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "NiceRF_STX883PRO_14.12x14.67mm_P2.54mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "nicerf_stx883pro")
+	(property "Reference" "REF**"
+		(at 0 -8.99 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NiceRF_STX883PRO_14.12x14.67mm_P2.54mm"
+		(at 0 8.99 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -7.06 -7.335)
+			(xy 7.06 -7.335)
+			(xy 7.06 7.335)
+			(xy -6.06 7.335)
+			(xy -7.06 6.335)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -7.17 -7.445)
+		(end 3.67 -7.445)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.79 -7.445)
+		(end 7.17 -7.445)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.17 -7.445)
+		(end 7.17 7.445)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.17 7.445)
+		(end -3.56 7.445)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.52 7.445)
+		(end -1.02 7.445)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.02 7.445)
+		(end 1.52 7.445)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.56 7.445)
+		(end 7.17 7.445)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.17 -7.445)
+		(end -7.17 7.445)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -3.8 7.395)
+			(xy -4.04 7.725)
+			(xy -3.56 7.725)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -7.31 -7.59)
+			(xy -3.55 -7.59)
+			(xy -3.55 -8.29)
+			(xy 5.78 -8.29)
+			(xy 5.78 -7.59)
+			(xy 7.31 -7.59)
+			(xy 7.31 7.59)
+			(xy 5.78 7.59)
+			(xy 5.78 8.29)
+			(xy -3.55 8.29)
+			(xy -3.55 7.59)
+			(xy -7.31 7.59)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -2.54 6.61)
+		(size 1.52 2.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 0 6.61)
+		(size 1.52 2.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 2.54 6.61)
+		(size 1.52 2.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 4.73 -6.775)
+		(size 1.6 2.52)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/NiceRF_STX883PRO_14.12x14.67mm_P2.54mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

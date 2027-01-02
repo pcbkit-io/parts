@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Murata_NFM21"
+		(pin_names (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Murata_NFM21" (at 0 5.715 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Capacitor_Feedthrough_Murata_NFM21_2.0x1.25mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588894041522388992" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Low-ESL ceramic feedthrough capacitors for inline EMI filtering in a 2.0 by 1.25 mm body. Two end electrodes carry the DC path and two side electrodes shunt noise to the ground plane. The 50 V CC options cover 1 nF and 22 nF, while the 16 V PC option supplies 1 µF at up to 4 A." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Murata_NFM21_0_1"
+			(polyline (pts (xy -1.905 2.54) (xy 1.905 2.54)) (stroke (width 0.4064) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.905 1.27) (xy 1.905 1.27)) (stroke (width 0.4064) (type default)) (fill (type none)))
+		)
+		(symbol "Murata_NFM21_1_1"
+			(pin passive line (at -5.08 2.54 0) (length 3.175) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -2.54 90) (length 3.81) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 2.54 180) (length 3.175) (name "3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

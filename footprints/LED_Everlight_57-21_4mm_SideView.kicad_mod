@@ -1,0 +1,163 @@
+(footprint "LED_Everlight_57-21_4mm_SideView"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "LED_Everlight_57-21_4mm_SideView. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -2.65 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_Everlight_57-21_4mm_SideView"
+		(at 0 3.3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -2 1.42)
+			(xy -1.79 -0.99)
+			(xy -1.77 -1.2)
+			(xy 1.77 -1.2)
+			(xy 1.79 -0.99)
+			(xy 2 1.42)
+			(xy 1.96 2.35)
+			(xy -1.96 2.35)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0.575 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.666667 0.666667)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_line
+		(start -2.35 -1.96)
+		(end -2.35 1.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.065371 2.46)
+		(end -2.065371 2.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.065371 2.46)
+		(end -2.08652 1.968292)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.397877 -1.31)
+		(end 0.397877 -1.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.08652 1.968292)
+		(end 2.065371 2.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 2.12 -0.082776)
+			(xy 2.250468 1.414497)
+			(xy 2.199478 2.6)
+			(xy -2.199478 2.6)
+			(xy -2.250468 1.414497)
+			(xy -2.12 -0.082776)
+			(xy -2.12 -1.95)
+			(xy 2.12 -1.95)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd custom
+		(at -1.27 0)
+		(size 0.56 0.56)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy -0.6 1.7) (xy 0.15 1.7) (xy 0.15 0.37) (xy 0.6 -0.68) (xy 0.6 -1.7) (xy -0.6 -1.7))
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "2" smd custom
+		(at 1.27 0)
+		(size 0.56 0.56)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy 0.6 -1.7) (xy -0.6 -1.7) (xy -0.6 -0.68) (xy -0.15 0.37) (xy -0.15 1.7) (xy 0.6 1.7))
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/LED_Everlight_57-21_4mm_SideView.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

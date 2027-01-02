@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "XF-003"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "XF-003" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Fuseholder_Clip_XFCN_XF-003" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8604748626598522880" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Individual through-hole spring clip for one end of a 5 × 20 mm cartridge fuse. The formed brass strap is nickel-plated, is rated 15 A and has two mounting tails on 5.6 mm centers. Fit two opposite clips to make a replaceable fuse position on a PCB." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "XF-003" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C717027" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "XF-003_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "XF-003_1_1"
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "CONTACT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

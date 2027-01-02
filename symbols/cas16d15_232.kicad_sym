@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "CAS16D15-232"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "CAS16D15-232" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Coil_Sumida_CAS16D15_17x3.5mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603363902093090816" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Sumida's receiving coil for 125 kHz, moulded, a flat bar 17 by 3.5 by 1.65 mm: one winding of 2.36 mH ±3 % between its two ends, unloaded Q of 27, 34 Ω typical. For the wake-up receiver of a smart key or tag; it hears the field along its length only." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "232" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Sumida" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CAS16D15-232" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C29781114" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "CAS16D15-232_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "CAS16D15-232_1_1"
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "L_A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "L_B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

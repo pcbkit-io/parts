@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "MTS4-OW"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "MTS4-OW" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Mysentech_DFN-4L_1.6x1.2mm_P0.6mm_EP0.66x0.8mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8791388055490187264" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Very small one-wire thermometer of high accuracy, 1.6 by 1.2 by 0.55 mm: ±0.1 °C at most in the range its grade is made for (28 to 43 °C for body temperature, 0 to 50, 20 to 70 or -25 to 25 °C) or ±0.5 °C, 16 bits of 1/256 °C, -103 to 153 °C, 1.8 to 5.5 V, 0.01 µA idle. Many share one data line." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "M4OW" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "MTS4-OW_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "MTS4-OW_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "NC" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 7.62 0 180) (length 2.54) (name "DQ" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -2.54 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -10.16 90) (length 2.54) (name "EP" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "AIWF015"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "AIWF015" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_MyAntenna_AIWF015_37.4x17.5mm_Cable145mm_IPEX1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603362897355415552" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "MyAntenna's adhesive flex antenna for 2.4 and 5 GHz Wi-Fi, a black plate 37.4 by 17.5 mm with 145 mm of 1.13 mm cable and a generation-1 IPEX (U.FL) plug, 50 Ω. Up to 2.37 dBi between 2400 and 2500 MHz and 4.12 dBi between 5100 and 5900 MHz, VSWR of at most 3 in both." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "MyAntenna" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "AIWF015" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C22467592" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "AIWF015_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "AIWF015_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "RF" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "LilyGO_T-Echo"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LilyGO_T-Echo" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:LilyGO_T-Echo" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://github.com/Xinyuan-LilyGO/T-Echo" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "LilyGO's handheld LoRa and GNSS messenger in its own case: a Nordic nRF52840 (Cortex-M4F at 64 MHz, Bluetooth LE, USB), an SX1262 LoRa radio (433, 868 or 915 MHz), an L76K GNSS receiver, a 1.54-inch 200 by 200 e-paper on an SSD1681 over SPI, a touch key and a user button, optional BME280, and an 850 mAh cell inside a 54 by 67 by 24 mm case. The low-power Meshtastic and SoftRF badge: weeks on a charge with the screen holding its image unpowered." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "LilyGO" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "T-Echo" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LilyGO_T-Echo_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "LilyGO_T-Echo_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

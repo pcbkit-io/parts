@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Pololu_1A_Step-Down_Voltage_Regulator_D24V10Fx__3.3__5__6__9_and_12_V_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Pololu_1A_Step-Down_Voltage_Regulator_D24V10Fx__3.3__5__6__9_and_12_V_" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Pololu_D24V10Fx_Regulator_1x5" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.pololu.com/product/2831" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Pololu's 12.7 by 17.8 mm 1 A synchronous buck regulator on the ISL85410 in five fixed outputs (3.3, 5, 6, 9 and 12 V, 4 % accurate), from up to 36 V in, 500 kHz with a power-save mode at light loads (80 to 93 % efficient, 200 µA no-load), a 2 ms soft start, a shutdown pin, a power-good output and over-current, short-circuit and over-temperature protection. Five 2.54 mm holes in a row; no reverse-voltage protection. A battery, a car or a 24 V rail down to a logic rail." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Pololu_1A_Step-Down_Voltage_Regulator_D24V10Fx__3.3__5__6__9_and_12_V__0_1"
+			(rectangle (start -7.62 10.16) (end 7.62 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Pololu_1A_Step-Down_Voltage_Regulator_D24V10Fx__3.3__5__6__9_and_12_V__1_1"
+			(pin input line (at -10.16 2.54 0) (length 2.54) (name "SHDN" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 10.16 2.54 180) (length 2.54) (name "PG" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 10.16 0 180) (length 2.54) (name "VOUT" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 12.7 270) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "FXP70.07.0053A"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "FXP70.07.0053A" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_Taoglas_FXP70_27x25mm_Cable53mm_UFL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.taoglas.com/datasheets/FXP70.07.0053A.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Taoglas FXP70 Freedom, a 2.4 GHz flexible printed antenna, 27 mm by 25 mm and under a tenth of a millimetre thick, stuck to the inside of a plastic case by its 3M adhesive. A 53 mm of 1.13 mm coaxial cable ends in a U.FL (MHF1) plug that clicks onto a Wi-Fi or Bluetooth module's receptacle. Peak gain is 1.1 dBi on 2 mm of ABS." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Taoglas" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FXP70.07.0053A" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "FXP70.07.0053A_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "FXP70.07.0053A_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "RF" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

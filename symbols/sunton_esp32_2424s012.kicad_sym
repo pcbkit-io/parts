@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Sunton_ESP32-2424S012__1.28_inch_round_display_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Sunton_ESP32-2424S012__1.28_inch_round_display_" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Sunton ESP32-2424S012" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://github.com/mk0000001/ESP32-2424S012-MagSafe-Case/tree/main/hardware/ESP32-2424S012/vendor" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A round yellow board 37.0 mm across, 38.5 mm with its USB tab, with a 240 by 240 round IPS colour display (GC9A01) on its face and an ESP32-C3-MINI-1U module behind it (one RISC-V core at 160 MHz, 4 MB of flash, Wi-Fi, Bluetooth LE), a USB-C port on the chip itself, a charger with a socket for a lithium cell and a small socket with the serial port. Sold bare without touch (N) or with capacitive touch (C). It makes a round gauge, a knob face, a badge or a desk clock with a case and firmware alone." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Sunton_ESP32-2424S012__1.28_inch_round_display__0_1"
+			(rectangle (start -7.62 10.16) (end 7.62 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Sunton_ESP32-2424S012__1.28_inch_round_display__1_1"
+			(pin bidirectional line (at -10.16 2.54 0) (length 2.54) (name "IO8" (effects (font (size 1.27 1.27)))) (number "s1" (effects (font (size 1.27 1.27)))))
+			(pin output line (at 10.16 2.54 180) (length 2.54) (name "TX" (effects (font (size 1.27 1.27)))) (number "p1.3" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 10.16 0 180) (length 2.54) (name "RX" (effects (font (size 1.27 1.27)))) (number "p1.4" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 0 12.7 270) (length 2.54) (name "3V3" (effects (font (size 1.27 1.27)))) (number "p1.2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "p1.1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

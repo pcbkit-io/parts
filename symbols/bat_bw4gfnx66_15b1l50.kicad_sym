@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BW4GFNX66-15B1L50"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BW4GFNX66-15B1L50" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_BAT_BW4GFNX66-15B1L50_66x15mm_Cable50mm_IPEX1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756481730431586304" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A flexible stick-on antenna for LTE and GSM, a black plate of 66 by 15 mm with a short 50 mm cable and an IPEX-1 (U.FL, MHF1) plug: 700 to 2700 MHz, 50 Ω, VSWR under 2, 1.8 dBi typical (-0.7 to 1.8 dBi measured) and 27 to 53 % efficient. For a Cat-1, Cat-M or GSM modem's receptacle close by in a plastic case." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "YD-BWGHL-MC4G-V1.0" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "BAT WIRELESS" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BW4GFNX66-15B1L50" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C20421916" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BW4GFNX66-15B1L50_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "BW4GFNX66-15B1L50_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "ANT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

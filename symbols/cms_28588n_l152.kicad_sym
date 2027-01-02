@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "CMS-28588N-L152"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "CMS-28588N-L152" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_SameSky_CMS-28588N-L152_D28mm_Leads152mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.sameskydevices.com/product/resource/cms-28588n-l152.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Same Sky (CUI Devices) CMS-28588N-L152, a 28 mm round miniature speaker 5.5 mm thick on two 152 mm wires: 8 ohms, 2 W typical and 2.5 W at most, 99 dB at 1 W and 0.1 m, resonance 550 Hz and response to 20 kHz. A steel frame with a neodymium magnet and a black PET cone. A speaker for a case that the wires reach, driven by a class-D amplifier such as the MAX98357A." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "CUI Devices" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CMS-28588N-L152" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C3311174" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "CMS-28588N-L152_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "CMS-28588N-L152_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

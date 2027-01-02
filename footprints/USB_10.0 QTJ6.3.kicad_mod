@@ -1,0 +1,258 @@
+(footprint "USB_10.0 QTJ6.3"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "USB_10.0 QTJ6.3. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -3.45 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "USB_10.0 QTJ6.3"
+		(at 0 10.25 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -6.55 -0.7)
+			(xy -4 -0.7)
+			(xy -3.5 -0.2)
+			(xy -3 -0.7)
+			(xy 6.55 -0.7)
+			(xy 6.55 9.3)
+			(xy -6.55 9.3)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 4.3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -6.66 -0.81)
+		(end -4.385 -0.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.615 -0.81)
+		(end -1.885 -0.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.115 -0.81)
+		(end 0.115 -0.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.885 -0.81)
+		(end 2.615 -0.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.385 -0.81)
+		(end 6.66 -0.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.66 -0.81)
+		(end 6.66 0.09)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.66 2.61)
+		(end 6.66 6.09)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.66 8.61)
+		(end 6.66 9.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.66 9.41)
+		(end 6.66 9.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.66 -0.81)
+		(end -6.66 0.09)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.66 2.61)
+		(end -6.66 6.09)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.66 8.61)
+		(end -6.66 9.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -4.625 -0.76)
+			(xy -4.865 -1.09)
+			(xy -4.385 -1.09)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -9.63 -2.75)
+			(xy 9.63 -2.75)
+			(xy 9.63 8.6)
+			(xy 6.8 8.6)
+			(xy 6.8 9.55)
+			(xy -6.8 9.55)
+			(xy -6.8 8.6)
+			(xy -9.63 8.6)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -3.5 -1)
+		(size 1.25 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -1 -1)
+		(size 1.25 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 1 -1)
+		(size 1.25 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 3.5 -1)
+		(size 1.25 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at -7.625 1.35)
+		(size 3.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at 7.625 1.35)
+		(size 3.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at -7.625 7.35)
+		(size 3.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" smd rect
+		(at 7.625 7.35)
+		(size 3.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "" np_thru_hole circle
+		(at -2.45 1.7)
+		(size 1.5 1.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.45 1.7)
+		(size 1.5 1.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/USB_10.0 QTJ6.3.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

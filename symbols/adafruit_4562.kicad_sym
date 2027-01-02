@@ -1,0 +1,25 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "16_mm_C-mount_lens_10_megapixel"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "16_mm_C-mount_lens_10_megapixel" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Lens_C_16mm_D39mm_L50mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4562/4562_datasheet.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A 16 mm f/1.4 to f/16 lens for a C mount, 39 mm across and 50 mm long before the flange, with rings for the iris and the focus, each locked by a small screw: the longer of the two ordinary lenses of the Raspberry Pi High Quality Camera, on which it needs the C to CS adapter. It covers a 1 inch sensor, is specified for 10 megapixels and focuses down to 0.20 m." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "4562" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "16_mm_C-mount_lens_10_megapixel_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "16_mm_C-mount_lens_10_megapixel_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

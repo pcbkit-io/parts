@@ -1,0 +1,334 @@
+(footprint "microSD_Card_11x15mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "microSD_Card_11x15mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "microSD card TF card micro SD")
+	(property "Reference" "REF**"
+		(at 0 -6.45 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "microSD_Card_11x15mm"
+		(at 0 6.45 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy 0 -3.4)
+			(xy 0.039 -3.647)
+			(xy 0.153 -3.87)
+			(xy 0.33 -4.047)
+			(xy 0.553 -4.161)
+			(xy 6.25 -5.5)
+			(xy 14.2 -5.5)
+			(xy 14.447 -5.461)
+			(xy 14.67 -5.347)
+			(xy 14.847 -5.17)
+			(xy 14.961 -4.947)
+			(xy 15 -4.7)
+			(xy 15 4.7)
+			(xy 14.961 4.947)
+			(xy 14.847 5.17)
+			(xy 14.67 5.347)
+			(xy 14.447 5.461)
+			(xy 14.2 5.5)
+			(xy 0.8 5.5)
+			(xy 0.553 5.461)
+			(xy 0.33 5.347)
+			(xy 0.153 5.17)
+			(xy 0.039 4.947)
+			(xy 0 4.7)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 7.5 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 14.481466 -5.566921)
+		(end 14.735516 -5.437048)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 14.735516 -5.437048)
+		(end 14.937048 -5.235516)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 14.937048 -5.235516)
+		(end 15.066921 -4.981466)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 15.066921 -4.981466)
+		(end 15.11 -4.708631)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 15.11 -4.708631)
+		(end 15.11 4.708631)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 15.11 4.708631)
+		(end 15.066921 4.981466)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 15.066921 4.981466)
+		(end 14.937048 5.235516)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 14.937048 5.235516)
+		(end 14.735516 5.437048)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 14.735516 5.437048)
+		(end 14.481466 5.566921)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 14.481466 5.566921)
+		(end 14.208631 5.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 14.208631 5.61)
+		(end 0.791369 5.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.791369 5.61)
+		(end 0.518534 5.566921)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.518534 5.566921)
+		(end 0.264484 5.437048)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.264484 5.437048)
+		(end 0.062952 5.235516)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.062952 5.235516)
+		(end -0.066921 4.981466)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.066921 4.981466)
+		(end -0.11 4.708631)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.11 4.708631)
+		(end -0.11 -3.408631)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.11 -3.408631)
+		(end -0.066921 -3.681466)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.066921 -3.681466)
+		(end 0.062952 -3.935516)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.062952 -3.935516)
+		(end 0.264484 -4.137048)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.264484 -4.137048)
+		(end 0.514826 -4.265025)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.514826 -4.265025)
+		(end 6.237247 -5.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.237247 -5.61)
+		(end 14.208631 -5.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 14.208631 -5.61)
+		(end 14.481466 -5.566921)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 14.525332 -5.701729)
+			(xy 14.818899 -5.551654)
+			(xy 15.051654 -5.318899)
+			(xy 15.201729 -5.025332)
+			(xy 15.25 -4.719615)
+			(xy 15.25 4.719615)
+			(xy 15.201729 5.025332)
+			(xy 15.051654 5.318899)
+			(xy 14.818899 5.551654)
+			(xy 14.525332 5.701729)
+			(xy 14.219615 5.75)
+			(xy 0.780385 5.75)
+			(xy 0.474668 5.701729)
+			(xy 0.181101 5.551654)
+			(xy -0.051654 5.318899)
+			(xy -0.201729 5.025332)
+			(xy -0.25 4.719615)
+			(xy -0.25 -3.419615)
+			(xy -0.201729 -3.725332)
+			(xy -0.051654 -4.018899)
+			(xy 0.181101 -4.251654)
+			(xy 0.466241 -4.397421)
+			(xy 6.221015 -5.75)
+			(xy 14.219615 -5.75)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/microSD_Card_11x15mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

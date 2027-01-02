@@ -1,0 +1,256 @@
+(footprint "Joystick_THB001P"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Joystick_THB001P. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Joystick THB001P")
+	(property "Reference" "REF**"
+		(at 0 -10.51 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Joystick_THB001P"
+		(at 0 12.55 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -7.6 -9.4)
+			(xy 9.4 -9.4)
+			(xy 9.4 11.6)
+			(xy -7.6 11.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.9 1.1 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -7.71 -9.51)
+		(end -3.585 -9.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.415 -9.51)
+		(end -1.085 -9.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.085 -9.51)
+		(end 1.415 -9.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.585 -9.51)
+		(end 9.51 -9.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.51 -9.51)
+		(end 9.51 -3.585)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.51 -1.415)
+		(end 9.51 -1.085)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.51 1.085)
+		(end 9.51 1.415)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.51 3.585)
+		(end 9.51 11.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.71 11.71)
+		(end 9.51 11.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.71 -9.51)
+		(end -7.71 11.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -7.85 -9.65)
+			(xy -7.63 -9.65)
+			(xy -7.63 -9.81)
+			(xy 9.81 -9.81)
+			(xy 9.81 11.43)
+			(xy 9.65 11.43)
+			(xy 9.65 11.85)
+			(xy -7.85 11.85)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "X3" thru_hole circle
+		(at -2.5 -8.73)
+		(size 1.65 1.65)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "X2" thru_hole circle
+		(at 0 -8.73)
+		(size 1.65 1.65)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "X1" thru_hole circle
+		(at 2.5 -8.73)
+		(size 1.65 1.65)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "Y3" thru_hole circle
+		(at 8.73 -2.5)
+		(size 1.65 1.65)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "Y2" thru_hole circle
+		(at 8.73 0)
+		(size 1.65 1.65)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "Y1" thru_hole circle
+		(at 8.73 2.5)
+		(size 1.65 1.65)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "MP" thru_hole circle
+		(at -6.325 -5)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "MP" thru_hole circle
+		(at -6.325 5)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "MP" thru_hole circle
+		(at 6.325 -5)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "MP" thru_hole circle
+		(at 6.325 5)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "S1" thru_hole circle
+		(at -3.25 5.75)
+		(size 1.85 1.85)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "S2" thru_hole circle
+		(at -3.25 10.25)
+		(size 1.85 1.85)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "S1" thru_hole circle
+		(at 3.25 5.75)
+		(size 1.85 1.85)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "S2" thru_hole circle
+		(at 3.25 10.25)
+		(size 1.85 1.85)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Joystick_THB001P.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

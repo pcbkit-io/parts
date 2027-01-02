@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "KY-012_Active_Buzzer_Module"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "BZ" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "KY-012_Active_Buzzer_Module" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:ky012_buzzer_module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://sensorkit.joy-it.net/en/sensors/ky-012" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The 19 by 15.5 mm Joy-it sensor-kit module with a 12 mm active buzzer that sounds a fixed tone of 2.5 kHz (about 85 dB) whenever its signal pin is driven, from 3.3 to 5 V at up to 30 mA. A 3-pin 2.54 mm header takes the signal, the supply and ground; two holes mount it." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Joy-it" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "KY-012" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "KY-012_Active_Buzzer_Module_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "KY-012_Active_Buzzer_Module_1_1"
+			(pin input line (at -7.62 0 0) (length 2.54) (name "S" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "+V" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

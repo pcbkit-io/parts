@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "CR0402-FX-1000GLF"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R" (at 1.905 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "CR0402-FX-1000GLF" (at 1.905 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:R_0402_1005Metric" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8639420811096096768" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Bourns 100 Ω thick-film chip resistor with ±1% resistance tolerance, ±100 ppm/°C temperature coefficient and 62.5 mW dissipation at 70 °C. The 0402 body suits compact damping, bias and current-limiting networks." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Bourns" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CR0402-FX-1000GLF" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C202393" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "CR0402-FX-1000GLF_0_1"
+			(rectangle (start -0.889 2.667) (end 0.889 -2.667) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "CR0402-FX-1000GLF_1_1"
+			(pin passive line (at 0 3.81 270) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "RF3-1717-085CE-CT"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "RF3-1717-085CE-CT" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:RF_bat_bwipx_3" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603362922529763328" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Hongyuan Precision's third-generation IPEX receptacle: a coaxial socket with a 1.40 mm gold-plated barrel, 1.7 mm square and 0.85 mm high, black, 50 ohm to 6 GHz, 60 V AC, 30 matings. For the antenna cable of a thin radio device." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "HYP Hongyuan Precision" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "RF3-1717-085CE-CT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C23376539" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "RF3-1717-085CE-CT_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "RF3-1717-085CE-CT_1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "SIG" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

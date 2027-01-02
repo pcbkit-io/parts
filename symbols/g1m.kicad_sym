@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "G1M"
+		(pin_numbers (hide yes))
+		(pin_names (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D" (at 0 3.175 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "G1M" (at 0 -3.175 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:D_SOD-123F" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588918623443935232" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "1 A, 1000 V glass passivated rectifier diode in a flat-lead SOD-123FL body, 1.1 V at 1 A, 30 A surge: the mains-frequency rectifier and reverse-voltage guard of a small off-line or low-profile board, in a package half as tall as SMA." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "G1M" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "G1M_0_1"
+			(polyline (pts (xy 1.3198 1.524) (xy 1.3198 -1.524) (xy -1.3198 0) (xy 1.3198 1.524)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy -1.3198 1.524) (xy -1.3198 -1.524)) (stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(symbol "G1M_1_1"
+			(pin passive line (at -3.81 0 0) (length 2.4902) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 3.81 0 180) (length 2.4902) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

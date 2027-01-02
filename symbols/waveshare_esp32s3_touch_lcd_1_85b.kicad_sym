@@ -1,0 +1,22 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Waveshare_ESP32-S3-Touch-LCD-1.85B"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Waveshare_ESP32-S3-Touch-LCD-1.85B" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Waveshare_ESP32-S3-Touch-LCD-1.85B_D61.6mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A finished round pocket device in a machined aluminium case, 61.6 mm across and 14.6 deep: a 1.85 inch, 360 by 360 IPS colour screen with capacitive touch, an ESP32-S3R8 (two cores at 240 MHz, Wi-Fi, Bluetooth 5 LE, 8 MB of PSRAM), 16 MB of flash, two microphones with echo cancelling, a speaker, a motion sensor, a clock chip, a microSD slot, a battery gauge and a charger for the lithium cell inside. A voice assistant, a pendant, a pocket player or a dial for the house, with firmware alone." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Waveshare_ESP32-S3-Touch-LCD-1.85B_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Waveshare_ESP32-S3-Touch-LCD-1.85B_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,166 @@
+(footprint "Sencoch_GZP6877A_SOP-6_8.4x8.4mm_P2.54mm_Port4.93mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Sencoch_GZP6877A_SOP-6_8.4x8.4mm_P2.54mm_Port4.93mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "GZP6877A Sencoch SOP-6 barbed")
+	(property "Reference" "REF**"
+		(at 0 -5.15 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Sencoch_GZP6877A_SOP-6_8.4x8.4mm_P2.54mm_Port4.93mm"
+		(at 0 5.15 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -4.2 -3.2)
+			(xy -3.2 -4.2)
+			(xy 4.2 -4.2)
+			(xy 4.2 4.2)
+			(xy -4.2 4.2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -4.31 -4.31)
+		(end 4.31 -4.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.31 -4.31)
+		(end 4.31 4.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.31 4.31)
+		(end 4.31 4.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.31 -4.31)
+		(end -4.31 4.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -5.315 -4.26)
+			(xy -5.555 -4.59)
+			(xy -5.075 -4.59)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -6.9 -3.59)
+			(xy -4.45 -3.59)
+			(xy -4.45 -4.45)
+			(xy 4.45 -4.45)
+			(xy 4.45 -3.59)
+			(xy 6.9 -3.59)
+			(xy 6.9 3.59)
+			(xy 4.45 3.59)
+			(xy 4.45 4.45)
+			(xy -4.45 4.45)
+			(xy -4.45 3.59)
+			(xy -6.9 3.59)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -5.76 -2.54)
+		(size 1.78 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -5.76 0)
+		(size 1.78 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -5.76 2.54)
+		(size 1.78 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 5.76 2.54)
+		(size 1.78 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 5.76 0)
+		(size 1.78 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 5.76 -2.54)
+		(size 1.78 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Sencoch_GZP6877A_SOP-6_8.4x8.4mm_P2.54mm_Port4.93mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

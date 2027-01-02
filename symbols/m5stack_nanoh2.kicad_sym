@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "M5Stack_NanoH2"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M5Stack_NanoH2" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:M5Stack_NanoH2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.m5stack.com/en/core/NanoH2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A finished Zigbee, Thread and Matter controller of 12 by 23.5 by 9.5 mm and 2.6 g: an ESP32-H2FH4S (one RISC-V core at 96 MHz, 4 MB of flash, IEEE 802.15.4 and Bluetooth LE, no Wi-Fi) with a key in the front, a colour light under it, a blue light, an infrared transmitter, USB-C at one end and a Grove port at the other with two free GPIO. No screen, no battery and no charger: it is fed with 5 V. The case has no screw holes and no magnets." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "M5Stack" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "C149" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "M5Stack_NanoH2_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "M5Stack_NanoH2_1_1"
+			(pin bidirectional line (at 7.62 2.54 180) (length 2.54) (name "G1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 7.62 0 180) (length 2.54) (name "G2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 12.7 270) (length 2.54) (name "5V" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

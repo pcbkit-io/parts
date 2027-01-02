@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Panel-mount_USB-A_socket_to_USB-A_plug_cable__Adafruit_908_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Panel-mount_USB-A_socket_to_USB-A_plug_cable__Adafruit_908_" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Cable_Panel_USB-A_Socket_to_USB-A_Plug_L340mm_Adafruit_908" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.adafruit.com/product/908" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A USB-A socket for a case's wall on 259 mm of shielded cable ending in a USB-A plug (340 mm tip to tip): its ears sit behind the panel on two M3 screws 30 mm apart, the receptacle's shell (13.1 by 5.7 mm) standing 4 mm through the cut-out; walls up to 6.35 mm. 28 AWG data and 24 AWG power. Brings a computer's USB port to the case's face." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "908" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Panel-mount_USB-A_socket_to_USB-A_plug_cable__Adafruit_908__0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Panel-mount_USB-A_socket_to_USB-A_plug_cable__Adafruit_908__1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "D-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 -2.54 0) (length 2.54) (name "D+" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 12.7 270) (length 2.54) (name "VBUS" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

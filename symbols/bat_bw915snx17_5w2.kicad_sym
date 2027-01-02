@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BW915SNX17-5W2"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BW915SNX17-5W2" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_BAT_Wireless_BW915SNX17-5W2_Spring_L17mm_THT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756569751458201600" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "BAT WIRELESS BW915SNX17-5W2, a 915 MHz spring antenna: nine turns of 0.5 mm phosphor-bronze wire over 5 mm, 17 mm long, one lead bent for a through-hole soldered into the board. 2.4 dBi, VSWR under 2.6, 50 ohms. The antenna of a small LoRa or ISM node that has no room for a duck, fed from the radio's matching network, its bare coil over the board's edge or in an opening of the board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "BAT WIRELESS" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BW915SNX17-5W2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C496556" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BW915SNX17-5W2_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "BW915SNX17-5W2_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "ANT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

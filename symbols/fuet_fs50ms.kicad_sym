@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "FS50MS0820-H7.5"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "FS50MS0820-H7.5" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_FUET_FS50MS0820-H7.5_D50mm_SolderPads" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590164450352398336" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "FUET FS50MS0820-H7.5, a 50 mm round dynamic speaker 7.5 mm thick in an open steel case with a PET diaphragm, two soldering points on a small board at its back and no wires: 8 ohms, 2 W rated and 2.5 W for a second at most, resonance 520 Hz, 92 dB at 0.1 W and 0.1 m, response to 20 kHz. For talking toys, alarms, radios and voice devices with room for two inches of cone, pressed behind a grille." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "FUET" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FS50MS0820-H7.5" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C482319" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "FS50MS0820-H7.5_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "FS50MS0820-H7.5_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

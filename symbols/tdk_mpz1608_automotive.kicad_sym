@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "TDK_MPZ1608_Automotive"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "FB" (at 3.175 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TDK_MPZ1608_Automotive" (at 3.175 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:L_0603_1608Metric" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588907161799417856" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A thin 0603 automotive power-line ferrite bead with 60 Ω nominal impedance at 100 MHz, 20 mΩ maximum DC resistance and 3.5 A rated current. The S600ATDH5 option has a 0.6 mm nominal body height and low DC drop for supply filtering." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TDK_MPZ1608_Automotive_0_1"
+			(polyline (pts (xy -2.1408 -0.3561) (xy 1.3788 1.6759) (xy 2.1408 0.3561) (xy -1.3788 -1.6759) (xy -2.1408 -0.3561)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy 0 0.8799) (xy 0 -0.8799)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "TDK_MPZ1608_Automotive_1_1"
+			(pin passive line (at 0 3.81 270) (length 2.9301) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 2.9301) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

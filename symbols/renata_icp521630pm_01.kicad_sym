@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ICP521630PM-01"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ICP521630PM-01" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Battery_Renata_ICP521630PM-01_17x31.5x5.7mm_Leads" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.renata.com/en-us/downloads/?product=icp521630pm-01&fileid=fb9cc7a6eec92dccb1aceb95d6" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Renata 3.7 V 250 mAh lithium-polymer pouch pack with its safety circuit, 17 by 31.5 mm and 5.7 mm thick at most, 5.4 g: charged to 4.2 V at 125 mA (250 mA at most) and discharged down to 3.0 V at 250 mA continuously, 500 mA at most when not continuous. Red and black AWG 30 wires with stripped ends leave one end. For a wearable, a sensor or a handheld charged in place." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Renata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "ICP521630PM-01" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ICP521630PM-01_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ICP521630PM-01_1_1"
+			(pin power_out line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "P123"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "P123" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:SolarPanel_Voltaic_P123_66x66mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/5856/P5856_Data+Sheet.pdf#page=3" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Voltaic Systems P123, a 0.6 W 6 V solar panel of SunPower cells under a matte ETFE front, 66 by 66 mm and 3.1 mm thick, 14.4 g. In full sun it gives 0.12 A at 6.11 V by its cells' figures and 0.10 A at 5.89 V as built, and 7.25 V with no load. Waterproof to IPX7, for outdoor sensors and trackers, with two solder pads on its back and no wires." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Voltaic Systems" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "P123" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "P123_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "P123_1_1"
+			(pin power_out line (at 7.62 2.54 180) (length 2.54) (name "V+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "V-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

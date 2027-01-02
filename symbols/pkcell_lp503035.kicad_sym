@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "LP503035"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LP503035" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Battery_PKCELL_LP503035_500mAh_30.5x38x5.3mm_Leads20mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7155/LP503035.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Pin order unconfirmed. Check the manufacturer's pin diagram before fabrication. PKCELL 3.7 V 500 mAh lithium-polymer pouch cell with a 1S protection board (Seiko S-8261DAA), 30.5 by 38.0 mm and 5.3 mm thick at most: charged to 4.2 V at 0.5C (250 mA) and discharged at up to 500 mA down to 3.0 V. Two red and black wires 20 mm long with 3 mm of tinned bare end leave the protection board. The cell of a small wearable, a remote or a sensor node, soldered to a charger board or to a connector; a part of the device placed beside the board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "PKCELL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "LP503035" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LP503035_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "LP503035_1_1"
+			(pin power_out line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

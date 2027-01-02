@@ -1,0 +1,22 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "M5Stack_PaperMono"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M5Stack_PaperMono" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:M5Stack_PaperMono" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.m5stack.com/en/core/PaperMono" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A finished pocket reader and controller, 61 by 101 mm and 8 mm thick: an ESP32-S3 (two cores at 240 MHz, 16 MB of flash, 8 MB of PSRAM, 2.4 GHz Wi-Fi) behind a 3.97 inch black and white e-paper touch display of 480 by 800 points in four greys, with its own front light. A 1150 mAh battery, two keys and a power key, a microphone, a buzzer, a motion sensor, a clock, a colour light, a microSD slot and USB-C. The PaperMono also has an NFC reader and a LoRa radio, the PaperMono-Lite has neither. No header and no Grove port: nothing can be wired to it from outside." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "M5Stack_PaperMono_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "M5Stack_PaperMono_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

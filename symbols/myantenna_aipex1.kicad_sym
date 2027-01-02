@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "A-IPEX1-1.25A"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "A-IPEX1-1.25A" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:U.FL_Hirose_U.FL-R-SMT-1_Vertical_HousingWhiteShellGoldFlash" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603371784846921728" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "MyAntenna's first-generation IPEX receptacle on three lands: a coaxial socket for a U.FL antenna pigtail, 2.6 mm square and 1.25 mm high, 50 ohm to 6 GHz, 0.5 A, 30 matings, working to 90 °C, with a full test specification behind it." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "MyAntenna" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "A-IPEX1-1.25A" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C22467595" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "A-IPEX1-1.25A_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "A-IPEX1-1.25A_1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "SIG" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

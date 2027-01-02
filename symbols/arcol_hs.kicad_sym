@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "arcol_hs"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R" (at 1.905 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "arcol_hs" (at 1.905 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:Arcol_HS25_L27.3mm_W28mm_P32.4mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589996416106848256" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Arcol's HS series aluminium-housed wirewound power resistor in its 25 W size, 5 %, 10 Ω: a ribbed, gold-anodised extruded body 27.3 by 14.2 by 14.8 mm with two screw flanges, 2 mm leads at the ends, made to bolt to a heatsink with thermal compound (25 W on the standard heatsink, 9 W in free air at 25 °C). A dummy load, a brake or bleed resistor, a current limit that dissipates watts. The winding is inductive; the non-inductive version is the NHS." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Arcol" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "HS25 10R J" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C2614221" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "arcol_hs_0_1"
+			(rectangle (start -0.889 2.667) (end 0.889 -2.667) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "arcol_hs_1_1"
+			(pin passive line (at 0 3.81 270) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "LilyGO_T5_E-Paper_S3_Pro"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LilyGO_T5_E-Paper_S3_Pro" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:LilyGO_T5-E-Paper-S3-Pro_69x129mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://github.com/Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A finished reader of 69 by 129 by 10.6 mm in a grey shell: a 4.7 inch, 960 by 540 e-paper in 16 greys with a front light under a touch glass, an ESP32-S3-WROOM-1 (two cores at 240 MHz, Wi-Fi, Bluetooth 5 LE, 16 MB of flash, 8 MB of PSRAM), an SX1262 LoRa radio on a small board in the back, GPS, a clock with its own cell, a 1500 mAh battery with charger and gauge, charging over USB-C or a magnetic pad, a microSD slot, an I2C socket and four keys on the sides. Threaded holes in the back and the end hold it. A map, a book, a wall calendar, a mesh messenger, a logger read in the sun." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LilyGO_T5_E-Paper_S3_Pro_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "LilyGO_T5_E-Paper_S3_Pro_1_1"
+			(pin bidirectional line (at 7.62 2.54 180) (length 2.54) (name "SDA" (effects (font (size 1.27 1.27)))) (number "P3.3" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 7.62 0 180) (length 2.54) (name "SCL" (effects (font (size 1.27 1.27)))) (number "P3.4" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 0 12.7 270) (length 2.54) (name "3V3" (effects (font (size 1.27 1.27)))) (number "P3.2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "P3.1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

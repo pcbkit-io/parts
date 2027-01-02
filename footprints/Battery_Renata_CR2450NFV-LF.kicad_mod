@@ -1,0 +1,262 @@
+(footprint "Battery_Renata_CR2450NFV-LF"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Battery_Renata_CR2450NFV-LF. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "CR2450NFV-LF CR2450 vertical")
+	(property "Reference" "REF**"
+		(at 0 -4.55 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Battery_Renata_CR2450NFV-LF"
+		(at 0 4.55 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -12.25 -2.3)
+			(xy -12.19 -2.44)
+			(xy -12.05 -2.5)
+			(xy 5.05 -2.725)
+			(xy 5.45 -2.725)
+			(xy 12.05 -2.5)
+			(xy 12.19 -2.44)
+			(xy 12.25 -2.3)
+			(xy 12.25 -0.5)
+			(xy 11.15 2.44)
+			(xy 11 2.5)
+			(xy -5.05 2.725)
+			(xy -5.45 2.725)
+			(xy -11 2.5)
+			(xy -11.15 2.44)
+			(xy -12.25 -0.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 4.65 -4.77)
+		(end 5.85 -4.77)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.25 -5.37)
+		(end 5.25 -4.17)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 12.074368 -2.609233)
+		(end 12.273774 -2.523774)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 12.273774 -2.523774)
+		(end 12.36 -2.322578)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 12.36 -2.322578)
+		(end 12.36 -0.480096)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 12.36 -0.480096)
+		(end 11.23599 2.524078)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 11.23599 2.524078)
+		(end 11.021925 2.609703)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 11.021925 2.609703)
+		(end -4.02979 2.820709)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.470601 2.793715)
+		(end -11.023322 2.609145)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -11.023322 2.609145)
+		(end -11.23599 2.524078)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -11.23599 2.524078)
+		(end -12.36 -0.480096)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.36 -0.480096)
+		(end -12.36 -2.322578)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.36 -2.322578)
+		(end -12.273774 -2.523774)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.273774 -2.523774)
+		(end -12.073271 -2.609703)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.073271 -2.609703)
+		(end 4.030315 -2.821593)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.469185 -2.800319)
+		(end 12.074368 -2.609233)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 6.45 -2.941054)
+			(xy 12.105381 -2.748257)
+			(xy 12.380394 -2.630394)
+			(xy 12.5 -2.351314)
+			(xy 12.5 -0.454763)
+			(xy 11.345431 2.631086)
+			(xy 11.049831 2.749326)
+			(xy -2.434396 2.938357)
+			(xy -4.240481 3.85)
+			(xy -6.45 3.85)
+			(xy -6.45 2.934664)
+			(xy -11.053004 2.748057)
+			(xy -11.345431 2.631086)
+			(xy -12.5 -0.454763)
+			(xy -12.5 -2.351314)
+			(xy -12.380394 -2.630394)
+			(xy -12.102888 -2.749326)
+			(xy 2.43897 -2.940666)
+			(xy 4.240481 -3.85)
+			(xy 6.45 -3.85)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole rect
+		(at 5.25 -2.65)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at -5.25 2.65)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Battery_Renata_CR2450NFV-LF.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

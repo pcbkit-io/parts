@@ -1,0 +1,181 @@
+(footprint "USB_C_Receptacle_HCTL_HC-TYPE-C-6P-01A"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "USB_C_Receptacle_HCTL_HC-TYPE-C-6P-01A. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "HC-TYPE-C-6P-01A")
+	(property "Reference" "REF**"
+		(at 0 -1.9 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "USB_C_Receptacle_HCTL_HC-TYPE-C-6P-01A"
+		(at 0 7.26 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -4.475 -0.54)
+			(xy 4.475 -0.54)
+			(xy 4.475 6.31)
+			(xy -4.475 6.31)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.885 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 4.585 1.21)
+		(end 4.585 2.49)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.585 4.91)
+		(end 4.585 6.42)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.585 6.42)
+		(end 4.585 6.42)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.585 1.21)
+		(end -4.585 2.49)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.585 4.91)
+		(end -4.585 6.42)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -5.07 -1.2)
+			(xy 5.07 -1.2)
+			(xy 5.07 4.9)
+			(xy 4.73 4.9)
+			(xy 4.73 6.56)
+			(xy -4.73 6.56)
+			(xy -4.73 4.9)
+			(xy -5.07 4.9)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "B12" smd rect
+		(at -2.75 -0.07)
+		(size 0.9 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B9" smd rect
+		(at -1.52 -0.07)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A5" smd rect
+		(at -0.5 -0.07)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B5" smd rect
+		(at 0.5 -0.07)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A9" smd rect
+		(at 1.52 -0.07)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A12" smd rect
+		(at 2.75 -0.07)
+		(size 0.9 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "SH" thru_hole oval
+		(at -4.32 0)
+		(size 1 1.9)
+		(drill oval 0.5 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole oval
+		(at 4.32 0)
+		(size 1 1.9)
+		(drill oval 0.5 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole oval
+		(at -4.32 3.7)
+		(size 1 1.9)
+		(drill oval 0.5 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole oval
+		(at 4.32 3.7)
+		(size 1 1.9)
+		(drill oval 0.5 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/USB_C_Receptacle_HCTL_HC-TYPE-C-6P-01A.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

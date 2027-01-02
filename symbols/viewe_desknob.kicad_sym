@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "VIEWE_DesKnob"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "VIEWE_DesKnob" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:VIEWE_DesKnob_D68mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://github.com/VIEWESMART/VIEWE-DesKnob" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A finished desk knob to write firmware for: a round 2.1 inch touch screen of 360 by 360 points in a case 68 mm across, whose metal ring turns with clicks, over a ring of twelve coloured lights. Inside are a 320 MHz ESP32-S31 with 16 MB of flash and 16 MB of PSRAM, Wi-Fi 6, Bluetooth and Zigbee, a microphone, a speaker, a microSD slot inside the case and a 750 mAh lithium cell that charges by USB-C. It has no header. For a volume knob, a media remote, a smart home dial, a desk clock or a voice assistant." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "VIEWE" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "SFG-VIEWE-DesKnob" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "VIEWE_DesKnob_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "VIEWE_DesKnob_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

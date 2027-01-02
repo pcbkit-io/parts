@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "JSN-SR04T_waterproof_ultrasonic_probe"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "JSN-SR04T_waterproof_ultrasonic_probe" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:JSN-SR04T_Probe_D25mm_H20.7mm_Lead2500mm_XHP-2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.creasol.it/jsn-sr04t-en.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The sealed 40 kHz transducer of the JSN-SR04T, the car-reversing-sensor shape: a Ø22 mm body 20.7 mm long under a Ø25 mm crowned flange, with a rubber ring under the flange and two tabs that spring out behind a wall, on a 2.5 m two-core lead to a JST XHP-2 plug for its control board. It both sends and hears through its face, so the face is the part of a case left open to the water or the air. Fits a Ø22 mm hole." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "JSN-SR04T probe" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "JSN-SR04T_waterproof_ultrasonic_probe_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "JSN-SR04T_waterproof_ultrasonic_probe_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "T1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "T2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

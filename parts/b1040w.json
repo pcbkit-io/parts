@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"b1040w","maker":"Hongjiacheng","name":"B1040W","packages":[["D_SOD-123",{"frame":[148.28,0.0,0.299],"high":[2.09,0.802,1.104],"low":[-2.09,-0.802,0.0]}]],"summary":"40 V, 1 A Schottky diode in SOD-123 with 0.5 V typical at 1 A: a polarity guard and ORing diode of a 5 V or 12 V supply, where a B5819W drops more.","symbols":["B1040W"]}

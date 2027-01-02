@@ -1,0 +1,114 @@
+(footprint "Antenna_Johanson_0868AT43A0020_7.0x2.0mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Antenna_Johanson_0868AT43A0020_7.0x2.0mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "0868AT43A0020 0868AT43A0020E Johanson 868 MHz 7.0 x 2.0 chip antenna")
+	(property "Reference" "REF**"
+		(at 0 -1.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Antenna_Johanson_0868AT43A0020_7.0x2.0mm"
+		(at 0 1.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -3.5 -1)
+			(xy 3.5 -1)
+			(xy 3.5 1)
+			(xy -3.5 1)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -2.74 -1.11)
+		(end 2.74 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.74 1.11)
+		(end 2.74 1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -4.25 -1.15)
+			(xy -3.75 -1.15)
+			(xy -3.75 -1.25)
+			(xy 3.75 -1.25)
+			(xy 3.75 -1.15)
+			(xy 4.25 -1.15)
+			(xy 4.25 1.15)
+			(xy 3.75 1.15)
+			(xy 3.75 1.25)
+			(xy -3.75 1.25)
+			(xy -3.75 1.15)
+			(xy -4.25 1.15)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -3.5 0)
+		(size 1 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 3.5 0)
+		(size 1 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Antenna_Johanson_0868AT43A0020_7.0x2.0mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

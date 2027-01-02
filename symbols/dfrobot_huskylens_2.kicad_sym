@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "DFRobot_HuskyLens_2"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "DFRobot_HuskyLens_2" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:DFRobot_HuskyLens_2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://wiki.dfrobot.com/SEN0638" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "DFRobot's AI vision sensor (SEN0638): a dual-core 1.6 GHz Kendryte K230 (6 TOPS, 1 GB LPDDR4, 8 GB eMMC) running face, object, line, colour and tag recognition and custom-trained models on a 2 MP GC2093 camera at 60 frames a second, with a 2.4 inch 640 by 480 IPS touch screen on its back, a microphone, a 1 W speaker, Wi-Fi 6 and a TF slot, in a 70 by 58 by 19 mm dark case (24 mm to the camera's front). It takes 3.3-5 V and 1.5-3 W, talks to an Arduino, micro:bit, ESP32 or Raspberry Pi over UART or I2C on its Gravity 4-pin socket, and has a USB-C socket." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "DFRobot" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "SEN0638" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "DFRobot_HuskyLens_2_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "DFRobot_HuskyLens_2_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

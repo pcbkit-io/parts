@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "GMI6050N-2C44DB"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GMI6050N-2C44DB" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Microphone_INGHAi_GMI6050N_D6.0mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590169116293570560" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "INGHAi's 6.0 x 5.0 mm noise-cancelling electret condenser capsule with two solder points on its back for wires, its FET inside: it favours a mouth a centimetre away over sound from afar. -44 dB against 1 V/Pa, 4.5 V standard and 10 V greatest supply through 2.2 kΩ, 100 Hz to 10 kHz, at least 58 dBA signal to noise. For a headset, a handset or an intercom's boom." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "INGHAi" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "GMI6050N-2C44DB" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C241709" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "GMI6050N-2C44DB_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "GMI6050N-2C44DB_1_1"
+			(pin passive line (at 7.62 2.54 180) (length 2.54) (name "OUT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

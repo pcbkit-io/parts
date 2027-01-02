@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Feetech_SM60CL_double-shaft_RS-485_servo"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Feetech_SM60CL_double-shaft_RS-485_servo" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Feetech_SM60CL_Servo_62x34x36mm_4P-5264" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.feetechrc.com/Data/feetechrc/upload/file/20260622/6391773516829510152727163.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Feetech's SM60CL, a 12 V coreless RS-485 servo with a horn on both faces: 60 kg·cm stalled and 35 rpm, 20 kg·cm rated, 9 to 12 V, 2.6 A stalled, 1:254 steel gears, a 12-bit magnetic encoder over its whole turn. It takes data packets on RS-485 and not a PWM pulse, and reports position, speed, load, voltage, current and temperature. A 62 by 34 by 40 mm aluminium case with six M3 threads on each face, Ø26 horns with eight M3 on a 21 mm circle and one 4-way 5264 socket, 180 g." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Feetech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "SM60CL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Feetech_SM60CL_double-shaft_RS-485_servo_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Feetech_SM60CL_double-shaft_RS-485_servo_1_1"
+			(pin bidirectional line (at -7.62 2.54 0) (length 2.54) (name "B" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at -7.62 0 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 12.7 270) (length 2.54) (name "V+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

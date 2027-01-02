@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "AIWF018"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "AIWF018" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_MyAntenna_AIWF018_50.85x8.5mm_Cable200mm_IPEX1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603371788173004800" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "MyAntenna's adhesive flex antenna for 2.4 GHz Wi-Fi and Bluetooth, a black strip 50.85 by 8.5 mm with 200 mm of 1.13 mm cable and a generation-1 IPEX (U.FL) plug, 50 Ω. 57 % efficient and 3.11 dBi at 2450 MHz, 61.29 % and 3.43 dBi at its best, VSWR of at most 3." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "FYT-01 2.4G" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "MyAntenna" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "AIWF018" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C22467602" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "AIWF018_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "AIWF018_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "RF" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

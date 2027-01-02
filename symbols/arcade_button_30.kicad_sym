@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "30_mm_arcade_button__Adafruit_471_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "30_mm_arcade_button__Adafruit_471_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Button_Arcade_30mm_SnapIn_Adafruit_471" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.adafruit.com/product/471" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A snap-in 30 mm arcade push button: a translucent clear housing (red, green, blue, pink, yellow too) with a Ø25 mm cap 2.5 mm proud of its Ø34 mm flange, held in its panel hole by clips, a gold-contact micro-switch on two lugs under it. Needs 1.5 in (38 mm) behind the panel. The button of arcade cabinets, game controllers and big friendly inputs." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "471" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "30_mm_arcade_button__Adafruit_471__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "30_mm_arcade_button__Adafruit_471__1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

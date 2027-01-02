@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HF2150"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "K" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HF2150" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Relay_SPST_Hongfa_HF2150" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588886986274430976" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Hongfa's black T-shaped power relay with one make contact of AgCdO for 30 A at 240 V AC or 20 A at 30 V DC, sealed, on the four pins of the T90 kind, 31.8 by 27 by 19.1 mm. The coil takes about 900 mW, 77 mA at 12 V or 36 mA at 24 V." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "HF2150" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HF2150_0_1"
+			(rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HF2150_1_1"
+			(pin passive line (at -10.16 2.54 0) (length 2.54) (name "COIL1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "COIL2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 2.54 180) (length 2.54) (name "COM" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "NO" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

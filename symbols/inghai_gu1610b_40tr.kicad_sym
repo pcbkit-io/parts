@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "GU1610B-40TR_ultrasonic_transceiver"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GU1610B-40TR_ultrasonic_transceiver" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Ultrasonic_D16mm_H10mm_P5mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588942570210930688" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Closed-face 40 kHz ultrasonic transducer that both sends and receives, in a metal can 16 mm across with a 12.5 mm nose, 10 mm deep in all, on two 0.6 mm leads 5 mm apart. At least 105 dB, an echo of at least 250 mV in the maker's test, a beam of 80° by 60°, up to 120 V peak to peak in short bursts, -40 to 80 °C." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "INGHAi" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "GU1610B-40TR" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C242189" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "GU1610B-40TR_ultrasonic_transceiver_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "GU1610B-40TR_ultrasonic_transceiver_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

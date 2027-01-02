@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "TDK_MMZ1005"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "FB" (at 3.175 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TDK_MMZ1005" (at 3.175 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:L_0402_1005Metric" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588933438653280256" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "General-signal 0402 ferrite beads for compact EMI filters.\nThe D241 and S241 materials both give 240 Ω at 100 MHz with ±25% tolerance.\nThe S grade has 0.28 Ω maximum DC resistance and supports 400 mA; the D grade has 0.90 Ω and supports 200 mA." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TDK_MMZ1005_0_1"
+			(polyline (pts (xy -2.1408 -0.3561) (xy 1.3788 1.6759) (xy 2.1408 0.3561) (xy -1.3788 -1.6759) (xy -2.1408 -0.3561)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy 0 0.8799) (xy 0 -0.8799)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "TDK_MMZ1005_1_1"
+			(pin passive line (at 0 3.81 270) (length 2.9301) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 2.9301) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

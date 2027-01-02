@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ICP682828HPMT"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ICP682828HPMT" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Battery_Renata_ICP682828HPMT_28x30x7.5mm_Leads" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.renata.com/en-us/downloads/?product=icp682828hpmt&fileid=0d4019dcc8b5491495ba850d3e" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Renata 3.8 V 560 mAh lithium-polymer pouch pack with its safety circuit, 28 by 30 mm and 7.5 mm thick at most, 10.3 g: charged to 4.35 V at 280 mA (560 mA at most) and discharged down to 3.0 V at 560 mA continuously, 1120 mA at most when not continuous. Red, black and white AWG 30 wires with stripped ends leave one end. For a wearable, a sensor or a handheld charged in place." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Renata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "ICP682828HPMT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ICP682828HPMT_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ICP682828HPMT_1_1"
+			(pin power_out line (at -7.62 2.54 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "NTC" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 2.54 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

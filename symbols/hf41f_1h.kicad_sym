@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HF41F_1H"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "K" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HF41F_1H" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Relay_Hongfa_HF41F_1H" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8564861748898385920" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Hongfa's 5 mm wide sealed interface relay with one make contact: 6 A at 250 V AC or 30 V DC from a case of 28 by 5 by 15 mm, all four pins in one row. The coil takes about 170 mW at 5 or 12 V, and 4000 V AC stand between coil and contacts." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "HF41F" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HF41F_1H_0_1"
+			(rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HF41F_1H_1_1"
+			(pin passive line (at -10.16 2.54 0) (length 2.54) (name "COIL1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "COIL2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 2.54 180) (length 2.54) (name "COM" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "NO" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

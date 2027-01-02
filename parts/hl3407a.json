@@ -1,0 +1,1 @@
+{"category":"discrete/mosfet","id":"hl3407a","maker":"Hongjiacheng","name":"HL3407A","packages":[["SOT-23_TO-236",{"frame":[165.603,-0.238,0.245],"high":[1.625,1.452,1.025],"low":[-1.625,-1.452,-0.0]}]],"summary":"P-channel MOSFET, 30 V and 4.1 A in SOT-23, 68 mΩ at a 4.5 V gate drive, for a 30 V high-side switch.","symbols":["HL3407A"]}

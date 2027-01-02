@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ZSRG-1608C-06-Z4"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ZSRG-1608C-06-Z4" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:LED_0603_ChauLight_ZSRG_1608" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755863279841218560" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Two-die red and green 0603 indicator with antiparallel wiring and two terminals. The current direction selects the colour. A clear window produces a 120° beam, and the layout fits a compact status indicator driven by two outputs." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Chau Light" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "ZSRG-1608C-06-Z4" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C7420558" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ZSRG-1608C-06-Z4_0_1"
+			(rectangle (start -10.16 2.54) (end 10.16 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ZSRG-1608C-06-Z4_1_1"
+			(pin passive line (at -12.7 0 0) (length 2.54) (name "GA_RK" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 12.7 0 180) (length 2.54) (name "RA_GK" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "M5Stack_Air_Quality_v1.1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M5Stack_Air_Quality_v1.1" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:M5Stack_AirQuality" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.m5stack.com/en/core/Air_Quality_v1.1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A finished air-quality monitor of 56 by 72 by 26.5 mm in a grey shell: Sensirion's SEN55 (dust from PM1.0 to PM10, humidity, temperature, VOC, NOx) and SCD40 (carbon dioxide), a 1.54 inch e-paper of 200 by 200, and an ESP32-S3 (two cores at 240 MHz, 8 MB of flash, no PSRAM, Wi-Fi, Bluetooth LE) on a Stamp-S3A. A clock wakes it to measure and it switches itself off again; a 600 mAh cell is built in. Two keys, a power key, a buzzer, USB-C and a Grove port. It is hung by LEGO pins, by four lugs for M3 screws or by its magnets." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "M5Stack_Air_Quality_v1.1_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "M5Stack_Air_Quality_v1.1_1_1"
+			(pin bidirectional line (at 7.62 2.54 180) (length 2.54) (name "G15" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 7.62 0 180) (length 2.54) (name "G13" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 12.7 270) (length 2.54) (name "5V" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

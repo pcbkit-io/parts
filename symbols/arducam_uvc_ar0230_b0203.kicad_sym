@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Arducam_2MP_AR0230_Wide_Angle_USB_Camera_Board__32_x_32_mm_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Arducam_2MP_AR0230_Wide_Angle_USB_Camera_Board__32_x_32_mm_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Arducam_USB_UVC_AR0230_32x32_B0203" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.uctronics.com/download/Amazon/B0203.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A 32 by 32 mm USB 2.0 webcam board (Arducam B0203): a 2 megapixel 1/2.7 inch onsemi AR0230 sensor with 96 dB wide dynamic range behind a 100° M12 lens, streaming 1080p at 25 frames a second as MJPG, H.264 or YUY2 to any UVC host (Windows, Linux, macOS, Android, a Raspberry Pi) with no driver. It takes 5 V and at most 300 mA from the 1 m USB cable plugged into the socket on its back, and has four 2.2 mm corner holes 28 mm apart; the M12 holder takes other lenses. Discontinued; Arducam's B0438 replaces it on a 38 mm board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Arducam" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "B0203" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Arducam_2MP_AR0230_Wide_Angle_USB_Camera_Board__32_x_32_mm__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Arducam_2MP_AR0230_Wide_Angle_USB_Camera_Board__32_x_32_mm__1_1"
+		)
+		(embedded_fonts no)
+	)
+)

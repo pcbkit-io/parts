@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "STHW4-DU-HS3001X510"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "STHW4-DU-HS3001X510" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:CurrentPlate_STEIPU_30x1.5x1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8758046628249395200" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "STEIPU H62 brass strip for soldering flat on an exposed PCB conductor. The strip is 30 mm long by 1.5 mm wide with a 1 mm thickness and a bright tin finish. It supplies additional cross section and heat spreading along one net." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "STEIPU" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "STHW4-DU-HS3001X510" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C18548289" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "STHW4-DU-HS3001X510_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "STHW4-DU-HS3001X510_1_1"
+			(pin passive line (at 0 -10.16 90) (length 2.54) (name "PLATE" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

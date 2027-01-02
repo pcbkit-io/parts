@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "9A.520"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "9A.520" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Fuseholder_Clip-5x20mm_Xucheng_9A.520" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588897881927794688" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Single clip for a 5.2 by 20 mm (5x20) glass fuse, through-hole, one clip with two legs 4.8 mm apart, tinned brass: two clips make a holder on a board, one at each end of the fuse, where an open holder with a cover (BLX-A) is not wanted. Xucheng's environmental-grade 5x20 fuse clip, the most stocked." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Xucheng Elec" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "5x20 environmental fuse clip" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C3130" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "9A.520_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "9A.520_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

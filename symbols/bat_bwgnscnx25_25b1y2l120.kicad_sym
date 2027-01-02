@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BWGNSCNX25-25B1Y2L120"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BWGNSCNX25-25B1Y2L120" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_BAT_BWGNSCNX25-25B1Y2L120_25x25mm_Cable120mm_IPEX1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756570048180178944" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A flat active GPS and BeiDou antenna for the inside of a device: a 2 mm ceramic patch of 25 by 25 mm on a small board with a 21.5 dB amplifier under a shield, 4.6 mm high in all, with 120 mm of thin coaxial cable and an IPEX-1 (U.FL, MHF1) plug. 1575 and 1561 MHz (±5), right-hand circular, 1.8 to 3.6 V at 4.3 mA fed up the cable." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "BAT WIRELESS" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BWGNSCNX25-25B1Y2L120" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C784385" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BWGNSCNX25-25B1Y2L120_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "BWGNSCNX25-25B1Y2L120_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "ANT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

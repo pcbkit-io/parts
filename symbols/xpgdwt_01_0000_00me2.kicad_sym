@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "XPGDWT-01-0000-00ME2"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "XPGDWT-01-0000-00ME2" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:LED_Cree_XLamp_XP-G3_3.45x3.45mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cree-led.com/media/documents/dsXPG3.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Cree's XLamp XP-G3 white power LED in its 3.45 mm ceramic package, 2.26 mm high under a dome: cool white, 5700 K (kit E2), 70 CRI typical, at least 172 lm at 350 mA and 85 °C, 2.7 V typical, 125 degrees, to 2 A, 1.1 °C/W junction to solder point. One LED for a flashlight, a street or grow light, driven by a constant-current driver and soldered to a metal-core board that carries the heat away through its centre pad." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "XPGDWT-01-0000-00ME2_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "XPGDWT-01-0000-00ME2_1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 2.54 180) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "TH" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "FS7040DS0830-H16.8"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "FS7040DS0830-H16.8" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_FUET_FS7040DS0830-H16.8_41x71mm_SolderLugs" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590163989054590976" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "FUET FS7040DS0830-H16.8, an oblong 71 by 41 mm full-range speaker 16.8 mm deep with a black cone, a steel basket with four screw holes and two soldering lugs: 8 ohms, 3 W rated and 3.5 W for a second at most, 93 dB at 0.1 W and 0.1 m, response to 20 kHz. The size of small televisions and monitors: for a radio, an intercom, a game cabinet or a voice device with some room behind the panel." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "FUET" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FS7040DS0830-H16.8" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C782104" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "FS7040DS0830-H16.8_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "FS7040DS0830-H16.8_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

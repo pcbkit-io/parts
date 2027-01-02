@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ANT3216LL00R2400A"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ANT3216LL00R2400A" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_YAGEO_ANT3216LL00R2400A" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588904365993811968" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "YAGEO’s 3.20 mm ceramic antenna covers 2.4 to 2.5 GHz for Wi-Fi, Bluetooth and Zigbee. S1 is the 50 Ω feed and S2 is the far solder terminal on the evaluation board. Typical peak gain is 5.05 dBi on the manufacturer’s board, with maximum input power of 1 W." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "ANT3216LL00R2400A" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C293767" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ANT3216LL00R2400A_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ANT3216LL00R2400A_1_1"
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "RF" (effects (font (size 1.27 1.27)))) (number "S1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "SOLDER" (effects (font (size 1.27 1.27)))) (number "S2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

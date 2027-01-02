@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ZY12PDN_USB-PD_Trigger_Module"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ZY12PDN_USB-PD_Trigger_Module" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:ZY12PDN_USB-PD_Trigger_Module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.joy-it.net/files/files/Produkte/COM-ZY12PDN/COM-ZY12PDN_Datasheet_2021-05-14.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A 31 by 15 mm USB-PD trigger board with a USB-C plug socket: it negotiates 5, 9, 12, 15 or 20 V (set by a button, shown by an RGB LED) from a USB Power Delivery charger and hands up to 5 A, 100 W to a pair of 5 mm screw-terminal holes or USB-A pads. It makes a laptop charger a bench or project supply for a router, a LED strip, a soldering iron or a motor driver. Sold by Joy-it as COM-ZY12PDN and by many sellers as ZY12PDN, ZY12PDN-1 to -3." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Joy-it" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "COM-ZY12PDN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ZY12PDN_USB-PD_Trigger_Module_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ZY12PDN_USB-PD_Trigger_Module_1_1"
+			(pin power_out line (at 7.62 5.08 180) (length 2.54) (name "OUT+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "OUT-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

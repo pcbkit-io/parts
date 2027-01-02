@@ -1,0 +1,150 @@
+(footprint "Semtech_WLCSP-8_1.69x0.92mm_Layout4x2_P0.4mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Semtech_WLCSP-8_1.69x0.92mm_Layout4x2_P0.4mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "SX9324 WLCSP-8 WLCSP-8(0.92x1.69) UFBGA-8 1.69x0.92")
+	(property "Reference" "REF**"
+		(at 0 -2.16 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Semtech_WLCSP-8_1.69x0.92mm_Layout4x2_P0.4mm"
+		(at 0 2.16 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -0.845 -0.23)
+			(xy -0.615 -0.46)
+			(xy 0.845 -0.46)
+			(xy 0.845 0.46)
+			(xy -0.845 0.46)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.281667 0.281667)
+				(thickness 0.04225)
+			)
+		)
+	)
+	(fp_line
+		(start -0.955 -0.57)
+		(end 0.955 -0.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.955 0.57)
+		(end 0.955 0.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.205 -0.52)
+			(xy -1.445 -0.85)
+			(xy -0.965 -0.85)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.85 -1.46)
+			(xy 1.85 -1.46)
+			(xy 1.85 1.46)
+			(xy -1.85 1.46)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "A1" smd circle
+		(at -0.6 -0.2)
+		(size 0.21 0.21)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A2" smd circle
+		(at -0.2 -0.2)
+		(size 0.21 0.21)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A3" smd circle
+		(at 0.2 -0.2)
+		(size 0.21 0.21)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A4" smd circle
+		(at 0.6 -0.2)
+		(size 0.21 0.21)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B1" smd circle
+		(at -0.6 0.2)
+		(size 0.21 0.21)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B2" smd circle
+		(at -0.2 0.2)
+		(size 0.21 0.21)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B3" smd circle
+		(at 0.2 0.2)
+		(size 0.21 0.21)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B4" smd circle
+		(at 0.6 0.2)
+		(size 0.21 0.21)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Semtech_WLCSP-8_1.69x0.92mm_Layout4x2_P0.4mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

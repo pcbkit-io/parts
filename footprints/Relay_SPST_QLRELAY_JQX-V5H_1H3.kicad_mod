@@ -1,0 +1,138 @@
+(footprint "Relay_SPST_QLRELAY_JQX-V5H_1H3"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Relay_SPST_QLRELAY_JQX-V5H_1H3. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "JQX-V5H 1HP3")
+	(property "Reference" "REF**"
+		(at 0 -14.05 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Relay_SPST_QLRELAY_JQX-V5H_1H3"
+		(at 0 14.05 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -6 -13.1)
+			(xy 23.1 -13.1)
+			(xy 23.1 13.1)
+			(xy -6 13.1)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 8.55 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -6.11 -13.21)
+		(end 23.21 -13.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 23.21 -13.21)
+		(end 23.21 13.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.11 13.21)
+		(end 23.21 13.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.11 -13.21)
+		(end -6.11 13.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -6.25 -13.35)
+			(xy 23.35 -13.35)
+			(xy 23.35 13.35)
+			(xy -6.25 13.35)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "87" thru_hole circle
+		(at 17.9 0)
+		(size 4 4)
+		(drill 2.6)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "30" thru_hole circle
+		(at 0 0)
+		(size 4 4)
+		(drill 2.6)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "86" thru_hole circle
+		(at 9.5 8.4)
+		(size 4 4)
+		(drill 2.6)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "85" thru_hole circle
+		(at 9.5 -8.4)
+		(size 4 4)
+		(drill 2.6)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Relay_SPST_QLRELAY_JQX-V5H_1H3.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

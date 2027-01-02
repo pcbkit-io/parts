@@ -1,0 +1,33 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BESDU0402-14"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "RV" (at 2.54 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "BESDU0402-14" (at 2.54 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:D_0402_1005Metric_BodyEmcGrey" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893733865861120" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Bidirectional BORN chip polymer ESD suppressor for a low-capacitance line in 0402. The manufacturer lists 14 V operation and 0.15 pF typical capacitance. The typical 30 V clamp applies to the 8 kV contact test, measured after the initial pulse." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "BORN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BESDU0402-14" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C316053" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BESDU0402-14_0_0"
+			(text "U" (at -2.159 -0.508 0) (effects (font (size 1.27 1.27))))
+		)
+		(symbol "BESDU0402-14_0_1"
+			(rectangle (start -0.889 2.667) (end 0.889 -2.667) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy -2.667 -1.778) (xy -1.778 -1.778) (xy 1.778 1.778)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "BESDU0402-14_1_1"
+			(pin passive line (at 0 3.81 270) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

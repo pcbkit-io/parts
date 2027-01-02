@@ -1,0 +1,22 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Waveshare_ESP32-P4-Knob-Touch-AMOLED-1.75"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Waveshare_ESP32-P4-Knob-Touch-AMOLED-1.75" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Waveshare_ESP32-P4-Knob-Touch-AMOLED-1.75_D62.0mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.waveshare.com/ESP32-P4-Knob-Touch-AMOLED-1.75X" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A finished desk knob to write firmware for: a 1.75 inch, 466 by 466 round AMOLED with capacitive touch in a metal case 62 mm across and 30.1 high, whose upper ring turns with clicks and answers with a vibration motor. Inside are an ESP32-P4 (two RISC-V cores, 32 MB of PSRAM in the chip) with 32 MB of flash, an ESP32 for Wi-Fi 4, classic Bluetooth and BLE 4.2, two microphones, a codec with a 3.5 mm jack, a motion sensor, a clock chip, a microSD card and a power chip that charges a lithium cell. It has no header. For a volume knob, a media remote, a desk clock, a smart home dial or a second screen of a computer." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Waveshare_ESP32-P4-Knob-Touch-AMOLED-1.75_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Waveshare_ESP32-P4-Knob-Touch-AMOLED-1.75_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,1 @@
+{"category":"discrete/transistor","id":"ktn2222as","maker":"KEC","name":"KTN2222AS","packages":[["SOT-23_TO-236",{"frame":[165.603,-0.238,0.245],"high":[1.625,1.452,1.025],"low":[-1.625,-1.452,-0.0]}]],"summary":"A 40 V, 600 mA NPN switch and amplifier in SOT-23. The AS selection has gain 100 to 300 at a 150 mA collector current.","symbols":["KTN2222AS"]}

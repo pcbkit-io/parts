@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "FS9050W0850-H38.5"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "FS9050W0850-H38.5" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_FUET_FS9050W0850-H38.5_50x90mm_SolderLugs" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603063636667744256" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "FUET FS9050W0850-H38.5, an oblong 90 by 50 mm speaker with a waterproof PET cone, a steel basket with four slotted holes and a shielding cover over its 45 mm ferrite magnet, 38.5 mm deep: 8 ohms, 5 W rated and 6 W at most, resonance 380 Hz, 90 dB at 0.1 W and 0.1 m, response to 20 kHz. For a vending machine, an intercom, a kiosk or an outdoor voice device, wired to two lugs." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "FUET" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FS9050W0850-H38.5" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C19191062" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "FS9050W0850-H38.5_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "FS9050W0850-H38.5_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

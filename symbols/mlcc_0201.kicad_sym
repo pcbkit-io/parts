@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "mlcc_0201"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C" (at 3.175 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "mlcc_0201" (at 3.175 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:C_0201_0603Metric" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178692213321728" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "General-purpose 0201 (0603 metric, 0.6 by 0.3 mm) multilayer ceramic capacitors in X5R, from 10 nF to 2.2 µF at 6.3 to 25 V: the decoupling capacitors of the densest boards, the Raspberry Pi Pico's and Seeed's XIAO modules among them, placed by a machine alone." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "mlcc_0201_0_1"
+			(polyline (pts (xy -1.905 0.635) (xy 1.905 0.635)) (stroke (width 0.4064) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.905 -0.635) (xy 1.905 -0.635)) (stroke (width 0.4064) (type default)) (fill (type none)))
+		)
+		(symbol "mlcc_0201_1_1"
+			(pin passive line (at 0 3.81 270) (length 3.175) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 3.175) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "YXC_F4-49S_Crystal_Insulator"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "YXC_F4-49S_Crystal_Insulator" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Spacer_YXC_F4-49S_10.8x4.45mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588934281070039040" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Thin milky white PTFE spacer for two-lead HC-49U, HC-49T and HC-49S crystals. It sits between the metal crystal can and the PCB and lets the leads pass through its two 0.38 mm holes. The insulating sheet is 0.20 mm thick and has no terminals of its own." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "YXC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "49S DIP" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C35018" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "YXC_F4-49S_Crystal_Insulator_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "YXC_F4-49S_Crystal_Insulator_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

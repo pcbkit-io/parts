@@ -1,0 +1,180 @@
+(footprint "LilyGO_T-Connect-Pro"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "LilyGO_T-Connect-Pro. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "LilyGO T-Connect-Pro LILYGO T-Connect Pro H761")
+	(property "Reference" "REF**"
+		(at 0 -47.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LilyGO_T-Connect-Pro"
+		(at 0 43.41 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -35.6 42.45)
+			(xy -35.5904 -42.0475)
+			(xy -35.5619 -42.1413)
+			(xy -35.5157 -42.2278)
+			(xy -35.4536 -42.3036)
+			(xy -35.3778 -42.3657)
+			(xy -35.2913 -42.4119)
+			(xy -35.1975 -42.4404)
+			(xy -3.484 -46.912)
+			(xy 3.293 -46.95)
+			(xy 35.6 -42.45)
+			(xy 37.5 -1.5)
+			(xy 37.5 1.5)
+			(xy 35.6 42.45)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.95 -2.27 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 35.705648 -42.546346)
+		(end 37.61 -1.502551)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 37.61 -1.502551)
+		(end 37.61 1.502551)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 37.61 1.502551)
+		(end 35.705015 42.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 35.705015 42.56)
+		(end -35.710012 42.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -35.710012 42.56)
+		(end -35.700398 -42.063848)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start -35.700398 -42.063848)
+		(mid -35.531765 -42.381765)
+		(end -35.221311 -42.548131)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -35.221311 -42.548131)
+		(end -3.492024 -47.021957)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.492024 -47.021957)
+		(end 3.300317 -47.060043)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.300317 -47.060043)
+		(end 35.705648 -42.546346)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 35.840109 -42.668969)
+			(xy 37.75 -1.505797)
+			(xy 37.75 1.505797)
+			(xy 35.838669 42.7)
+			(xy -35.850028 42.7)
+			(xy -35.840396 -42.084655)
+			(xy -35.793972 -42.237446)
+			(xy -35.724649 -42.367239)
+			(xy -35.631247 -42.481247)
+			(xy -35.517239 -42.574649)
+			(xy -35.387446 -42.643972)
+			(xy -35.251616 -42.685243)
+			(xy -3.502236 -47.161902)
+			(xy 3.30963 -47.200097)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/LilyGO_T-Connect-Pro.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

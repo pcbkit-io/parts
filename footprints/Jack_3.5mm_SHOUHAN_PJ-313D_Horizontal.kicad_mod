@@ -1,0 +1,218 @@
+(footprint "Jack_3.5mm_SHOUHAN_PJ-313D_Horizontal"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Jack_3.5mm_SHOUHAN_PJ-313D_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "PJ-313D")
+	(property "Reference" "REF**"
+		(at 0 -0.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Jack_3.5mm_SHOUHAN_PJ-313D_Horizontal"
+		(at 0 14.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -3 0)
+			(xy 3 0)
+			(xy 3 14)
+			(xy -3 14)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 7 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.11 -0.11)
+		(end 3.11 -0.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.11 -0.11)
+		(end 3.11 3.29)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.11 5.31)
+		(end 3.11 6.49)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.11 8.51)
+		(end 3.11 9.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.11 12.01)
+		(end 3.11 14.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.11 14.11)
+		(end 3.11 14.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.11 -0.11)
+		(end -3.11 3.29)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.11 5.31)
+		(end -3.11 6.49)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.11 8.51)
+		(end -3.11 9.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.11 12.01)
+		(end -3.11 14.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -4.75 3.3)
+			(xy -3.25 3.3)
+			(xy -3.25 -0.25)
+			(xy 3.25 -0.25)
+			(xy 3.25 3.3)
+			(xy 4.75 3.3)
+			(xy 4.75 12)
+			(xy 3.25 12)
+			(xy 3.25 14.25)
+			(xy -3.25 14.25)
+			(xy -3.25 12)
+			(xy -4.75 12)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "A" smd rect
+		(at -3.625 4.3)
+		(size 1.75 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A" smd rect
+		(at 3.625 4.3)
+		(size 1.75 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B" smd rect
+		(at -3.625 7.5)
+		(size 1.75 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B" smd rect
+		(at 3.625 7.5)
+		(size 1.75 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "C" smd rect
+		(at -3.625 11)
+		(size 1.75 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "C" smd rect
+		(at 3.625 11)
+		(size 1.75 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 5)
+		(size 1.4 1.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 11)
+		(size 1.4 1.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Jack_3.5mm_SHOUHAN_PJ-313D_Horizontal.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

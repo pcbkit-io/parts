@@ -1,0 +1,150 @@
+(footprint "Crystal_SMD_NDK_NX5032GA_BaseNavyLidAluminaBlackMarkingGrey"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Crystal_SMD_NDK_NX5032GA_BaseNavyLidAluminaBlackMarkingGrey. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -2.55 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Crystal_SMD_NDK_NX5032GA_BaseNavyLidAluminaBlackMarkingGrey"
+		(at 0 2.55 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -2.5 -1.6)
+			(xy 2.5 -1.6)
+			(xy 2.5 1.6)
+			(xy -2.5 1.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.833333 0.833333)
+				(thickness 0.125)
+			)
+		)
+	)
+	(fp_line
+		(start -2.61 -1.71)
+		(end 2.61 -1.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.61 -1.71)
+		(end 2.61 -1.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.61 1.46)
+		(end 2.61 1.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.61 1.71)
+		(end 2.61 1.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.61 -1.71)
+		(end -2.61 -1.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.61 1.46)
+		(end -2.61 1.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -3.25 -1.45)
+			(xy -2.75 -1.45)
+			(xy -2.75 -1.85)
+			(xy 2.75 -1.85)
+			(xy 2.75 -1.45)
+			(xy 3.25 -1.45)
+			(xy 3.25 1.45)
+			(xy 2.75 1.45)
+			(xy 2.75 1.85)
+			(xy -2.75 1.85)
+			(xy -2.75 1.45)
+			(xy -3.25 1.45)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -2 0)
+		(size 2 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 2 0)
+		(size 2 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Crystal_SMD_NDK_NX5032GA_BaseNavyLidAluminaBlackMarkingGrey.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

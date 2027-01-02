@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Feetech_FT8346M_360_degree_position_servo"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Feetech_FT8346M_360_degree_position_servo" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Feetech_FT8346M_Servo_40x20x43.05mm_Cable300mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.feetechrc.com/Data/feetechrc/upload/file/20260623/6391782377214048332366579.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Feetech's FT8346M, a strong standard-size hobby servo that goes to any angle of a whole turn, read by a 12-bit magnetic encoder: 40 kg·cm stalled and 45 rpm at 7.4 V, 32.5 kg·cm at 6 V, 4 to 8.4 V, 3.1 A stalled, 1:378 steel gears, a coreless motor. A pulse of 500 to 2500 µs every 20 ms sets it over 360°. A grooved black 40 by 20 by 43 mm aluminium case with 54.5 mm ears, a 25-tooth 5.9 mm spline and a 30 cm lead to a 3-way plug, 91.5 g." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Feetech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FT8346M" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Feetech_FT8346M_360_degree_position_servo_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Feetech_FT8346M_360_degree_position_servo_1_1"
+			(pin input line (at -7.62 0 0) (length 2.54) (name "SIG" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "V+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

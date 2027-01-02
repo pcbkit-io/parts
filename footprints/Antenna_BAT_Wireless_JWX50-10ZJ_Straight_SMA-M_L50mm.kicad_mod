@@ -1,0 +1,279 @@
+(footprint "Antenna_BAT_Wireless_JWX50-10ZJ_Straight_SMA-M_L50mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Antenna_BAT_Wireless_JWX50-10ZJ_Straight_SMA-M_L50mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "BAT WIRELESS 50 mm straight SMA rubber antenna")
+	(property "Reference" "REF**"
+		(at 0 -5.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Antenna_BAT_Wireless_JWX50-10ZJ_Straight_SMA-M_L50mm"
+		(at 0 5.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy 0 0)
+			(xy 0.046 -0.605)
+			(xy 0.183 -1.186)
+			(xy 0.404 -1.722)
+			(xy 0.703 -2.192)
+			(xy 1.067 -2.578)
+			(xy 1.482 -2.864)
+			(xy 1.932 -3.04)
+			(xy 2.4 -3.1)
+			(xy 31.4 -5)
+			(xy 47.4 -4)
+			(xy 50 -3.7)
+			(xy 50 3.7)
+			(xy 47.4 4)
+			(xy 31.4 5)
+			(xy 2.4 3.1)
+			(xy 1.932 3.04)
+			(xy 1.482 2.864)
+			(xy 1.067 2.578)
+			(xy 0.703 2.192)
+			(xy 0.404 1.722)
+			(xy 0.183 1.186)
+			(xy 0.046 0.605)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 25 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 50.11 -3.798038)
+		(end 50.11 3.798038)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 50.11 3.798038)
+		(end 47.409742 4.109606)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 47.409742 4.109606)
+		(end 31.399834 5.110225)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 31.399834 5.110225)
+		(end 2.3894 3.209541)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.3894 3.209541)
+		(end 1.904562 3.147383)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.904562 3.147383)
+		(end 1.430069 2.961803)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.430069 2.961803)
+		(end 0.994974 2.661955)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.994974 2.661955)
+		(end 0.6158 2.259863)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.6158 2.259863)
+		(end 0.305994 1.772878)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start 0.305994 1.772878)
+		(mid -0.110317 0)
+		(end 0.305994 -1.772878)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.305994 -1.772878)
+		(end 0.6158 -2.259863)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.6158 -2.259863)
+		(end 0.994974 -2.661955)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.994974 -2.661955)
+		(end 1.430069 -2.961803)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.430069 -2.961803)
+		(end 1.904562 -3.147383)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.904562 -3.147383)
+		(end 2.3894 -3.209541)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.3894 -3.209541)
+		(end 31.399834 -5.110225)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 31.399834 -5.110225)
+		(end 47.409742 -4.109606)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 47.409742 -4.109606)
+		(end 50.11 -3.798038)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 47.422141 -4.249104)
+			(xy 50.25 -3.922813)
+			(xy 50.25 3.922813)
+			(xy 47.422141 4.249104)
+			(xy 31.399624 5.250511)
+			(xy 2.375909 3.348958)
+			(xy 1.869641 3.284051)
+			(xy 1.363976 3.08628)
+			(xy 0.903306 2.768806)
+			(xy 0.504818 2.346234)
+			(xy 0.18126 1.837631)
+			(xy -0.055741 1.262824)
+			(xy -0.201802 0.643397)
+			(xy -0.250722 0)
+			(xy -0.201802 -0.643397)
+			(xy -0.055741 -1.262824)
+			(xy 0.18126 -1.837631)
+			(xy 0.504818 -2.346234)
+			(xy 0.903306 -2.768806)
+			(xy 1.363976 -3.08628)
+			(xy 1.869641 -3.284051)
+			(xy 2.375909 -3.348958)
+			(xy 31.399624 -5.250511)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Antenna_BAT_Wireless_JWX50-10ZJ_Straight_SMA-M_L50mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

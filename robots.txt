@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://parts.pcbkit.io/sitemap.xml

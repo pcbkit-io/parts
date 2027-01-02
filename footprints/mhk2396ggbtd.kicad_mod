@@ -1,0 +1,257 @@
+(footprint "mhk2396ggbtd"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "mhk2396ggbtd. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -8.63 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "mhk2396ggbtd"
+		(at 0 4.87 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -2.16 -5.08)
+			(xy -1.47821 -6.69229)
+			(xy -1.38564 -6.88)
+			(xy -1.26937 -7.05402)
+			(xy -1.13137 -7.21137)
+			(xy -0.97402 -7.34937)
+			(xy -0.8 -7.46564)
+			(xy -0.61229 -7.55821)
+			(xy -0.41411 -7.62548)
+			(xy -0.20884 -7.66631)
+			(xy 0 -7.68)
+			(xy 0.20884 -7.66631)
+			(xy 0.41411 -7.62548)
+			(xy 0.61229 -7.55821)
+			(xy 0.8 -7.46564)
+			(xy 0.97402 -7.34937)
+			(xy 1.13137 -7.21137)
+			(xy 1.26937 -7.05402)
+			(xy 1.38564 -6.88)
+			(xy 1.47821 -6.69229)
+			(xy 2.16 -5.08)
+			(xy 2.16 3.92)
+			(xy -2.16 3.92)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy 2.16 0.81748)
+			(xy 1.880112 0.903158)
+			(xy 2.16 1.81748)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -1.88 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 2.27 -5.102302)
+		(end 2.27 -1.145637)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.27 1.152426)
+		(end 2.27 1.392223)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.27 3.690286)
+		(end 2.27 4.03)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.27 4.03)
+		(end -2.27 4.03)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.27 4.03)
+		(end -2.27 3.690286)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.27 1.392223)
+		(end -2.27 1.152426)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.27 -1.145637)
+		(end -2.27 -5.102302)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.27 -5.102302)
+		(end -1.578279 -6.738076)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start -1.578279 -6.738076)
+		(mid 0 -7.790236)
+		(end 1.578279 -6.738076)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.578279 -6.738076)
+		(end 2.27 -5.102302)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 2.405 0)
+			(xy 2.735 -0.24)
+			(xy 2.735 0.24)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 0.241542 -7.914703)
+			(xy 0.478951 -7.86748)
+			(xy 0.708165 -7.789676)
+			(xy 0.925266 -7.682612)
+			(xy 1.126537 -7.548134)
+			(xy 1.308526 -7.388526)
+			(xy 1.468134 -7.206537)
+			(xy 1.602612 -7.005266)
+			(xy 1.70564 -6.79635)
+			(xy 2.41 -5.130686)
+			(xy 2.41 4.17)
+			(xy -2.41 4.17)
+			(xy -2.41 -5.130686)
+			(xy -1.70564 -6.79635)
+			(xy -1.602612 -7.005266)
+			(xy -1.468134 -7.206537)
+			(xy -1.308526 -7.388526)
+			(xy -1.126537 -7.548134)
+			(xy -0.925266 -7.682612)
+			(xy -0.708165 -7.789676)
+			(xy -0.478951 -7.86748)
+			(xy -0.241542 -7.914703)
+			(xy 0 -7.930537)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole rect
+		(at 1.27 0)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at -1.27 0)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at 1.27 2.54)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole circle
+		(at -1.27 2.54)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/mhk2396ggbtd.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "CAB.774"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "CAB.774" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Cable_Taoglas_CAB.774_RP-SMA-F_Bulkhead_UFL_L100mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.taoglas.com/datasheets/CAB.774.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Taoglas CAB.774, a 100 mm pigtail from a Hirose U.FL plug to an RP-SMA jack made for a panel: 1.13 mm black coaxial cable under a 17 mm heat-shrink sleeve, a gold RP-SMA(F) bulkhead jack with a 1/4-36 barrel 7 mm long, a red O-ring, a lock washer and a nut. The U.FL end clicks onto the receptacle of a Wi-Fi, LoRa or LTE module and the jack puts its antenna on the case wall." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Taoglas" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CAB.774" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "CAB.774_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "CAB.774_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "RF" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

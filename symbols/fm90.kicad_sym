@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "FM90_gear_motor_in_a_micro_servo_case"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "FM90_gear_motor_in_a_micro_servo_case" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Gearmotor_Feetech_FM90_MicroServoCase" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2941/FM90+specs.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Pin order unconfirmed. Check the manufacturer's pin diagram before fabrication. Feetech's brushed motor and plastic gears in the case of a 9 g micro servo, with no electronics inside: two leads, and it turns either way without end, 80 rpm at 4.8 V and 100 rpm at 6 V. It fits where an SG90 fits and takes a servo's arms on its 20-tooth spline, so a little wheel, a turntable or a winder screws on. 130 mA with no load at 6 V, 800 mA stalled, 1.5 kg·cm at the stall. It needs an H-bridge, not a servo signal." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Feetech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FM90" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "FM90_gear_motor_in_a_micro_servo_case_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "FM90_gear_motor_in_a_micro_servo_case_1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "M1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "M2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

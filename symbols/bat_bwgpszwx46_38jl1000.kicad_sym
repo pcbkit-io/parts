@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BWGPSZWX46-38JL1000"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BWGPSZWX46-38JL1000" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_BAT_Wireless_BWGPSZWX46-38JL1000_45.5x38.3mm_Cable1m_SMA-M" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8758080103324622848" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "An active GPS and BeiDou antenna in a black case of 45.5 by 38.3 by 13.7 mm on 1 m of RG174 cable with an SMA male plug: 1575 and 1561 MHz (±5), right-hand circular, a 21.5 dB amplifier inside that draws 4.3 mA at 1.8 to 3.6 V fed up the cable. For a GNSS receiver in a vehicle, a cabinet or indoors, its antenna put where it sees the sky." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "BAT WIRELESS" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BWGPSZWX46-38JL1000" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C497031" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BWGPSZWX46-38JL1000_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "BWGPSZWX46-38JL1000_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "ANT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

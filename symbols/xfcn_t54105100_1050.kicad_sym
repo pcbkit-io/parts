@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "T54105100-1050"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "T54105100-1050" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Terminal_XFCN_T54105100-1050_M5" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588936583508054016" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Tin-plated brass through-hole terminal with a top-facing M5 tapped hole. The pressed bridge takes a ring lug and the four wide solder tails carry one electrical net. XFCN rates it at 50 A and specifies a maximum screw torque of 2.4 N·m." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "T54105100-1050" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C2689193" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "T54105100-1050_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "T54105100-1050_1_1"
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "Terminal" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

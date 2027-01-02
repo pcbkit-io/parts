@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "yageo_axial_zero"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R" (at 1.905 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "yageo_axial_zero" (at 1.905 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588891936640421888" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Axial zero-ohm link in the MFR-25 profile with taped leads. It is a through-hole assembly jumper for route crossings and configuration links. The resistor body allows it to be handled like the other taped parts before forming and soldering." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "MFR-25-T-52-0R" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C173063" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "yageo_axial_zero_0_1"
+			(rectangle (start -0.889 2.667) (end 0.889 -2.667) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "yageo_axial_zero_1_1"
+			(pin passive line (at 0 3.81 270) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

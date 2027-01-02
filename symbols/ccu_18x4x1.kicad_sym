@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Ccu-18_4_1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Ccu-18_4_1" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:CurrentPlate_Yezhan_Ccu-18x4x1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589836827713970177" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Yezhan's tinned copper overcurrent plate, 18 by 4 mm and 1 mm thick, rated 120 A: soldered flat over an exposed trace or pour to carry far more current than the copper alone, or to spread its heat. It has one pad and no electrical function of its own: it is a part of the net it lies on." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Shenzhen Yezhan Elec" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "Ccu-18*4*1-X1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C695782" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Ccu-18_4_1_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Ccu-18_4_1_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "PLATE" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

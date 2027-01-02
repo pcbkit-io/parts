@@ -1,0 +1,22 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Waveshare_RP2350-Touch-AMOLED-1.8"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Waveshare_RP2350-Touch-AMOLED-1.8" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Waveshare_RP2350-Touch-AMOLED-1.8_37.6x45.2mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.waveshare.com/wiki/RP2350-Touch-AMOLED-1.8" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A small watch-shaped computer in a black case of 37.6 by 45.2 by 15.0 mm: a 1.8 inch, 368 by 448 AMOLED colour screen with capacitive touch under rounded glass, an RP2350A (two cores at 150 MHz, Arm Cortex-M33 or RISC-V, 520 kB of RAM) with 16 MB of flash, a microphone, a speaker, a six-axis motion sensor, a clock chip, a microSD slot, a power chip that charges a lithium cell inside, BOOT and PWR buttons and USB-C. No radio, and no pins for other electronics outside the case. For a pocket instrument, a game, a voice recorder or a desk clock." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Waveshare_RP2350-Touch-AMOLED-1.8_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Waveshare_RP2350-Touch-AMOLED-1.8_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

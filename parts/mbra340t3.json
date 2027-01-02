@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"mbra340t3","maker":"onsemi","name":"MBRA340T3G","packages":[["D_SMA",{"frame":[95.007,0.0,0.745],"high":[3.25,1.333,2.139],"low":[-3.25,-1.333,0.0]}]],"summary":"3 A, 40 V Schottky rectifier in SMA, 0.45 V at 3 A: a very low drop polarity guard and ORing diode of a 12 V to 24 V supply (NRVBA340T3G the automotive twin).","symbols":["MBRA340T3G"]}

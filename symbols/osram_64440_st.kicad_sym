@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HALOSTAR_64440_ST"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HALOSTAR_64440_ST" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Lamp_OSRAM_HALOSTAR_T12_GY6_35" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.ledvance.com/en/product-datasheet/7133/104710" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "OSRAM HALOSTAR Standard clear T12 halogen capsule for a GY6.35 lampholder. A dimmable tungsten filament gives 925 lm of warm white light in all directions at 12 V, 50 W. For reading lamps, mirror lights and accent lighting." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "LEDVANCE" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "64440 ST" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HALOSTAR_64440_ST_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HALOSTAR_64440_ST_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "F1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "F2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "NSI45015W"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "NSI45015W" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:D_SOD-123_GullWing" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588911186913988608" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Two-terminal current source of 15 mA for a string of small LEDs, in a SOD-123, with up to 45 V across it. It goes in series with the LEDs, above or below them, needs no other part and starts at once. The current keeps within 12 to 18 mA at 7.5 V and falls as the part warms; several add up side by side." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "AK" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "onsemi" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "NSI45015WT1G" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C328096" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "NSI45015W_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "NSI45015W_1_1"
+			(pin passive line (at 0 7.62 270) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

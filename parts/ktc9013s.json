@@ -1,0 +1,1 @@
+{"category":"discrete/transistor","id":"ktc9013s","maker":"KEC","name":"KTC9013S","packages":[["SOT-23_TO-236",{"frame":[165.603,-0.238,0.245],"high":[1.625,1.452,1.025],"low":[-1.625,-1.452,-0.0]}]],"summary":"A 30 V, 500 mA NPN for general switching and amplification. The H gain rank is 144 to 202 at 50 mA.","symbols":["KTC9013S"]}

@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Adafruit_Sparkle_Motion_Stick"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Adafruit_Sparkle_Motion_Stick" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Adafruit_Sparkle_Motion_Stick_52.6x18.5mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-sparkle-motion-stick.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Adafruit's Sparkle Motion Stick: a USB stick, a board of 52.6 by 18.5 mm with a USB-A plug, that drives 5 V addressable LEDs, on an ESP32-MINI-1 with 4 MB of flash, Wi-Fi and Bluetooth, made for WLED. Two outputs of 5 V logic stand with 5 V and ground on a screw terminal block. It is fed by the USB plug alone, at 5 V and up to 2 A through a resettable fuse. On the board: a digital microphone (ICS-43434), an infrared receiver, a NeoPixel, a red light and one button that can be pressed in a snap-on case, sold apart. USB runs through a CH343P serial chip. There is no reset button, no I2C socket and no free pin besides the two outputs." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "6332" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Adafruit_Sparkle_Motion_Stick_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Adafruit_Sparkle_Motion_Stick_1_1"
+			(pin output line (at 7.62 2.54 180) (length 2.54) (name "22" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin output line (at 7.62 0 180) (length 2.54) (name "21" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 0 12.7 270) (length 2.54) (name "5V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

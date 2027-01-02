@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "INR18650_MJ1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "INR18650_MJ1" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Battery_LG_INR18650-MJ1_D18.4mm_L65.0mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.batteryspace.com/prod-specs/10388.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "LG Chem's INR18650 MJ1, a 3.635 V 3500 mAh (3400 mAh minimum) lithium-ion 18650 cell in a green sleeve, 18.4 mm across and 65.0 mm long, with a flat-topped positive disc in a white ring. It charges to 4.2 V at 1700 mA (3400 mA at most) and gives 10 A continuously down to 2.5 V. A bare cell with no protection board, held by an 18650 holder or spot-welded in a pack, for power banks, e-bikes' packs and handhelds." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "LG Energy Solution" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "INR18650 MJ1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "INR18650_MJ1_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "INR18650_MJ1_1_1"
+			(pin power_out line (at 7.62 2.54 180) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

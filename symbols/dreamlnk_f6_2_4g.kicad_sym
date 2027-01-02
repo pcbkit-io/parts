@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "F6-2.4G"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "F6-2.4G" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_DreamLNK_F6-2.4G_34.3x9.5mm_Cable130mm_Bare" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589834660214833152" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "DreamLNK's adhesive flex antenna for 2.4 GHz Wi-Fi and Bluetooth, a black strip 34.3 by 9.5 mm with 130 mm of 1.13 mm cable whose bare end is soldered to the board: no plug. 50 Ω, 1 W, 3 dBi and 77 % efficient at 2450 MHz, VSWR of at most 1.3 in its table." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "S1910-1\nC0864-XJX" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "DreamLNK" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "F6-2.4G" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C403727" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "F6-2.4G_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "F6-2.4G_1_1"
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "RF" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "TAU0730TM-14_push-pull_solenoid_12_V__Adafruit_412_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TAU0730TM-14_push-pull_solenoid_12_V__Adafruit_412_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Solenoid_PushPull_TAU0730TM-14_17x14x29.7mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/412/412_C514-B_diagram.PDF" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Pin order unconfirmed. Check the manufacturer's pin diagram before fabrication. A small push-pull solenoid with its own return spring: at 12 V its plunger is drawn in and a brass-capped rod pushes 4.9 mm out of the other end; without power the spring puts it back. A 40 Ω coil, 0.3 A at 12 V; Adafruit's page gives 0.5 N at the start of the stroke, 5 N held in, and 39 g. An open steel frame 17 × 14 × 30 mm with two eared holes and 270 mm leads. For a button pusher, a bell striker, a pinball toy, a small catch." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Chaocheng" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "TAU0730TM-14" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TAU0730TM-14_push-pull_solenoid_12_V__Adafruit_412__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "TAU0730TM-14_push-pull_solenoid_12_V__Adafruit_412__1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

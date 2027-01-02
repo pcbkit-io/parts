@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "LilyGO_T-Echo_Card"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LilyGO_T-Echo_Card" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:LilyGO_T-Echo-Card" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://github.com/Xinyuan-LilyGO/T-Echo-Card" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A finished LoRa node the size of a thick bank card, 60 by 90 by 9.5 mm (12 with its keys) in a closed clear shell: a Nordic nRF52840 (Cortex-M4F at 64 MHz, Bluetooth LE, NFC, USB), an SX1262 radio, an L76K GNSS receiver, a nine-axis movement sensor, a 0.42 inch OLED of 72 by 40 dots, a microphone, a speaker, a buzzer, three colour lamps, three keys, an 800 mAh cell and a 0.25 W solar panel. Meshtastic card, tracker, badge. It has no pins outside: only a magnetic USB socket." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LilyGO_T-Echo_Card_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "LilyGO_T-Echo_Card_1_1"
+			(pin power_in line (at -7.62 5.08 0) (length 2.54) (name "VBUS" (effects (font (size 1.27 1.27)))) (number "usb.1" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at -7.62 2.54 0) (length 2.54) (name "D-" (effects (font (size 1.27 1.27)))) (number "usb.2" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at -7.62 0 0) (length 2.54) (name "D+" (effects (font (size 1.27 1.27)))) (number "usb.3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -7.62 -2.54 0) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "usb.4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

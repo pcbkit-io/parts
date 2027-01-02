@@ -1,0 +1,138 @@
+(footprint "Antenna_BAT_Wireless_BW315SNX39-6W3_Spring_D5.45mm_L39mm_THT"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Antenna_BAT_Wireless_BW315SNX39-6W3_Spring_D5.45mm_L39mm_THT. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -3.68 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Antenna_BAT_Wireless_BW315SNX39-6W3_Spring_D5.45mm_L39mm_THT"
+		(at 0 3.68 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -38.75 -2.725)
+			(xy 0.25 -2.725)
+			(xy 0.25 2.725)
+			(xy -38.75 2.725)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -19.25 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -5.14 -2.835)
+		(end 0.36 -2.835)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.36 -2.835)
+		(end 0.36 -0.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.36 0.96)
+		(end 0.36 2.835)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.14 2.835)
+		(end 0.36 2.835)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -39 -2.98)
+			(xy 0.5 -2.98)
+			(xy 0.5 -0.95)
+			(xy 0.95 -0.95)
+			(xy 0.95 0.95)
+			(xy 0.5 0.95)
+			(xy 0.5 2.98)
+			(xy -39 2.98)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.4 1.4)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+	)
+	(fp_poly
+		(pts
+			(xy -39.3 -3.2)
+			(xy -5.4 -3.2)
+			(xy -5.4 3.2)
+			(xy -39.3 3.2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Antenna_BAT_Wireless_BW315SNX39-6W3_Spring_D5.45mm_L39mm_THT.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

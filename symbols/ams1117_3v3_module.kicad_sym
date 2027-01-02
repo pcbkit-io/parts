@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "AMS1117_3.3_V_Regulator_Module"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 17.78 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "AMS1117_3.3_V_Regulator_Module" (at 0 -17.78 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:ams1117_3v3_module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The 25 by 11 mm blue breakout of the AMS1117-3.3 regulator that gives a 5 V project a 3.3 V rail: an SOT-223 chip between two 10 µF and two 100 nF ceramic capacitors and a power LED with its 1 kΩ resistor, 4.5 to 15 V in and 3.3 V out at up to 1 A. Four holes at the ends (VIN+ and GND at one end, OUT+ and GND at the other) take wires or pins; the pins come loose. It has no reverse protection and no heat sink." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "AMS1117-3.3 module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "AMS1117_3.3_V_Regulator_Module_0_1"
+			(rectangle (start -5.08 12.7) (end 5.08 -12.7) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "AMS1117_3.3_V_Regulator_Module_1_1"
+			(pin power_in line (at -2.54 15.24 270) (length 2.54) (name "VIN+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 0 15.24 270) (length 2.54) (name "OUT+" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -2.54 -15.24 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -15.24 90) (length 2.54) (name "GND_OUT" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

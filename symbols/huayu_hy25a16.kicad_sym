@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HY25A16T12-1_ultrasonic_transducer"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HY25A16T12-1_ultrasonic_transducer" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Ultrasonic_D16mm_H12mm_P10mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8602891033143222272" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Open 25 kHz ultrasonic transducer, sold as a transmitter, in an aluminium can 16 mm across and 12 mm deep with a mesh face, two leads 10 mm apart. At least 118 dB sound pressure in a wide 95° beam, at least -68 dB sensitivity as a receiver (0 dB = 1 V/µbar), 2500 pF, up to 140 V peak to peak. A driver, a receiver and software made for 40 kHz do not fit it: its band is centred on 25 kHz." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Huayu Electronic" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "HY25A16T12-1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C17701108" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HY25A16T12-1_ultrasonic_transducer_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HY25A16T12-1_ultrasonic_transducer_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

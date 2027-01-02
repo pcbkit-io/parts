@@ -1,0 +1,336 @@
+(footprint "SW_Push_E-Switch_TL1265_S_Cap12.0mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "SW_Push_E-Switch_TL1265_S_Cap12.0mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "TL1265 S cap")
+	(property "Reference" "REF**"
+		(at 0 -4.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_Push_E-Switch_TL1265_S_Cap12.0mm"
+		(at 0 4.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -4 0)
+			(xy -3.9848 -0.3486)
+			(xy -3.9392 -0.6946)
+			(xy -3.5 -3.6)
+			(xy -0.3486 -3.9848)
+			(xy 0 -4)
+			(xy 0.3486 -3.9848)
+			(xy 3.5 -3.6)
+			(xy 3.9392 -0.6946)
+			(xy 3.9848 -0.3486)
+			(xy 4 0)
+			(xy 3.9848 0.3486)
+			(xy 3.9392 0.6946)
+			(xy 3.5 3.6)
+			(xy 0.3486 3.9848)
+			(xy 0 4)
+			(xy -0.3486 3.9848)
+			(xy -3.5 3.6)
+			(xy -3.9392 0.6946)
+			(xy -3.9848 0.3486)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -3.707113 -2.229901)
+			(xy -3.232379 -2.424284)
+			(xy -3.557645 -3.218668)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 3.596275 -3.699061)
+		(end 3.637892 -3.423754)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.991639 -1.083641)
+		(end 4.04812 -0.710009)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start 4.04812 -0.710009)
+		(mid 4.110105 0)
+		(end 4.04812 0.710009)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.04812 0.710009)
+		(end 3.991639 1.083641)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.637892 3.423754)
+		(end 3.596275 3.699061)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.596275 3.699061)
+		(end 0.357676 4.094509)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.357676 4.094509)
+		(end 0 4.110105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 4.110105)
+		(end -0.357676 4.094509)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.357676 4.094509)
+		(end -3.596275 3.699061)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.596275 3.699061)
+		(end -3.637892 3.423754)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.991639 1.083641)
+		(end -4.04812 0.710009)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start -4.04812 0.710009)
+		(mid -4.110105 0)
+		(end -4.04812 -0.710009)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.04812 -0.710009)
+		(end -3.991639 -1.083641)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.637892 -3.423754)
+		(end -3.596275 -3.699061)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.596275 -3.699061)
+		(end -0.357676 -4.094509)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.357676 -4.094509)
+		(end 0 -4.110105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 -4.110105)
+		(end 0.357676 -4.094509)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.357676 -4.094509)
+		(end 3.596275 -3.699061)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.55 -4.06)
+			(xy -2.79 -4.39)
+			(xy -2.31 -4.39)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 0.369227 -4.234138)
+			(xy 3.718807 -3.82514)
+			(xy 3.783074 -3.4)
+			(xy 4.15 -3.4)
+			(xy 4.15 -0.972708)
+			(xy 4.186747 -0.729619)
+			(xy 4.234086 -0.37042)
+			(xy 4.250238 0)
+			(xy 4.234086 0.37042)
+			(xy 4.186747 0.729619)
+			(xy 4.15 0.972708)
+			(xy 4.15 3.4)
+			(xy 3.783074 3.4)
+			(xy 3.718807 3.82514)
+			(xy 0.369227 4.234138)
+			(xy 0 4.250238)
+			(xy -0.369227 4.234138)
+			(xy -3.718807 3.82514)
+			(xy -3.783074 3.4)
+			(xy -4.15 3.4)
+			(xy -4.15 0.972708)
+			(xy -4.186747 0.729619)
+			(xy -4.234086 0.37042)
+			(xy -4.250238 0)
+			(xy -4.234086 -0.37042)
+			(xy -4.186747 -0.729619)
+			(xy -4.15 -0.972708)
+			(xy -4.15 -3.4)
+			(xy -3.783074 -3.4)
+			(xy -3.718807 -3.82514)
+			(xy -0.369227 -4.234138)
+			(xy 0 -4.250238)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole circle
+		(at -3 -2.25)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at 3 -2.25)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at -3 2.25)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole circle
+		(at 3 2.25)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SW_Push_E-Switch_TL1265_S_Cap12.0mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

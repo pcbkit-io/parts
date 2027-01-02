@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "T14-433M"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "T14-433M" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_DreamLNK_T14-433M_Spring_D4.6mm_L27.9mm_THT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://download.s21i.faiusr.com/30665759/0/0/ABUIABA9GAAg3fznnwYojLqMtgQ.pdf?f=T14%20433M%20%E5%BC%B9%E7%B0%A7%E5%A4%A9%E7%BA%BF%E8%A7%84%E6%A0%BC%E4%B9%A6V1.0.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "DreamLNK's 433 MHz spring antenna of 0.50 mm wire, 27.9 mm long and 4.6 mm across, which lies 3 mm above the board on its bent end in one hole. 2 dBi and a VSWR of at most 3.5 by its sheet, 50 Ω. For LoRa, remote controls and other 433 MHz radios." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "DreamLNK" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "T14-433M" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C381188" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "T14-433M_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "T14-433M_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "ANT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

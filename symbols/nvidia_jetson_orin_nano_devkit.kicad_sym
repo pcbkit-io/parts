@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "NVIDIA_Jetson_Orin_Nano_Developer_Kit"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "NVIDIA_Jetson_Orin_Nano_Developer_Kit" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:NVIDIA_Jetson_Orin_Nano_Developer_Kit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://developer.nvidia.com/embedded/downloads#?search=Jetson%20Orin%20Nano%20Developer%20Kit%20Carrier%20Board%20Specification" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "NVIDIA's AI developer computer: a Jetson Orin Nano 8 GB module (with its heatsink and fan) on the P3768 carrier, a 103 by 90.5 by 34.8 mm kit on a black base. The carrier gives four USB 3.2 Type-A, a USB-C, Gigabit Ethernet, DisplayPort, two 22-way 0.5 mm MIPI CSI-2 camera connectors, two M.2 key M slots for NVMe and an M.2 key E with the Wi-Fi card, a Raspberry Pi style 40-pin header, a fan header and a 9-20 V barrel jack (a 19 V supply ships). The Super version runs the same hardware at higher clocks." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "NVIDIA" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "Jetson Orin Nano Developer Kit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "NVIDIA_Jetson_Orin_Nano_Developer_Kit_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "NVIDIA_Jetson_Orin_Nano_Developer_Kit_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

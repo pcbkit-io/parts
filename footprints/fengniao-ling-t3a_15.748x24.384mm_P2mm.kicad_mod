@@ -1,0 +1,176 @@
+(footprint "fengniao-ling-t3a_15.748x24.384mm_P2mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "fengniao-ling-t3a_15.748x24.384mm_P2mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "fengniao-ling-t3a_15.748x24.384mm_P2mm fengniao_ling_t3a")
+	(property "Reference" "REF**"
+		(at 0 -13.15 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "fengniao-ling-t3a_15.748x24.384mm_P2mm"
+		(at 0 14.15 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -7.874 -12.192)
+			(xy 7.874 -12.192)
+			(xy 7.874 12.192)
+			(xy -6.874 12.192)
+			(xy -7.874 11.192)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -7.984 -12.302)
+		(end 7.984 -12.302)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.984 -12.302)
+		(end 7.984 12.302)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.984 12.302)
+		(end -6.96 12.302)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.96 12.302)
+		(end 7.984 12.302)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.984 -12.302)
+		(end -7.984 12.302)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -7.2 12.252)
+			(xy -7.44 12.582)
+			(xy -6.96 12.582)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -8.13 -12.45)
+			(xy 8.13 -12.45)
+			(xy 8.13 12.45)
+			(xy 6.95 12.45)
+			(xy 6.95 13.45)
+			(xy -6.95 13.45)
+			(xy -6.95 12.45)
+			(xy -8.13 12.45)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd oval
+		(at -6 11.692)
+		(size 1.4 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd oval
+		(at -4 11.692)
+		(size 1.4 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd oval
+		(at -2 11.692)
+		(size 1.4 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd oval
+		(at 0 11.692)
+		(size 1.4 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd oval
+		(at 2 11.692)
+		(size 1.4 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd oval
+		(at 4 11.692)
+		(size 1.4 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd oval
+		(at 6 11.692)
+		(size 1.4 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/fengniao-ling-t3a_15.748x24.384mm_P2mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "XLamp_XP-G2_High_Efficacy"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "XLamp_XP-G2_High_Efficacy" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:LED_Cree_XLamp_XP-G2_3.45x3.45mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://downloads.cree-led.com/files/ds/x/XLamp-XPG2.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Cree LED ceramic white power LED with a 125° beam and an isolated thermal pad. The warm white E7 kit gives at least 148 lm at 350 mA and 85 °C, 3000 K and CRI 80 minimum. For area lights, desk lamps and luminaires with secondary optics." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Cree LED" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "XPGBWT-HE-0000-00JE7" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "XLamp_XP-G2_High_Efficacy_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "XLamp_XP-G2_High_Efficacy_1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 2.54 180) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "TH" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

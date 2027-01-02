@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "INR18650-30Q"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "INR18650-30Q" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Battery_Samsung_INR18650-30Q_D18.4mm_L65.0mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.dnkpower.com/wp-content/uploads/2025/08/Samsung-inr18650-30q-specification.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Samsung SDI's INR18650-30Q, a 3.6 V 3000 mAh lithium-ion 18650 cell in a mauve sleeve, 18.40 mm across and 65.00 mm long at most, with a flat-topped positive disc in a white ring. It charges to 4.2 V at 1.5 A (4 A rated charge) and gives 15 A continuously down to 2.5 V (30 A with an 80 C temperature cut). A bare cell with no protection board, held by an 18650 holder or spot-welded in a pack, for power banks, handhelds and battery packs." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Samsung SDI" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "INR18650-30Q" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "INR18650-30Q_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "INR18650-30Q_1_1"
+			(pin power_out line (at 7.62 2.54 180) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

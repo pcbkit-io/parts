@@ -1,0 +1,25 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "KMR221GLFS"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "KMR221GLFS" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:SW_Push_1P1T-SH_NO_CK_KMR2xxG" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588916370310369280" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "C&K KMR2 microminiature SMD tactile push button, 4.2 by 2.8 mm and 1.9 mm high with an oval plunger, normally open, 2.0 N (200 gf), 200,000 operations: the small SMD button of remotes and automotive boards, for 50 mA at 32 V DC, with a ground pin for electrostatic discharge. Gull-wing terminals, silver contacts." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "KMR221GLFS_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "KMR221GLFS_1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 2.54 180) (length 2.54) (name "SH" (effects (font (size 1.27 1.27)))) (number "SH" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "TowerPro_MG996R_high_torque_servo"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TowerPro_MG996R_high_torque_servo" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:TowerPro_MG996R_Servo_40.3x20x47.6mm_Cable300mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.electronicoscaldas.com/datasheet/MG996R_Tower-Pro.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Tower Pro's MG996R, a standard-size metal-gear servo with two ball bearings, 40.3 by 20 mm and 47.6 mm to its horn, 53.6 mm over its ears (26.6 mm up, two holes in each): about 120° of travel, 9.4 kgf·cm at 4.8 V and 11 kgf·cm at 6 V, 4.8 to 7.2 V, 500 to 900 mA running and 2.5 A stalled. A 30 cm lead to a 3-way female plug. The servo of robot arms, legs and steering that the micro servos cannot turn." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Tower Pro" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "MG996R" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TowerPro_MG996R_high_torque_servo_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "TowerPro_MG996R_high_torque_servo_1_1"
+			(pin input line (at -7.62 0 0) (length 2.54) (name "SIG" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "V+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

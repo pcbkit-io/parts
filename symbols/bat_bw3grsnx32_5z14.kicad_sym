@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BW3GRSNX32-5Z14"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BW3GRSNX32-5Z14" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_BAT_Wireless_BW3GRSNX32-5Z14_Spring_D5.0mm_THT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756569849462173696" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A spring antenna for the cellular bands that stands on the board: 10.5 turns of 0.8 mm wire over 5 mm with a straight 14.8 mm lead, 32 mm in all. 700 to 2200 MHz, 50 Ω, VSWR 1.5, 1 dBi typical and 61 to 74 % efficient at the best point of each band, far less between. For a GPRS, NB-IoT or Cat-M device with some 18 mm of height over its board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "BAT WIRELESS" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BW3GRSNX32-5Z14" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C496559" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BW3GRSNX32-5Z14_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "BW3GRSNX32-5Z14_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "ANT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

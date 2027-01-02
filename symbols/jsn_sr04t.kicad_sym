@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "JSN-SR04T_waterproof_ultrasonic_distance_module"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "JSN-SR04T_waterproof_ultrasonic_distance_module" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:JSN-SR04T_Control_Board_41x29mm_1x04_P2.54mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.creasol.it/jsn-sr04t-en.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The JSN-SR04T: a sealed 40 kHz ultrasonic probe (Ø22 mm, a Ø25 mm flange) on a 2.5 m lead to its 41 by 29 mm control board, measuring 25 cm to 4.5 m in a 30 degree cone and answering a 10 µs TRIG pulse with an ECHO pulse as long as the sound's round trip, as the HC-SR04 does. 5 V, 40 mA; four Ø3 mm holes and a 4-way header (5V, TRIG, ECHO, GND). The level sensor of water tanks and the parking sensor of outdoor projects." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "JSN-SR04T" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "JSN-SR04T_waterproof_ultrasonic_distance_module_0_1"
+			(rectangle (start -7.62 7.62) (end 7.62 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "JSN-SR04T_waterproof_ultrasonic_distance_module_1_1"
+			(pin input line (at -10.16 0 0) (length 2.54) (name "TRIG" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin output line (at 10.16 0 180) (length 2.54) (name "ECHO" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "5V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

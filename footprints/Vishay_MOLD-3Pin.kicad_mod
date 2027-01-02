@@ -1,0 +1,230 @@
+(footprint "Vishay_MOLD-3Pin"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Vishay_MOLD-3Pin. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "TSOP348 molded IR receiver TSOP348 2.54 mm")
+	(property "Reference" "REF**"
+		(at 0 -2.25 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Vishay_MOLD-3Pin"
+		(at 0 5.25 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -3 -1.3)
+			(xy 3 -1.3)
+			(xy 3 2.8)
+			(xy 1.369306 3.89165)
+			(xy 1.161169 4.013976)
+			(xy 0.942202 4.115654)
+			(xy 0.714449 4.195738)
+			(xy 0.480033 4.253481)
+			(xy 0.241141 4.288343)
+			(xy 0 4.3)
+			(xy -0.241141 4.288343)
+			(xy -0.480033 4.253481)
+			(xy -0.714449 4.195738)
+			(xy -0.942202 4.115654)
+			(xy -1.161169 4.013976)
+			(xy -1.369306 3.89165)
+			(xy -3 2.8)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -3 0.228346)
+			(xy -2.569469 -0.017403)
+			(xy -3 -0.771654)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1.5 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 3.11 2.858735)
+		(end 1.42782 3.984851)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_arc
+		(start 1.42782 3.984851)
+		(mid 0 4.410128)
+		(end -1.42782 3.984851)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.42782 3.984851)
+		(end -3.11 2.858735)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.11 2.858735)
+		(end -3.11 1.163209)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.11 -1.170632)
+		(end -3.11 -1.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.11 -1.41)
+		(end 3.11 -1.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.11 -1.41)
+		(end 3.11 -1.170632)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.11 1.163209)
+		(end 3.11 2.858735)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.09 -1.36)
+			(xy -2.33 -1.69)
+			(xy -1.85 -1.69)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 3.25 -1.15)
+			(xy 3.69 -1.15)
+			(xy 3.69 1.15)
+			(xy 3.25 1.15)
+			(xy 3.25 2.933488)
+			(xy 1.502293 4.103471)
+			(xy 1.277421 4.235632)
+			(xy 1.036532 4.34749)
+			(xy 0.785978 4.435592)
+			(xy 0.528093 4.499116)
+			(xy 0.265283 4.537468)
+			(xy 0 4.550292)
+			(xy -0.265283 4.537468)
+			(xy -0.528093 4.499116)
+			(xy -0.785978 4.435592)
+			(xy -1.036532 4.34749)
+			(xy -1.277421 4.235632)
+			(xy -1.502293 4.103471)
+			(xy -3.25 2.933488)
+			(xy -3.25 1.15)
+			(xy -3.69 1.15)
+			(xy -3.69 -1.15)
+			(xy -3.25 -1.15)
+			(xy -3.25 -1.55)
+			(xy 3.25 -1.55)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole roundrect
+		(at -2.54 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(roundrect_rratio 0.2)
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at 2.54 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Vishay_MOLD-3Pin.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

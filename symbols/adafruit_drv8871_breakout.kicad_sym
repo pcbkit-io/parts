@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Adafruit_DRV8871_DC_Motor_Driver_Breakout_Board_3190"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Adafruit_DRV8871_DC_Motor_Driver_Breakout_Board_3190" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:adafruit_drv8871_breakout" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-drv8871-brushed-dc-motor-driver-breakout.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Adafruit's 25.4 by 25.4 mm breakout of Texas Instruments' DRV8871, a single H-bridge for one brushed DC motor from 6.5 to 45 V at 3.6 A peak (565 mΩ high plus low), driven by two logic inputs of up to 5.5 V that can be PWMed up to 200 kHz, with a current limit of about 2 A set by the 30 kΩ resistor soldered on, and undervoltage, overcurrent and thermal protection. A 2-pin 3.5 mm screw terminal block takes the motor and another the supply, and four 2.54 mm holes (GND, VM, IN1, IN2) take the control. The motor driver of small robots and pumps." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "3190" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Adafruit_DRV8871_DC_Motor_Driver_Breakout_Board_3190_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Adafruit_DRV8871_DC_Motor_Driver_Breakout_Board_3190_1_1"
+			(pin input line (at -7.62 2.54 0) (length 2.54) (name "IN1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -7.62 0 0) (length 2.54) (name "IN2" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 12.7 270) (length 2.54) (name "VM" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

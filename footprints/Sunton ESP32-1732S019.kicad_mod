@@ -1,0 +1,258 @@
+(footprint "Sunton ESP32-1732S019"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Sunton ESP32-1732S019. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ESP32-1732S019 ESP32-1732S019N ESP32-1732S019C")
+	(property "Reference" "REF**"
+		(at 0 -16.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Sunton ESP32-1732S019"
+		(at 0 16.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -32.5 -16)
+			(xy 32.5 -16)
+			(xy 32.5 16)
+			(xy -32.5 16)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -32.61 -16.11)
+		(end 32.61 -16.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 32.61 -16.11)
+		(end 32.61 16.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -32.61 16.11)
+		(end 32.61 16.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -32.61 -16.11)
+		(end -32.61 16.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -32.75 -16.25)
+			(xy 32.75 -16.25)
+			(xy 32.75 16.25)
+			(xy -32.75 16.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "p1.1" thru_hole circle
+		(at 2.6 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p1.2" thru_hole circle
+		(at 0.06 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p1.3" thru_hole circle
+		(at -2.48 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p1.4" thru_hole circle
+		(at -5.02 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p1.5" thru_hole circle
+		(at -7.56 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p1.6" thru_hole circle
+		(at -10.1 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p1.7" thru_hole circle
+		(at -12.64 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p1.8" thru_hole circle
+		(at -15.18 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p1.9" thru_hole circle
+		(at -17.72 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p1.10" thru_hole circle
+		(at -20.26 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p1.11" thru_hole circle
+		(at -22.8 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p1.12" thru_hole circle
+		(at -25.34 -14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.1" thru_hole circle
+		(at 2.6 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.2" thru_hole circle
+		(at 0.06 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.3" thru_hole circle
+		(at -2.48 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.4" thru_hole circle
+		(at -5.02 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.5" thru_hole circle
+		(at -7.56 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.6" thru_hole circle
+		(at -10.1 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.7" thru_hole circle
+		(at -12.64 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.8" thru_hole circle
+		(at -15.18 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.9" thru_hole circle
+		(at -17.72 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.10" thru_hole circle
+		(at -20.26 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.11" thru_hole circle
+		(at -22.8 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "p2.12" thru_hole circle
+		(at -25.34 14.45)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Sunton ESP32-1732S019.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "onsemi_MURS320T3_series"
+		(pin_numbers (hide yes))
+		(pin_names (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D" (at 0 3.175 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "onsemi_MURS320T3_series" (at 0 -3.175 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:D_SMC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/murs320t3-d.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "SMC ultrafast silicon rectifiers for high-frequency rectification, freewheeling and protection. The MURS360 original is the 600 V grade and carries up to 4 A with the lead held at 115 °C. The FUXINSEMI orderable uses the same polarity and outline and has its own temperature and current limits." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "U3J" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "onsemi_MURS320T3_series_0_1"
+			(polyline (pts (xy 1.3198 1.524) (xy 1.3198 -1.524) (xy -1.3198 0) (xy 1.3198 1.524)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy -1.3198 1.524) (xy -1.3198 -1.524)) (stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(symbol "onsemi_MURS320T3_series_1_1"
+			(pin passive line (at -3.81 0 0) (length 2.4902) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 3.81 0 180) (length 2.4902) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

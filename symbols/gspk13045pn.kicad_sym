@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "GSPK13045PN-8R0.8W-L100"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GSPK13045PN-8R0.8W-L100" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_INGHAi_GSPK13045PN-8R0.8W-L100_D13mm_Wires100mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590169593596436480" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "INGHAi GSPK13045PN-8R0.8W-L100, a 13 mm round micro speaker 4.5 mm thick in a black plastic case, on two AWG 32 wires 100 mm long with bare ends to solder: 8 ohms, 0.8 W rated and 1.0 W at most, resonance 650 Hz, 90 dB at 0.5 W and 0.1 m, made for 200 to 5000 Hz. For voice prompts and tones in a wearable, a tracker, a remote or a toy." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "INGHAi" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "GSPK13045PN-8R0.8W-L100" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C530536" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "GSPK13045PN-8R0.8W-L100_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "GSPK13045PN-8R0.8W-L100_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

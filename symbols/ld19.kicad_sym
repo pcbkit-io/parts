@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "LDROBOT_LD19_360__DTOF_lidar"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LDROBOT_LD19_360__DTOF_lidar" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:LDROBOT_LD19_54x46.3x34.8mm_ZH1.5-4P" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.waveshare.com/wiki/DTOF_LIDAR_LD19" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "LDROBOT's LD19, a 360° direct time-of-flight lidar 54 by 46.3 by 34.8 mm: 0.02 to 12 m, 4500 samples a second at a 10 Hz sweep (held to 10 ±0.1 Hz inside, or set by PWM), one 5 V supply of 180 mA, and a one-way UART at 230400 baud on a 4-way ZH 1.5 mm socket. Three Ø2.5 mm holes through its ears. Sold by Waveshare as the DTOF LIDAR LD19 (and the same housing as the LD06); the cheap ROS and robot-vacuum lidar." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "LDROBOT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "LD19" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LDROBOT_LD19_360__DTOF_lidar_0_1"
+			(rectangle (start -7.62 7.62) (end 7.62 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "LDROBOT_LD19_360__DTOF_lidar_1_1"
+			(pin input line (at -10.16 0 0) (length 2.54) (name "PWM" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin output line (at 10.16 0 180) (length 2.54) (name "TX" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "P5V" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

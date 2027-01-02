@@ -1,0 +1,236 @@
+(footprint "Saiya_SY-AQM-37BM_Module_15.2x17.8mm_P2.54mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Saiya_SY-AQM-37BM_Module_15.2x17.8mm_P2.54mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "SY-AQM-37BM")
+	(property "Reference" "REF**"
+		(at 0 -9.85 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Saiya_SY-AQM-37BM_Module_15.2x17.8mm_P2.54mm"
+		(at 0 9.85 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -7.6 -8.9)
+			(xy 7.6 -8.9)
+			(xy 7.6 8.9)
+			(xy -7.6 8.9)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -7.71 -9.01)
+		(end 7.71 -9.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.71 -9.01)
+		(end 7.71 -2.09)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.71 -0.07)
+		(end 7.71 0.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.71 2.47)
+		(end 7.71 2.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.71 5.01)
+		(end 7.71 9.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.71 9.01)
+		(end 7.71 9.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.71 -9.01)
+		(end -7.71 -2.09)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.71 -0.07)
+		(end -7.71 0.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.71 2.47)
+		(end -7.71 2.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.71 5.01)
+		(end -7.71 9.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -8.55 -2.08)
+			(xy -7.85 -2.08)
+			(xy -7.85 -9.15)
+			(xy 7.85 -9.15)
+			(xy 7.85 -2.08)
+			(xy 8.55 -2.08)
+			(xy 8.55 8.65)
+			(xy 7.85 8.65)
+			(xy 7.85 9.15)
+			(xy -7.85 9.15)
+			(xy -7.85 8.65)
+			(xy -8.55 8.65)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "F" smd rect
+		(at -7.3 -1.08)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "E" smd rect
+		(at -7.3 1.46)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "D" smd rect
+		(at -7.3 4)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A" smd rect
+		(at 7.3 -1.08)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B" smd rect
+		(at 7.3 1.46)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "C" smd rect
+		(at 7.3 4)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P1" thru_hole rect
+		(at 5.08 7.55)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "P2" thru_hole rect
+		(at 2.54 7.55)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "P3" thru_hole rect
+		(at 0 7.55)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "P4" thru_hole rect
+		(at -2.54 7.55)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "P5" thru_hole rect
+		(at -5.08 7.55)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Saiya_SY-AQM-37BM_Module_15.2x17.8mm_P2.54mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

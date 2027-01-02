@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "AN1003"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "AN1003" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_RainSun_AN1003_10.3x3mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.micros.com.pl/mediaserver/info-rf%20an1003.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "RainSun's dual-band ceramic chip antenna for 802.11 a/b/g wireless LAN, 10.3 by 3.0 by 1.6 mm: 2.45 GHz and 5 to 6 GHz from one 50 Ω feed. 1 dBi peak gain on RainSun's own 50 by 42 mm test board, whose last 12 mm carry no ground." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "Rainsun" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "RainSun" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "AN1003" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C239240" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "AN1003_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "AN1003_1_1"
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "RF" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "SOLDER" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

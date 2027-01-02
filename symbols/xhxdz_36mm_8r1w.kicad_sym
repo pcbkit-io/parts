@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "XHXDZ-36MM-8R-1W"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "XHXDZ-36MM-8R-1W" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_XHXDZ_36MM_D36mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756260681408753664" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Xinghuaxin 36 mm round speaker in a steel frame, 4.8 mm thick: 8 ohms, 1.0 W rated and 1.5 W at most, 94 dB at 0.1 W and 0.1 m, resonance 700 Hz, response from resonance to 20 kHz, with two soldered terminals on a black board at the rim. A speaker for radios, alarms and voice output, wired to a class-D amplifier such as the MAX98357A; a part of the device placed beside the board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Shenzhen Xinghuaxin Electronics" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "36MM-8Ω1W" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C49246995" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "XHXDZ-36MM-8R-1W_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "XHXDZ-36MM-8R-1W_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

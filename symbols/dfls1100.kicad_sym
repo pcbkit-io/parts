@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "DFLS1100"
+		(pin_numbers (hide yes))
+		(pin_names (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D" (at 0 3.175 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "DFLS1100" (at 0 -3.175 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:D_PowerDI-123" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/DFLS1100.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A 100 V, 1 A Schottky rectifier in the flat PowerDI123 package: at most 0.77 V at 1 A and 0.35 µA of leakage at 100 V and 25 °C, its wide cathode tab the path for its heat. For polarity protection, freewheeling and the catch diode of a 24 V or 48 V switching supply. DFLS1100Q-7 is the AEC-Q101 automotive grade of the same part." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "F09" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "DFLS1100_0_1"
+			(polyline (pts (xy 1.3198 1.524) (xy 1.3198 -1.524) (xy -1.3198 0) (xy 1.3198 1.524)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy -0.8118 1.016) (xy -0.8118 1.524) (xy -1.3198 1.524) (xy -1.3198 -1.524) (xy -1.8278 -1.524) (xy -1.8278 -1.016)) (stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(symbol "DFLS1100_1_1"
+			(pin passive line (at -3.81 0 0) (length 2.4902) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 3.81 0 180) (length 2.4902) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "2834167-3"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "2834167-3" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:TE_2834167-3_SMT_Releasable_Slim_Contact" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590152192012148736" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Single-conductor, all-metal surface-mount push-in terminal with a release opening and a wire stop. The 8.9 by 3.0 mm tin-finished contact takes 18, 20 or 22 AWG wire. Its two solder lands anchor the same electrical terminal for compact wiring to a board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "TE Connectivity" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "2834167-3" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C591003" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "2834167-3_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "2834167-3_1_1"
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "CONTACT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

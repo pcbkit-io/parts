@@ -1,0 +1,166 @@
+(footprint "SNT-8A_1.97x2.23mm_P0.5mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "SNT-8A_1.97x2.23mm_P0.5mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "SNT-8A SNT8A PH008-A")
+	(property "Reference" "REF**"
+		(at 0 -1.94 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SNT-8A_1.97x2.23mm_P0.5mm"
+		(at 0 1.94 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -1.115 -0.4925)
+			(xy -0.6225 -0.985)
+			(xy 1.115 -0.985)
+			(xy 1.115 0.985)
+			(xy -1.115 0.985)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.371667 0.371667)
+				(thickness 0.05575)
+			)
+		)
+	)
+	(fp_line
+		(start -0.745 -1.095)
+		(end 0.745 -1.095)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.745 1.095)
+		(end 0.745 1.095)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.025 -1.045)
+			(xy -2.265 -1.375)
+			(xy -1.785 -1.375)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.78 -1.15)
+			(xy -1.37 -1.15)
+			(xy -1.37 -1.24)
+			(xy 1.37 -1.24)
+			(xy 1.37 -1.15)
+			(xy 1.78 -1.15)
+			(xy 1.78 1.15)
+			(xy 1.37 1.15)
+			(xy 1.37 1.24)
+			(xy -1.37 1.24)
+			(xy -1.37 1.15)
+			(xy -1.78 1.15)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd roundrect
+		(at -1.265 -0.75)
+		(size 0.52 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "2" smd roundrect
+		(at -1.265 -0.25)
+		(size 0.52 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "3" smd roundrect
+		(at -1.265 0.25)
+		(size 0.52 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "4" smd roundrect
+		(at -1.265 0.75)
+		(size 0.52 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "5" smd roundrect
+		(at 1.265 0.75)
+		(size 0.52 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "6" smd roundrect
+		(at 1.265 0.25)
+		(size 0.52 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "7" smd roundrect
+		(at 1.265 -0.25)
+		(size 0.52 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "8" smd roundrect
+		(at 1.265 -0.75)
+		(size 0.52 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SNT-8A_1.97x2.23mm_P0.5mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

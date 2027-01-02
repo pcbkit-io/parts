@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BIGTREETECH_Panda_Knomi_3D"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BIGTREETECH_Panda_Knomi_3D" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:BIGTREETECH_Panda_Knomi_3D" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://neo.bttwiki.com/en/docs/panda-series/module/panda-knomi-3d/" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A round 1.28 inch colour display of 240 by 240 dots that sits behind a lens on the head of a Bambu Lab A1 or A1 mini and shows the printer's mood by Wi-Fi. Its board, printed Knomi V1.0, is an ESP32 module with 8 MB of PSRAM and 16 MB of flash, a USB-C socket with a serial bridge, a BOOT key and a power socket for 5 to 24 V. The maker publishes this board's schematic and a program's source in its KNOMI repository, so it also makes a small eye, dial or clock. No free lines, no touch, no battery." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "BIGTREETECH" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BIGTREETECH Panda Knomi 3D" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BIGTREETECH_Panda_Knomi_3D_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "BIGTREETECH_Panda_Knomi_3D_1_1"
+			(pin power_in line (at -7.62 2.54 0) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

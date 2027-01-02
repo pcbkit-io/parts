@@ -1,0 +1,426 @@
+(footprint "Waveshare_ESP32-H2-Zero_18x23.5mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Waveshare_ESP32-H2-Zero_18x23.5mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Waveshare ESP32-H2-Zero ESP32-H2-Zero 22-pad castellated")
+	(property "Reference" "REF**"
+		(at 0 -12.7 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Waveshare_ESP32-H2-Zero_18x23.5mm"
+		(at 0 12.7 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -9 -10.75)
+			(xy -8 -11.75)
+			(xy 9 -11.75)
+			(xy 9 11.75)
+			(xy -9 11.75)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -9.11 -11.86)
+		(end 9.11 -11.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.11 -11.86)
+		(end 9.11 -11.245)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.11 -9.075)
+		(end 9.11 -8.705)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.11 -6.535)
+		(end 9.11 -6.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.11 -3.995)
+		(end 9.11 -3.625)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.11 -1.455)
+		(end 9.11 -1.085)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.11 1.085)
+		(end 9.11 1.455)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.11 3.625)
+		(end 9.11 3.995)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.11 6.165)
+		(end 9.11 6.535)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.11 8.705)
+		(end 9.11 9.075)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.11 11.245)
+		(end 9.11 11.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 11.86)
+		(end 9.11 11.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 -11.86)
+		(end -9.11 -11.245)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 -9.075)
+		(end -9.11 -8.705)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 -6.535)
+		(end -9.11 -6.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 -3.995)
+		(end -9.11 -3.625)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 -1.455)
+		(end -9.11 -1.085)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 1.085)
+		(end -9.11 1.455)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 3.625)
+		(end -9.11 3.995)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 6.165)
+		(end -9.11 6.535)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 8.705)
+		(end -9.11 9.075)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.11 11.245)
+		(end -9.11 11.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -8.025 -11.81)
+			(xy -8.265 -12.14)
+			(xy -7.785 -12.14)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -10.15 -11.24)
+			(xy -9.25 -11.24)
+			(xy -9.25 -12)
+			(xy 9.25 -12)
+			(xy 9.25 -11.24)
+			(xy 10.15 -11.24)
+			(xy 10.15 11.24)
+			(xy 9.25 11.24)
+			(xy 9.25 12)
+			(xy -9.25 12)
+			(xy -9.25 11.24)
+			(xy -10.15 11.24)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd roundrect
+		(at -8.65 -10.16)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "2" smd roundrect
+		(at -8.65 -7.62)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "3" smd roundrect
+		(at -8.65 -5.08)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "4" smd roundrect
+		(at -8.65 -2.54)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "5" smd roundrect
+		(at -8.65 0)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "6" smd roundrect
+		(at -8.65 2.54)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "7" smd roundrect
+		(at -8.65 5.08)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "8" smd roundrect
+		(at -8.65 7.62)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "9" smd roundrect
+		(at -8.65 10.16)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "18" smd roundrect
+		(at 8.65 -10.16)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "17" smd roundrect
+		(at 8.65 -7.62)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "16" smd roundrect
+		(at 8.65 -5.08)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "15" smd roundrect
+		(at 8.65 -2.54)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "14" smd roundrect
+		(at 8.65 0)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "13" smd roundrect
+		(at 8.65 2.54)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "12" smd roundrect
+		(at 8.65 5.08)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "11" smd roundrect
+		(at 8.65 7.62)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "10" smd roundrect
+		(at 8.65 10.16)
+		(size 2.5 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.22)
+	)
+	(pad "P1" smd circle
+		(at 5.37 -2.96)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P3" smd circle
+		(at 5.37 -1.367)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P4" smd circle
+		(at 5.37 0.226)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "P2" smd circle
+		(at 5.37 1.819)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Waveshare_ESP32-H2-Zero_18x23.5mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

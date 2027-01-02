@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"b16w","maker":"Hongjiacheng","name":"B16W","packages":[["D_SOD-123",{"frame":[148.28,0.0,0.299],"high":[2.09,0.802,1.104],"low":[-2.09,-0.802,0.0]}]],"summary":"60 V, 1 A Schottky diode in SOD-123, 0.7 V at 1 A: a polarity guard and flyback diode of a 24 V line, where the 40 V of a B5819W is short.","symbols":["B16W"]}

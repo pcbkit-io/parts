@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "LM2596_adjustable_buck_converter_board__43.6_x_21_mm_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LM2596_adjustable_buck_converter_board__43.6_x_21_mm_" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:LM2596_Module_43.6x21mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn.shopify.com/s/files/1/1509/1638/files/AZ-LM2596S_datasheet.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The common 43.6 by 21 mm step-down board of Texas Instruments' LM2596S-ADJ (150 kHz): 4.5 to 40 V in, 1.2 to 35 V out set by its multi-turn trimmer, 2 A continuous (3 A peak), its input and output capacitors, a 47 uH inductor and an SS34 Schottky on board, four solder pads at its corners and two 3 mm holes. Feeds a project's 5 V or 3.3 V from a 12 or 24 V supply." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "LM2596S module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LM2596_adjustable_buck_converter_board__43.6_x_21_mm__0_1"
+			(rectangle (start -7.62 7.62) (end 7.62 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "LM2596_adjustable_buck_converter_board__43.6_x_21_mm__1_1"
+			(pin power_in line (at -10.16 5.08 0) (length 2.54) (name "IN+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 10.16 5.08 180) (length 2.54) (name "OUT+" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -2.54 -10.16 90) (length 2.54) (name "IN-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 0 -10.16 90) (length 2.54) (name "OUT-" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"bas70w_05","maker":"Hongjiacheng","name":"BAS70W-05","packages":[["SOT-323_SC-70",{"frame":[200.699,-0.162,0.212],"high":[1.4,1.027,0.95],"low":[-1.4,-1.027,0.0]}]],"summary":"Two 70 V, 70 mA Schottky diodes with a common cathode in one SOT-323, 2 pF: an RF and fast-signal clamp or detector pair for a line above 40 V.","symbols":["BAS70W-05"]}

@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "R02-T2Sxx-L"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R02-T2Sxx-L" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Converter_ACDC_rlt_R02-T2Sxx-L" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590222935371264001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "2 W isolated mains supply on a bare board with no case, 28 by 18 mm and 14 mm high, lying flat on four pins in one row by its long edge: 85 to 264 V AC or 100 to 370 V DC in, one fixed output by its number, 5 V at 400 mA, 12 V at 166 mA or 24 V at 83 mA. For a wall switch, a sensor or a lamp's control behind a slow 1 A fuse. The isolation is told as 1500 V AC, with no time." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "R02-T2Sxx-L_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "R02-T2Sxx-L_1_1"
+			(pin power_in line (at -7.62 2.54 0) (length 2.54) (name "N" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -7.62 0 0) (length 2.54) (name "L" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 2.54 180) (length 2.54) (name "-Vo" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "+Vo" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

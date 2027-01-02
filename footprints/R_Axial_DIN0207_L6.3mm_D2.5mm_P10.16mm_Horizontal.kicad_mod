@@ -1,0 +1,306 @@
+(footprint "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "DIN0207 axial resistor 1/4 W axial axial 10.16 mm through hole resistor")
+	(property "Reference" "REF**"
+		(at 0 -2.2 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(at 0 2.2 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -3.75 -0.27)
+			(xy -3.038466 -0.888466)
+			(xy -2.888889 -1.003241)
+			(xy -2.714703 -1.075391)
+			(xy -2.527778 -1.1)
+			(xy 2.527778 -1.1)
+			(xy 2.714703 -1.075391)
+			(xy 2.888889 -1.003241)
+			(xy 3.038466 -0.888466)
+			(xy 3.75 -0.27)
+			(xy 3.75 0.27)
+			(xy 3.038466 0.888466)
+			(xy 2.888889 1.003241)
+			(xy 2.714703 1.075391)
+			(xy 2.527778 1.1)
+			(xy -2.527778 1.1)
+			(xy -2.714703 1.075391)
+			(xy -2.888889 1.003241)
+			(xy -3.038466 0.888466)
+			(xy -3.75 0.27)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 3.86 -0.320133)
+		(end 3.86 0.320133)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.86 0.320133)
+		(end 3.108094 0.97369)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.108094 0.97369)
+		(end 2.944364 1.099326)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.944364 1.099326)
+		(end 2.743419 1.18256)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.743419 1.18256)
+		(end 2.534988 1.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.534988 1.21)
+		(end -2.534988 1.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.534988 1.21)
+		(end -2.743419 1.18256)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.743419 1.18256)
+		(end -2.944364 1.099326)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.944364 1.099326)
+		(end -3.108094 0.97369)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.108094 0.97369)
+		(end -3.86 0.320133)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.86 0.320133)
+		(end -3.86 -0.320133)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.86 -0.320133)
+		(end -3.108094 -0.97369)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.108094 -0.97369)
+		(end -2.944364 -1.099326)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.944364 -1.099326)
+		(end -2.743419 -1.18256)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.743419 -1.18256)
+		(end -2.534988 -1.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.534988 -1.21)
+		(end 2.534988 -1.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.534988 -1.21)
+		(end 2.743419 -1.18256)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.743419 -1.18256)
+		(end 2.944364 -1.099326)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.944364 -1.099326)
+		(end 3.108094 -0.97369)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.108094 -0.97369)
+		(end 3.86 -0.320133)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 2.779966 -1.318956)
+			(xy 3.014968 -1.221616)
+			(xy 3.196711 -1.082158)
+			(xy 3.233708 -1.05)
+			(xy 6.13 -1.05)
+			(xy 6.13 1.05)
+			(xy 3.233708 1.05)
+			(xy 3.196711 1.082158)
+			(xy 3.014968 1.221616)
+			(xy 2.779966 1.318956)
+			(xy 2.544164 1.35)
+			(xy -2.544164 1.35)
+			(xy -2.779966 1.318956)
+			(xy -3.014968 1.221616)
+			(xy -3.196711 1.082158)
+			(xy -3.233708 1.05)
+			(xy -6.13 1.05)
+			(xy -6.13 -1.05)
+			(xy -3.233708 -1.05)
+			(xy -3.196711 -1.082158)
+			(xy -3.014968 -1.221616)
+			(xy -2.779966 -1.318956)
+			(xy -2.544164 -1.35)
+			(xy 2.544164 -1.35)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole circle
+		(at -5.08 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "P105"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "P105" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:SolarPanel_Voltaic_P105_148x223mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://voltaicsystems.com/content/P105_ds.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Voltaic Systems P105, a 5 W 6 V solar panel of SunPower cells under a matte ETFE front, 148 by 223 mm and 3.6 mm thick, 5 mm more at its junction box, 188 g. In full sun it gives 0.95 A at 6.23 V by its cells' figures and 0.83 A at 6.01 V as built, and 7.28 V with no load. Waterproof to IPX7, for outdoor sensors and trackers, with a red cable with a 3.5 by 1.1 mm plug from a junction box behind it." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Voltaic Systems" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "P105" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "P105_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "P105_1_1"
+			(pin power_out line (at 7.62 2.54 180) (length 2.54) (name "V+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "V-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

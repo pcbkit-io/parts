@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "2F_axial_fuse"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "F" (at 1.905 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2F_axial_fuse" (at 1.905 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:Fuse_Axial_L7.3mm_D2.7mm_P10.16mm_Horizontal_BodyJade" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588891350049959936" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Xucheng's 2F fast-acting axial fuse, 2 A, 250 V, 7.3 mm long, a green epoxy-coated body on two bare 27 mm leads: a one-time fuse for a power supply, a small appliance or a bench instrument, bent and soldered through a board. It opens within 60 s at 200 % and carries 100 % for hours." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "2F_axial_fuse_0_1"
+			(rectangle (start -0.889 2.667) (end 0.889 -2.667) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy 0 2.667) (xy 0 -2.667)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "2F_axial_fuse_1_1"
+			(pin passive line (at 0 3.81 270) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

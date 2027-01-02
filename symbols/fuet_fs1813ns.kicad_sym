@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "FS1813NS0810-H3.8"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "FS1813NS0810-H3.8" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_FUET_FS1813NS0810-H3.8_13x18mm_SolderPads" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590166115168395264" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "FUET FS1813NS0810-H3.8, an oval 18 by 13 mm dynamic speaker 3.8 mm thick behind a perforated steel front, two soldering points on its back and no wires: 8 ohms, 1 W rated and 1.5 W for a second at most, resonance 1200 Hz, 83 dB at 0.1 W and 0.1 m, response to 6 kHz. For voice and beeps where a round speaker of the same area does not go: a slim handheld, a remote or a wearable." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "FUET" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FS1813NS0810-H3.8" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C782096" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "FS1813NS0810-H3.8_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "FS1813NS0810-H3.8_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

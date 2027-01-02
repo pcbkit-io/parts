@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Panel-mount_2.1_mm_DC_jack__Adafruit_610_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Panel-mount_2.1_mm_DC_jack__Adafruit_610_" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:DC_Jack_Panel_2.1mm_M13x1_Adafruit_610" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/610/P610_C690-001+MFG+PNKaweei+DC-022.pdf.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A panel-mount barrel jack for 2.1 mm plugs (Kaweei DC-022) on a long M13 x 1 threaded body with a Ø14 mm flange, its nut taking panels up to 8 mm, the socket 2 mm off the thread's axis and three solder eyes behind. Rated 16 V DC, 1.5 A. The power inlet of a project's case." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "610" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Panel-mount_2.1_mm_DC_jack__Adafruit_610__0_1"
+			(rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Panel-mount_2.1_mm_DC_jack__Adafruit_610__1_1"
+			(pin passive line (at -10.16 2.54 0) (length 2.54) (name "PIN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 2.54 180) (length 2.54) (name "SLEEVE" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "SWITCH" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "22_mm_anti-vandal_metal_push_button__flat__1_NO_+_1_NC__Onpow_GQ22-11_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "22_mm_anti-vandal_metal_push_button__flat__1_NO_+_1_NC__Onpow_GQ22-11_" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Button_Metal_22mm_Flat_Onpow_GQ22-11" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://resources.seadan.com.au/resources/products/SMART9363/attachments/SMART9363_GQ22-11_family-datasheet_1.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A stainless panel-mount push button for a 22 mm hole (panels 1 to 6 mm): an Ø25 mm flange 1.8 mm proud with a flat Ø18 mm button, an M22 body 35.8 mm deep behind the panel (40.8 latching), one normally open and one normally closed contact (5 A at 250 V AC) on four 2.8 mm push-on tabs, IP65. The 22 mm size of industrial panels: a machine's start, stop or reset button." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "22_mm_anti-vandal_metal_push_button__flat__1_NO_+_1_NC__Onpow_GQ22-11__0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "22_mm_anti-vandal_metal_push_button__flat__1_NO_+_1_NC__Onpow_GQ22-11__1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 2.54 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "4" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

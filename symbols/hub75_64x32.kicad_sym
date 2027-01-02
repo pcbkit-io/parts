@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Adafruit_64x32_RGB_LED_Matrix__4_mm_pitch__2278_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Adafruit_64x32_RGB_LED_Matrix__4_mm_pitch__2278_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:RGB_LED_Matrix_64x32_P4_Adafruit_2278" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.adafruit.com/product/2278" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A 256 by 128 mm panel of 2048 RGB LEDs on a 4 mm grid (64 by 32), multiplexed 1:16 and shifted in over a HUB75 ribbon (2x8 2.54 mm socket in, another out to chain panels), fed 5 V by its own 4-pin power socket at up to several amperes; held by six M3 bosses on its back. Signs, clocks and pixel art driven by a Raspberry Pi bonnet, a Matrix Portal or an FPGA." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "2278" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Adafruit_64x32_RGB_LED_Matrix__4_mm_pitch__2278__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Adafruit_64x32_RGB_LED_Matrix__4_mm_pitch__2278__1_1"
+		)
+		(embedded_fonts no)
+	)
+)

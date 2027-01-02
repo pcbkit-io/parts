@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Stick-on_aluminium_heatsink_for_Raspberry_Pi__14_x_14_x_8_mm__Adafruit_3083_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Stick-on_aluminium_heatsink_for_Raspberry_Pi__14_x_14_x_8_mm__Adafruit_3083_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Heatsink_Pin_14x13.8x8.2mm_Adafruit_3083" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.adafruit.com/product/3083" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A black aluminium pin heatsink of 14.0 by 13.8 by 8.2 mm, sixteen pins on a square base, with thermal adhesive on its back to stick on a Raspberry Pi's SoC (or any chip of its size). Lets a passively cooled Pi run faster before it throttles; the low one that fits Adafruit's moulded Pi cases." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "3083" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Stick-on_aluminium_heatsink_for_Raspberry_Pi__14_x_14_x_8_mm__Adafruit_3083__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Stick-on_aluminium_heatsink_for_Raspberry_Pi__14_x_14_x_8_mm__Adafruit_3083__1_1"
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ICP402035"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ICP402035" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Battery_Renata_ICP402035_20.5x36x4.5mm_Tabs" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.renata.com/en-us/downloads/?product=icp402035&fileid=af4c3a1884f7f58a25dbd4fb52" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Renata 3.7 V 195 mAh lithium-polymer pouch cell, 20.5 by 36 mm and 4.5 mm thick at most, 4.8 g: charged to 4.2 V at 97.5 mA (195 mA at most) and discharged down to 3.0 V at 195 mA continuously, 390 mA at most when not continuous. Two flat tabs leave its sealed end, plus and minus, to be welded or soldered to. It has no protection of its own: the board it is wired to must cut the charge and the discharge." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Renata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "ICP402035" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ICP402035_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ICP402035_1_1"
+			(pin power_out line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

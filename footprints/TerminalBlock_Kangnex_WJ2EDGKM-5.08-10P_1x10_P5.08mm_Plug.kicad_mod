@@ -1,0 +1,180 @@
+(footprint "TerminalBlock_Kangnex_WJ2EDGKM-5.08-10P_1x10_P5.08mm_Plug"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "TerminalBlock_Kangnex_WJ2EDGKM-5.08-10P_1x10_P5.08mm_Plug. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "WJ2EDGKM-5.08-10P WJ2EDGKM-5.08 10 pole wire plug")
+	(property "Reference" "REF**"
+		(at 0 -0.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TerminalBlock_Kangnex_WJ2EDGKM-5.08-10P_1x10_P5.08mm_Plug"
+		(at 0 18.55 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -30.48 8.8)
+			(xy -29.14 6.3)
+			(xy -25.4 0)
+			(xy 25.4 0)
+			(xy 29.14 6.3)
+			(xy 30.48 8.8)
+			(xy 30.48 17.3)
+			(xy 25.4 17.6)
+			(xy -25.4 17.6)
+			(xy -30.48 17.3)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 8.8 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 30.59 8.772379)
+		(end 30.59 17.403696)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 30.59 17.403696)
+		(end 25.403245 17.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 25.403245 17.71)
+		(end -25.403245 17.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -25.403245 17.71)
+		(end -30.59 17.403696)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -30.59 17.403696)
+		(end -30.59 8.772379)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -30.59 8.772379)
+		(end -29.235815 6.245915)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -29.235815 6.245915)
+		(end -25.462621 -0.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -25.462621 -0.11)
+		(end 25.462621 -0.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 25.462621 -0.11)
+		(end 29.235815 6.245915)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 29.235815 6.245915)
+		(end 30.59 8.772379)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 29.357762 6.17708)
+			(xy 30.73 8.737224)
+			(xy 30.73 17.535672)
+			(xy 25.407375 17.85)
+			(xy -25.407375 17.85)
+			(xy -30.73 17.535672)
+			(xy -30.73 8.737224)
+			(xy -29.357762 6.17708)
+			(xy -25.542321 -0.25)
+			(xy 25.542321 -0.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/TerminalBlock_Kangnex_WJ2EDGKM-5.08-10P_1x10_P5.08mm_Plug.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

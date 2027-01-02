@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "RFECA3216060A1T"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "RFECA3216060A1T" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_Walsin_RFECA3216060A1T" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893172005556224" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Walsin 1206 low-temperature co-fired ceramic antenna for the 2.4 GHz ISM band. Typical gain is 2 dBi in the Type 1 arrangement, with a 50 Ω feed at the end marked by the white square. Mount it at the middle of a board edge with the specified copper clearance and adjustable matching." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Walsin Technology" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "RFECA3216060A1T" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C127620" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "RFECA3216060A1T_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "RFECA3216060A1T_1_1"
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "RF" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "SOLDER" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

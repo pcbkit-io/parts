@@ -1,0 +1,22 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Waveshare_RP2350-Touch-LCD-1.54"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Waveshare_RP2350-Touch-LCD-1.54" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Waveshare_RP2350-Touch-LCD-1.54_46.0x46.0mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.waveshare.com/RP2350-Touch-LCD-1.54" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A small cased device: a white cube-like case of 46 by 46 by 22.5 mm with a 1.54 inch, 240 by 240 IPS colour touch display, an RP2350A (two cores at 150 MHz, Arm Cortex-M33 or RISC-V, 520 kB of RAM) with 16 MB of flash, a microphone, a speaker with its amplifier, a six-axis motion sensor, a microSD slot, three buttons on top, a charger for a lithium cell in the case and USB-C. No radio, and no pins for other electronics outside the case. For a desk gadget, a small game, a voice recorder, a timer or a display with a touch menu." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Waveshare_RP2350-Touch-LCD-1.54_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Waveshare_RP2350-Touch-LCD-1.54_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

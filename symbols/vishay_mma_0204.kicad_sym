@@ -1,0 +1,25 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "vishay_mma_0204"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R" (at 1.905 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "vishay_mma_0204" (at 1.905 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:R_MiniMELF_MMA-0204" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589819223754379264" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Vishay Beyschlag MMA 0204 professional thin-film MELF resistors, a lacquered ceramic cylinder 3.6 mm long and 1.4 mm across between two tinned steel caps, its value in colour rings. The 1 %, 50 ppm/K orders are rated 0.4 W at 70 °C in power operation (0.25 W in standard operation) and 200 V, AEC-Q200 qualified and sulfur-resistant, with the best pulse load capability of their size. Used where the drift, the pulse load or the sulfur of a harsh board matters more than the price of a chip resistor: automotive, telecom and industrial." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "vishay_mma_0204_0_1"
+			(rectangle (start -0.889 2.667) (end 0.889 -2.667) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "vishay_mma_0204_1_1"
+			(pin passive line (at 0 3.81 270) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

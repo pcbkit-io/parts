@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"ss22l","maker":"Hottech","name":"SS24L","packages":[["D_SOD-123F",{"frame":[140.993,0.0,0.377],"high":[2.2,0.9,1.129],"low":[-2.2,-0.9,0.0]}]],"summary":"2 A, 40 V Schottky rectifier in SOD-123FL, 0.50 V at 2 A (SS22L the 20 V part up to SS220L at 200 V): the thin polarity guard and freewheel diode of a small power board.","symbols":["SS24L"]}

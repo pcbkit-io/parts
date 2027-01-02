@@ -1,0 +1,22 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Waveshare_ESP32-S3-Touch-LCD-1.83"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Waveshare_ESP32-S3-Touch-LCD-1.83" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Waveshare_ESP32-S3-Touch-LCD-1.83_37.2x44.2mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.83" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A finished pocket computer in a black plastic case of 37 by 44 by 19 mm, like a thick watch without a strap: a 1.83 inch, 240 by 284 IPS screen with rounded corners and capacitive touch, an ESP32-S3R8 (two cores at 240 MHz, Wi-Fi, Bluetooth 5 LE, 8 MB of PSRAM) with 16 MB of flash, two microphones with an echo channel, a codec, an amplifier and a speaker, a six-axis motion sensor, a clock chip, a microSD slot, a power chip with a lithium charger, two side buttons and USB-C. It is programmed and used as it is, for a voice assistant, a pocket instrument, a pager or a player; no contact leaves the case but the USB-C, so other electronics talk to it by USB or by radio." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Waveshare_ESP32-S3-Touch-LCD-1.83_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Waveshare_ESP32-S3-Touch-LCD-1.83_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

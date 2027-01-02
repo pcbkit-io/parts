@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "XYC-PT76D60-I0"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "XYC-PT76D60-I0" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Opto_NEWOPTO_PT76_2835_3.5x2.8mm_Dome_LensBlue" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590226205984665600" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Two-contact light sensor in a 2835 case under a blue dome, 2.1 mm high, which sees as the eye does: 400 to 700 nm, best at 550 nm, with little answer to infrared. It gives 20 to 60 µA at 100 lux on 5 V and a resistor makes a voltage of it. For lamps that switch on at dusk, backlights of screens and toys." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "NEWOPTO" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "XYC-PT76D60-I0" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C2988730" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "XYC-PT76D60-I0_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "XYC-PT76D60-I0_1_1"
+			(pin passive line (at 0 7.62 270) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

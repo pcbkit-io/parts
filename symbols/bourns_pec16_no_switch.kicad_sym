@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Bourns_PEC16_without_switch"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Bourns_PEC16_without_switch" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:RotaryEncoder_Bourns_PEC16-4xxxF-N_Vertical_H20mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/pec16.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Bourns 16 mm incremental encoder without a push switch, 12 or 24 pulses a turn, with 12, 24 or no detents, a 6 mm insulated D shaft 20 mm long in an M9 threaded bushing, through-hole, the shaft straight up from the board. With the switch: bourns_pec16." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Bourns_PEC16_without_switch_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Bourns_PEC16_without_switch_1_1"
+			(pin passive line (at -7.62 7.62 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "A" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 5.08 0) (length 2.54) (name "C" (effects (font (size 1.27 1.27)))) (number "C" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "B" (effects (font (size 1.27 1.27)))) (number "B" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -12.7 90) (length 2.54) (name "SHIELD" (effects (font (size 1.27 1.27)))) (number "MP" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

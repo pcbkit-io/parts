@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "0868AT43A0020"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "0868AT43A0020" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_Johanson_0868AT43A0020_7.0x2.0mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589929484334751744" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Johanson Technology's 868 MHz ceramic chip antenna, 7.0 by 2.0 mm and 0.8 mm high, for the 858 to 878 MHz band of LoRa, Sigfox, Wireless M-Bus and other SRD radios in Europe: a 50 Ω feed, -1.0 dBi peak and -4.0 dBi average gain on its evaluation board, 3 W CW at the most. It sits at a corner or the edge of a board over a clear area with a pi matching network before it and a copper trace run on from its far end that tunes it." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Johanson Technology" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0868AT43A0020E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C3284550" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "0868AT43A0020_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "0868AT43A0020_1_1"
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "Feed" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 0 180) (length 2.54) (name "NC" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

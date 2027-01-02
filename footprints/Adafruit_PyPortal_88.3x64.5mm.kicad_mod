@@ -1,0 +1,164 @@
+(footprint "Adafruit_PyPortal_88.3x64.5mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Adafruit_PyPortal_88.3x64.5mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Limor Fried/Ladyada for Adafruit Industries, CC-BY-SA-3.0, https://github.com/adafruit/Adafruit-PyPortal-PCB.")
+	(tags "Adafruit 4116 Adafruit PyPortal")
+	(property "Reference" "REF**"
+		(at 0 -33.21 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Adafruit_PyPortal_88.3x64.5mm"
+		(at 0 33.21 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -45.005 -32.26)
+			(xy 44.145 -32.26)
+			(xy 44.145 32.26)
+			(xy -45.005 32.26)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.43 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -45.115 -32.37)
+		(end 44.255 -32.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 44.255 -32.37)
+		(end 44.255 32.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -45.115 32.37)
+		(end 44.255 32.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -45.115 -32.37)
+		(end -45.115 32.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -45.26 -32.51)
+			(xy 44.4 -32.51)
+			(xy 44.4 32.51)
+			(xy -45.26 32.51)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "d3.1" smd rect
+		(at -43.7635 20.288)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d3.2" smd rect
+		(at -43.7635 18.288)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d3.3" smd rect
+		(at -43.7635 16.288)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.1" smd rect
+		(at -43.65 8.715)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.2" smd rect
+		(at -43.65 6.715)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.3" smd rect
+		(at -43.65 4.715)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.4" smd rect
+		(at -43.65 2.715)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d4.1" smd rect
+		(at -43.7635 -5.112)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d4.2" smd rect
+		(at -43.7635 -7.112)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d4.3" smd rect
+		(at -43.7635 -9.112)
+		(size 1.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Adafruit_PyPortal_88.3x64.5mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

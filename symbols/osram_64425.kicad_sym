@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HALOSTAR_64425"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HALOSTAR_64425" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Lamp_OSRAM_HALOSTAR_T10_G4" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://ueunited.com.my/wp-content/uploads/2025/04/Osram-64425-12V-20W-G4.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "OSRAM HALOSTAR Standard clear T10 halogen capsule for a G4 lampholder. A dimmable tungsten filament gives 320 lm of warm white light in all directions at 12 V, 20 W. For reading lamps, mirror lights and accent lighting." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "ams OSRAM" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "64425" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HALOSTAR_64425_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HALOSTAR_64425_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "F1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "F2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

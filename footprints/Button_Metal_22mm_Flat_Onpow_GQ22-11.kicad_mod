@@ -1,0 +1,202 @@
+(footprint "Button_Metal_22mm_Flat_Onpow_GQ22-11"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Button_Metal_22mm_Flat_Onpow_GQ22-11. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "22 mm metal push button anti-vandal button 22 mm Onpow GQ22-11")
+	(property "Reference" "REF**"
+		(at 0 -13.45 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Button_Metal_22mm_Flat_Onpow_GQ22-11"
+		(at 0 13.45 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -14.25 0)
+			(xy -10.825318 -6.25)
+			(xy -7.125 -12.3409)
+			(xy 0 -12.5)
+			(xy 7.125 -12.3409)
+			(xy 10.825318 -6.25)
+			(xy 14.25 0)
+			(xy 10.825318 6.25)
+			(xy 7.125 12.3409)
+			(xy 0 12.5)
+			(xy -7.125 12.3409)
+			(xy -10.825318 6.25)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 7.187716 -12.449527)
+		(end 10.920605 -6.305014)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.920605 -6.305014)
+		(end 14.375431 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 14.375431 0)
+		(end 10.920605 6.305014)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.920605 6.305014)
+		(end 7.187716 12.449527)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.187716 12.449527)
+		(end 0 12.610027)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 12.610027)
+		(end -7.187716 12.449527)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.187716 12.449527)
+		(end -10.920605 6.305014)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -10.920605 6.305014)
+		(end -14.375431 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -14.375431 0)
+		(end -10.920605 -6.305014)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -10.920605 -6.305014)
+		(end -7.187716 -12.449527)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.187716 -12.449527)
+		(end 0 -12.610027)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 -12.610027)
+		(end 7.187716 -12.449527)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 7.267536 -12.58778)
+			(xy 11.041879 -6.375031)
+			(xy 14.535071 0)
+			(xy 11.041879 6.375031)
+			(xy 7.267536 12.58778)
+			(xy 0 12.750062)
+			(xy -7.267536 12.58778)
+			(xy -11.041879 6.375031)
+			(xy -14.535071 0)
+			(xy -11.041879 -6.375031)
+			(xy -7.267536 -12.58778)
+			(xy 0 -12.750062)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Button_Metal_22mm_Flat_Onpow_GQ22-11.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

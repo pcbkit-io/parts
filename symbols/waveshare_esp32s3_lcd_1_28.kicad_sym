@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Waveshare_ESP32-S3-Touch-LCD-1.28"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Waveshare_ESP32-S3-Touch-LCD-1.28" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Waveshare_ESP32-S3-Touch-LCD-1.28" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.28" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Waveshare's round-screen ESP32-S3 board: an ESP32-S3 (dual LX7 at 240 MHz, Wi-Fi and Bluetooth LE) behind a 1.28-inch round 240 by 240 IPS LCD (GC9A01) with a capacitive touch panel and USB-C, about 38.5 by 40 mm. A watch face, a knob's display or a round gauge." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Waveshare" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "ESP32-S3-Touch-LCD-1.28" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Waveshare_ESP32-S3-Touch-LCD-1.28_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Waveshare_ESP32-S3-Touch-LCD-1.28_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

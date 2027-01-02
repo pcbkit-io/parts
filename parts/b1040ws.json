@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"b1040ws","maker":"Hongjiacheng","name":"B1040WS","packages":[["D_SOD-323",{"frame":[226.146,0.0,0.376],"high":[1.425,0.65,1.004],"low":[-1.425,-0.65,0.0]}]],"summary":"40 V, 1 A Schottky diode in SOD-323 with 0.5 V typical at 1 A: a polarity guard of a 5 V or 12 V supply in the smallest package.","symbols":["B1040WS"]}

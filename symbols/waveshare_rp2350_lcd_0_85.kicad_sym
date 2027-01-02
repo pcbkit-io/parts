@@ -1,0 +1,22 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Waveshare_RP2350-LCD-0.85"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Waveshare_RP2350-LCD-0.85" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Waveshare_RP2350-LCD-0.85_46x46mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.waveshare.com/RP2350-LCD-0.85" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A white cube of 46 by 46 by 22.5 mm with a 0.85 inch, 128 by 128 IPS colour display in the middle of its face and a ring of eight RGB lights round it: an RP2350A (two cores at 150 MHz, Arm Cortex-M33 or RISC-V, 520 kB of RAM) with 16 MB of flash, a microphone, a loudspeaker with its amplifier, a six-axis motion sensor, a microSD slot, three buttons, USB-C and a charger for the cell that fits inside. No touch, no radio, no header. For a pixel clock, a desk pet, a dice, a sound toy, a light that shows a state." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Waveshare_RP2350-LCD-0.85_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Waveshare_RP2350-LCD-0.85_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

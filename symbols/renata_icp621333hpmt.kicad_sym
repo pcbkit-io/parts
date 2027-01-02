@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ICP621333HPMT"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ICP621333HPMT" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Battery_Renata_ICP621333HPMT_13x35x6.8mm_Leads" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.renata.com/en-us/downloads/?product=icp621333hpmt&fileid=257ca81241a15075bc0ccf5be9" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Renata 3.8 V 270 mAh lithium-polymer pouch pack with its safety circuit, 13 by 35 mm and 6.8 mm thick at most, 5.6 g: charged to 4.35 V at 135 mA (270 mA at most) and discharged down to 3.0 V at 270 mA continuously, 540 mA at most when not continuous. Red, black and white AWG 30 wires with stripped ends leave one end. For a wearable, a sensor or a handheld charged in place." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Renata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "ICP621333HPMT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ICP621333HPMT_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ICP621333HPMT_1_1"
+			(pin power_out line (at -7.62 2.54 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "NTC" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 2.54 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

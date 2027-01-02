@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ESP32-S3-EYE"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ESP32-S3-EYE" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Espressif_ESP32-S3-EYE" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://github.com/espressif/esp-who/blob/master/docs/en/get-started/ESP32-S3-EYE_Getting_Started_Guide.md" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Espressif's small camera board for seeing and hearing: two boards one over the other, 30 by 60 mm, about 15 mm deep. The main board has an ESP32-S3-WROOM-1 module (two cores at 240 MHz, 8 MB of flash, 8 MB of octal PSRAM, Wi-Fi and Bluetooth LE), a 2 megapixel OV2640 camera, a digital microphone, a microSD slot, a motion sensor, six keys, micro-USB and a charger with pads for a lithium cell; the board on top carries a 1.3 inch 240 by 240 screen. No speaker, no touch and no free pins. Espressif lists it as end of life." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Espressif Systems" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "ESP32-S3-EYE" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ESP32-S3-EYE_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ESP32-S3-EYE_1_1"
+			(pin power_in line (at 0 12.7 270) (length 2.54) (name "BAT+" (effects (font (size 1.27 1.27)))) (number "battery.1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "battery.2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

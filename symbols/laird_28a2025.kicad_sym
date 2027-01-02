@@ -1,0 +1,25 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Laird_28A2025-0A2_snap-on_ferrite_cable_core"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "L" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Laird_28A2025-0A2_snap-on_ferrite_cable_core" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Ferrite_Laird_28A2025-0A2_32.5x18.15x18.9mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.laird.com/products/inductive-components-emc-components-and-ferrite-cores/ferrite-cable-cores/split-/-snap-on-core/28a-series/28a2025-0a2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Laird's 28A2025-0A2 is a split snap-on ferrite core in a black plastic clamshell that closes round a cable of up to 6.45 mm and clamps it: it adds 130 ohm at 25 MHz and 320 ohm at 100 MHz of common-mode impedance and filters 30 to 500 MHz. It is a part of the device beside the board, with no footprint." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Laird" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "28A2025-0A2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C17235800" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Laird_28A2025-0A2_snap-on_ferrite_cable_core_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Laird_28A2025-0A2_snap-on_ferrite_cable_core_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

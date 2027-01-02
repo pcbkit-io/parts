@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"ssl34b","maker":"Hongjiacheng","name":"SSL34B","packages":[["D_SMB",{"frame":[87.997,0.0,0.909],"high":[3.4,1.81,2.404],"low":[-3.4,-1.81,0.0]}]],"summary":"3 A Schottky rectifier in SMB (DO-214AA), 40 V by the variant: a low-drop 3 A rectifier in the SMB: 0.48 V at 3 A where an SS34B takes 0.55 V","symbols":["SSL34B"]}

@@ -1,0 +1,213 @@
+(footprint "StepperMotor_Sanyo_SS2421-50XE100_NEMA17_L24.5"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "StepperMotor_Sanyo_SS2421-50XE100_NEMA17_L24.5. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Sanyo Denki SS2421-50XE100, 42 mm square stepper with encoder")
+	(property "Reference" "REF**"
+		(at 0 -26.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "StepperMotor_Sanyo_SS2421-50XE100_NEMA17_L24.5"
+		(at 0 21.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -21 -13.3)
+			(xy -12 -23.6)
+			(xy -8 -25.2)
+			(xy -4 -25.9)
+			(xy 0 -26)
+			(xy 4 -25.9)
+			(xy 8 -25.2)
+			(xy 12 -23.6)
+			(xy 21 -13.3)
+			(xy 21 13.3)
+			(xy 13.3 21)
+			(xy -13.3 21)
+			(xy -21 13.3)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2.5 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 12.065422 -23.692305)
+		(end 21.11 -13.341288)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 21.11 -13.341288)
+		(end 21.11 13.345563)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 21.11 13.345563)
+		(end 13.345563 21.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 13.345563 21.11)
+		(end -13.345563 21.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -13.345563 21.11)
+		(end -21.11 13.345563)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -21.11 13.345563)
+		(end -21.11 -13.341288)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -21.11 -13.341288)
+		(end -12.065422 -23.692305)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.065422 -23.692305)
+		(end -8.030231 -25.306381)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -8.030231 -25.306381)
+		(end -4.010915 -26.009761)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.010915 -26.009761)
+		(end 0 -26.110034)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 -26.110034)
+		(end 4.010915 -26.009761)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.010915 -26.009761)
+		(end 8.030231 -25.306381)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 8.030231 -25.306381)
+		(end 12.065422 -23.692305)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 4.024808 -26.149458)
+			(xy 8.068707 -25.441776)
+			(xy 12.148686 -23.809784)
+			(xy 21.25 -13.393836)
+			(xy 21.25 13.403553)
+			(xy 13.403553 21.25)
+			(xy -13.403553 21.25)
+			(xy -21.25 13.403553)
+			(xy -21.25 -13.393836)
+			(xy -12.148686 -23.809784)
+			(xy -8.068707 -25.441776)
+			(xy -4.024808 -26.149458)
+			(xy 0 -26.250078)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/StepperMotor_Sanyo_SS2421-50XE100_NEMA17_L24.5.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

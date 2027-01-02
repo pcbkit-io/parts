@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "M5Stack_Cardputer"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M5Stack_Cardputer" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:M5Stack_Cardputer" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.m5stack.com/en/core/Cardputer" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "M5Stack's card-sized computer: a StampS3 (ESP32-S3FN8, two cores at 240 MHz, 8 MB of flash, no PSRAM, Wi-Fi and Bluetooth LE) with a 1.14 inch 240 by 135 TFT (ST7789V2), a 56-key keyboard (4 by 14), a 1 W I2S speaker, a MEMS microphone, an infrared emitter, a microSD slot, USB-C, a Grove port and a 120 mAh plus 1400 mAh cell, 84 by 54 by 19.7 mm. A pocket terminal, remote or game console, which 14 Lego Technic holes, magnets or two M2 screws hold to a device." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "M5Stack" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "K132" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "M5Stack_Cardputer_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "M5Stack_Cardputer_1_1"
+			(pin bidirectional line (at 7.62 2.54 180) (length 2.54) (name "G1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 7.62 0 180) (length 2.54) (name "G2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 0 12.7 270) (length 2.54) (name "5V" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

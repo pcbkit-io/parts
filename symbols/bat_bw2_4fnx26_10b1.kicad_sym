@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BW2.4FNX26-10B1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BW2.4FNX26-10B1" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_BAT_BW2.4FNX26-10B1_25.4x8.9mm_Cable120mm_IPEX1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756658848944279552" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "BAT WIRELESS's 2.4 GHz flexible printed (FPC) antenna, a black plate 25.4 by 8.9 mm stuck inside a plastic case, with 120 mm of RG1.13 coaxial cable ending in an IPEX-1 (U.FL, MHF1) plug: 2400 to 2500 MHz, 50 Ω, VSWR under 2.5, 0.8 dBi peak and about 30 % efficient. It clicks onto a Wi-Fi, Bluetooth or Zigbee module's U.FL receptacle where a PCB antenna would be shielded by the case or a metal part." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "BAT WIRELESS" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BW2.4FNX26-10B1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C496563" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BW2.4FNX26-10B1_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "BW2.4FNX26-10B1_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "RF" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

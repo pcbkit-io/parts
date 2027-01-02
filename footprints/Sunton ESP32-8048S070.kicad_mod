@@ -1,0 +1,214 @@
+(footprint "Sunton ESP32-8048S070"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Sunton ESP32-8048S070. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ESP32-8048S070 ESP32-8048S070C ESP32-8048S070N ESP32-8048S070R")
+	(property "Reference" "REF**"
+		(at 0 -54.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Sunton ESP32-8048S070"
+		(at 0 54.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -90.5 -54)
+			(xy 90.5 -54)
+			(xy 90.5 54)
+			(xy -90.5 54)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -90.61 -54.11)
+		(end 90.61 -54.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 90.61 -54.11)
+		(end 90.61 54.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -90.61 54.11)
+		(end 90.61 54.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -90.61 -54.11)
+		(end -90.61 54.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -90.75 -54.25)
+			(xy 90.75 -54.25)
+			(xy 90.75 54.25)
+			(xy -90.75 54.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "p1.1" smd rect
+		(at -85.3 -13.725)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p1.2" smd rect
+		(at -85.3 -14.975)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p1.3" smd rect
+		(at -85.3 -16.225)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p1.4" smd rect
+		(at -85.3 -17.475)
+		(size 1.86 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p2.1" smd rect
+		(at 11.175 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p2.2" smd rect
+		(at 12.425 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p2.3" smd rect
+		(at 13.675 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p2.4" smd rect
+		(at 14.925 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.1" smd rect
+		(at -9.125 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.2" smd rect
+		(at -7.875 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.3" smd rect
+		(at -6.625 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p3.4" smd rect
+		(at -5.375 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p4.1" smd rect
+		(at -29.575 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p4.2" smd rect
+		(at -28.325 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p4.3" smd rect
+		(at -27.075 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p4.4" smd rect
+		(at -25.825 -48.7)
+		(size 0.8 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p5.1" smd rect
+		(at -46.65 -49.35)
+		(size 0.5 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p5.2" smd rect
+		(at -45.65 -49.35)
+		(size 0.5 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p5.3" smd rect
+		(at -44.65 -49.35)
+		(size 0.5 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "p5.4" smd rect
+		(at -43.65 -49.35)
+		(size 0.5 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Sunton ESP32-8048S070.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "INR21700-50E"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "INR21700-50E" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Battery_Samsung_INR21700-50E_D21.25mm_L70.8mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://batteryservice.bg/wp-content/uploads/2018/12/INR21700-50E.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Samsung SDI's INR21700-50E, a 3.6 V 5000 mAh (4900 mAh minimum) lithium-ion 21700 cell in a bright-blue sleeve, 21.25 mm across and 70.80 mm long at most, with a flat-topped positive disc in a white ring. It charges to 4.2 V at 2450 mA (4900 mA at most) and gives 9.8 A continuously down to 2.5 V. A bare cell with no protection board, held by a 21700 holder or spot-welded in a pack, for power banks, handhelds and e-bikes' packs." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Samsung SDI" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "INR21700-50E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "INR21700-50E_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "INR21700-50E_1_1"
+			(pin power_out line (at 7.62 2.54 180) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

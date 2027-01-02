@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Feetech_SM2924BL-MB_Modbus_servo"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Feetech_SM2924BL-MB_Modbus_servo" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Feetech_SM2912BL_Servo_40x28x42.3mm_2x4P-5264" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.feetechrc.com/Data/feetechrc/upload/file/20260707/6391901236065727117220028.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Feetech's SM2924BL-MB, a compact 24 V brushless servo on Modbus-RTU: 22 kg·cm stalled and 109 rpm, 7 kg·cm rated, 9 to 24 V, 2.2 A stalled, 1:241 steel gears, a 12-bit magnetic encoder over its whole turn. It takes Modbus requests on RS-485, not Feetech's packets nor a PWM pulse, and reports position, speed, load, voltage, current and temperature. A 40 by 28 by 42.3 mm aluminium case with 54 mm ears, a 4.75 mm hexagonal output with an M2.5 thread, two 4-way 5264 sockets in its bottom, 102 g." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Feetech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "SM2924BL-MB" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Feetech_SM2924BL-MB_Modbus_servo_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Feetech_SM2924BL-MB_Modbus_servo_1_1"
+			(pin bidirectional line (at -7.62 2.54 0) (length 2.54) (name "B" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at -7.62 0 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 12.7 270) (length 2.54) (name "V+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

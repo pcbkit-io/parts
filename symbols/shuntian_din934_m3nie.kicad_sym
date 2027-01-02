@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Shuntian_DIN934_M3nie"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Shuntian_DIN934_M3nie" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Shuntian_DIN934_M3_Nickel_HexNut" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589808205871149056" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Nickel-plated carbon steel M3 nut for fastening a board to a chassis, bracket or spacer. The hexagonal body measures 5.45 mm across flats and is 2.35 mm thick. Fit it to a matching M3 × 0.5 screw through a separate board or chassis clearance hole." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Shuntian" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "DIN934 M3nie" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C357432" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Shuntian_DIN934_M3nie_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Shuntian_DIN934_M3nie_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

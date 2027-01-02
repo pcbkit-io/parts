@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "M12_Lens_Holder_with_Fisheye_Lens"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M12_Lens_Holder_with_Fisheye_Lens" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:M12_Lens_Holder_13x13_P18mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/5MP-OV5647/" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A camera board's M12 x 0.5 (S-mount) lens holder and lens as Arducam fits them on its 36 mm Raspberry Pi camera boards: a black holder 13 by 13 mm at its foot, screwed over the image sensor by two screws on an 18 mm pattern, and a 194° fisheye lens in it whose front glass rises 12.5 mm over the board. The lens turns in the thread to focus and is locked there; any M12 x 0.5 lens fits the holder." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Arducam" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "B0055 lens holder" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "M12_Lens_Holder_with_Fisheye_Lens_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "M12_Lens_Holder_with_Fisheye_Lens_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

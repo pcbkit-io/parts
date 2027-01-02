@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "SC206AF1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "SC206AF1" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:SwitchCap_Khon_SC206AF1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3bc88f6f73919d5990ff383d7d5131a5.pdf?productCode=C48928313" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Beige ABS oval switch cap with a tall finger surface and a keyed internal mount. It is intended to fit over a tactile-switch stem and present a larger target on the panel. The drawing specifies an 8.4 mm width and 10.3 mm overall height." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Khon" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "SC206AF1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C48928313" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "SC206AF1_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "SC206AF1_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

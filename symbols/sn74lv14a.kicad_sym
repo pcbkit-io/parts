@@ -1,0 +1,82 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "SN74LV14A"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 1.905 3.81 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "SN74LV14A" (at 1.905 -3.81 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:TSSOP-14_4.4x5mm_P0.65mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv14a.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Six Schmitt-trigger inverters in TSSOP-14, for 2 to 5.5 V supplies. Inputs tolerate 5.5 V and the Ioff circuitry supports partial power-down. Use it for mixed-voltage signal conditioning, debouncing switches and reshaping slow inputs on a shared rail." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "LV14A" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Texas Instruments" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "SN74LV14APWR" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C7780" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "SN74LV14A_1_0"
+			(polyline (pts (xy -3.048 3.302) (xy -3.048 -3.302) (xy 2.6712 0) (xy -3.048 3.302)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(pin input line (at -7.62 0 0) (length 4.572) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin output inverted (at 7.62 0 180) (length 4.9488) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(symbol "SN74LV14A_1_1"
+			(polyline (pts (xy -2.1907 -0.6985) (xy -0.7937 -0.6985) (xy -0.7937 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.4923 -0.6985) (xy -1.4923 0.6985) (xy -0.0953 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "SN74LV14A_2_0"
+			(polyline (pts (xy -3.048 3.302) (xy -3.048 -3.302) (xy 2.6712 0) (xy -3.048 3.302)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(pin input line (at -7.62 0 0) (length 4.572) (name "" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin output inverted (at 7.62 0 180) (length 4.9488) (name "" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(symbol "SN74LV14A_2_1"
+			(polyline (pts (xy -2.1907 -0.6985) (xy -0.7937 -0.6985) (xy -0.7937 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.4923 -0.6985) (xy -1.4923 0.6985) (xy -0.0953 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "SN74LV14A_3_0"
+			(polyline (pts (xy -3.048 3.302) (xy -3.048 -3.302) (xy 2.6712 0) (xy -3.048 3.302)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(pin input line (at -7.62 0 0) (length 4.572) (name "" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+			(pin output inverted (at 7.62 0 180) (length 4.9488) (name "" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+		)
+		(symbol "SN74LV14A_3_1"
+			(polyline (pts (xy -2.1907 -0.6985) (xy -0.7937 -0.6985) (xy -0.7937 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.4923 -0.6985) (xy -1.4923 0.6985) (xy -0.0953 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "SN74LV14A_4_0"
+			(polyline (pts (xy -3.048 3.302) (xy -3.048 -3.302) (xy 2.6712 0) (xy -3.048 3.302)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(pin output inverted (at 7.62 0 180) (length 4.9488) (name "" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -7.62 0 0) (length 4.572) (name "" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
+		)
+		(symbol "SN74LV14A_4_1"
+			(polyline (pts (xy -2.1907 -0.6985) (xy -0.7937 -0.6985) (xy -0.7937 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.4923 -0.6985) (xy -1.4923 0.6985) (xy -0.0953 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "SN74LV14A_5_0"
+			(polyline (pts (xy -3.048 3.302) (xy -3.048 -3.302) (xy 2.6712 0) (xy -3.048 3.302)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(pin output inverted (at 7.62 0 180) (length 4.9488) (name "" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -7.62 0 0) (length 4.572) (name "" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27)))))
+		)
+		(symbol "SN74LV14A_5_1"
+			(polyline (pts (xy -2.1907 -0.6985) (xy -0.7937 -0.6985) (xy -0.7937 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.4923 -0.6985) (xy -1.4923 0.6985) (xy -0.0953 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "SN74LV14A_6_0"
+			(polyline (pts (xy -3.048 3.302) (xy -3.048 -3.302) (xy 2.6712 0) (xy -3.048 3.302)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(pin output inverted (at 7.62 0 180) (length 4.9488) (name "" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -7.62 0 0) (length 4.572) (name "" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27)))))
+		)
+		(symbol "SN74LV14A_6_1"
+			(polyline (pts (xy -2.1907 -0.6985) (xy -0.7937 -0.6985) (xy -0.7937 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.4923 -0.6985) (xy -1.4923 0.6985) (xy -0.0953 0.6985)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "SN74LV14A_7_0"
+			(pin power_in line (at 0 -12.7 90) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 12.7 270) (length 5.08) (name "VCC" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27)))))
+		)
+		(symbol "SN74LV14A_7_1"
+			(rectangle (start -1.27 7.62) (end 1.27 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(embedded_fonts no)
+	)
+)

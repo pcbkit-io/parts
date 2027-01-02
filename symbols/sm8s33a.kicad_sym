@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "SM8S33A"
+		(pin_numbers (hide yes))
+		(pin_names (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D" (at 0 3.175 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "SM8S33A" (at 0 -3.175 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:DO-218AB" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588906405982318592" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "6600 W unidirectional TVS diodes in DO-218AB, one per stand-off voltage from 13 V to 40 V: the suppressors for a vehicle's load dump, qualified to AEC-Q101, with the heatsink as the anode. Pick the one whose stand-off is just above the supply's highest normal voltage." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "SM8S33A_0_1"
+			(polyline (pts (xy 1.3198 1.524) (xy 1.3198 -1.524) (xy -1.3198 0) (xy 1.3198 1.524)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy -0.5578 1.524) (xy -1.3198 1.524) (xy -1.3198 -1.524)) (stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(symbol "SM8S33A_1_1"
+			(pin passive line (at -3.81 0 0) (length 2.4902) (name "A1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 3.81 0 180) (length 2.4902) (name "A2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,1 @@
+{"category":"discrete/mosfet","id":"ntr4502p","maker":"onsemi","name":"NTR4502P","packages":[["SOT-23_TO-236",{"frame":[165.603,-0.238,0.245],"high":[1.625,1.452,1.025],"low":[-1.625,-1.452,-0.0]}]],"summary":"P-channel MOSFET, 30 V and 1.95 A in SOT-23, 200 mΩ at a 10 V gate drive and 350 mΩ at 4.5 V: a small high-side switch for a 5 to 24 V rail.","symbols":["NTR4502P"]}

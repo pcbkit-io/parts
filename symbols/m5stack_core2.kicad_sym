@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "M5Stack_Core2"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M5Stack_Core2" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:M5Stack_Core2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.m5stack.com/en/core/core2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "M5Stack's ESP32 controller in its own 54 by 54 by 16.5 mm case: an ESP32-D0WDQ6-V3 (dual LX6 at 240 MHz, 16 MB flash, 8 MB PSRAM, Wi-Fi and Bluetooth) with a 2.0-inch 320 by 240 capacitive touch IPS and three touch keys under it, an MPU6886 IMU, a BM8563 RTC, an AXP192 power manager with a 500 mAh cell, a vibration motor, a microphone and an I2S speaker, USB-C, a microSD slot and a Grove port. A finished touch-screen controller a device mounts as a whole." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "M5Stack" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "K010" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "M5Stack_Core2_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "M5Stack_Core2_1_1"
+			(pin bidirectional line (at 7.62 2.54 180) (length 2.54) (name "G33" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 7.62 0 180) (length 2.54) (name "G32" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 0 12.7 270) (length 2.54) (name "5V" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

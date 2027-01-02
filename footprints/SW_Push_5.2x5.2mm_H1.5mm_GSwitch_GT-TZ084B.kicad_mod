@@ -1,0 +1,208 @@
+(footprint "SW_Push_5.2x5.2mm_H1.5mm_GSwitch_GT-TZ084B"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "SW_Push_5.2x5.2mm_H1.5mm_GSwitch_GT-TZ084B. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "GT-TZ084B-H015-L1 5.2x5.2 SMD tact switch H1.5")
+	(property "Reference" "REF**"
+		(at 0 -3.55 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_Push_5.2x5.2mm_H1.5mm_GSwitch_GT-TZ084B"
+		(at 0 3.55 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -2.6 -2.075)
+			(xy -1.7 -2.6)
+			(xy 1.7 -2.6)
+			(xy 2.6 -2.075)
+			(xy 2.6 2.075)
+			(xy 1.7 2.6)
+			(xy -1.7 2.6)
+			(xy -2.6 2.075)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -2.6 -1.103333)
+			(xy -2.174415 -1.340889)
+			(xy -2.6 -2.103333)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.866667 0.866667)
+				(thickness 0.13)
+			)
+		)
+	)
+	(fp_line
+		(start 2.71 -1.238946)
+		(end 2.71 1.238946)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.228468 2.419075)
+		(end 1.729738 2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.729738 2.71)
+		(end -1.729738 2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.729738 2.71)
+		(end -2.228468 2.419075)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.71 1.238946)
+		(end -2.71 -1.238946)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.228468 -2.419075)
+		(end -1.729738 -2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.729738 -2.71)
+		(end 1.729738 -2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.729738 -2.71)
+		(end 2.228468 -2.419075)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.75 -2.66)
+			(xy -2.99 -2.99)
+			(xy -2.51 -2.99)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 2.453302 -2.45)
+			(xy 3.75 -2.45)
+			(xy 3.75 2.45)
+			(xy 2.453302 2.45)
+			(xy 1.767587 2.85)
+			(xy -1.767587 2.85)
+			(xy -2.453302 2.45)
+			(xy -3.75 2.45)
+			(xy -3.75 -2.45)
+			(xy -2.453302 -2.45)
+			(xy -1.767587 -2.85)
+			(xy 1.767587 -2.85)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -3 -1.85)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "1" smd rect
+		(at 3 -1.85)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -3 1.85)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 3 1.85)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SW_Push_5.2x5.2mm_H1.5mm_GSwitch_GT-TZ084B.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

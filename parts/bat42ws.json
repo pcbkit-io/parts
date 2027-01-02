@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"bat42ws","maker":"Hongjiacheng","name":"BAT42WS","packages":[["D_SOD-323",{"frame":[226.146,0.0,0.376],"high":[1.425,0.65,1.004],"low":[-1.425,-0.65,0.0]}]],"summary":"30 V, 200 mA Schottky diode in SOD-323 (BAT42WS) and its lower-drop cousin (BAT43WS): signal clamps and detectors for a 3.3 V or 5 V line.","symbols":["BAT42WS","BAT43WS"]}

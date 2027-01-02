@@ -1,0 +1,1 @@
+{"category":"discrete/esd","id":"pesd5v0g1bl","maker":"Nexperia","name":"PESD5V0G1BL","packages":[["D_DFN1006-2L_Hongjiacheng_Bidirectional",{"frame":[412.497,0.0,0.129],"high":[0.7,0.3,0.4],"low":[-0.7,-0.3,0.0]}]],"summary":"Two-way 5 V ESD diode in DFN1006-2 (SOD882) with 11 pF typical: a small guard for a 5 V signal line; 13 V clamp at 5.5 A.","symbols":["PESD5V0G1BL"]}

@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "pdc_fs_0805"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C" (at 3.175 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "pdc_fs_0805" (at 3.175 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:C_0805_2012Metric" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588900386174341120" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Prosperity Dielectrics's multilayer ceramic capacitors in 0805 (2012 metric), 2.2 µF to 4.7 µF, X7R. The same job as the plain mlcc_0805 table, by the order numbers published designs and bills of materials name (FS21X225K500EIG)." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "pdc_fs_0805_0_1"
+			(polyline (pts (xy -1.905 0.635) (xy 1.905 0.635)) (stroke (width 0.4064) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.905 -0.635) (xy 1.905 -0.635)) (stroke (width 0.4064) (type default)) (fill (type none)))
+		)
+		(symbol "pdc_fs_0805_1_1"
+			(pin passive line (at 0 3.81 270) (length 3.175) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 3.175) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

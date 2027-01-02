@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "KH-SMA-K513-G"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "KH-SMA-K513-G" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:SMA_Kinghelm_KH-SMA-K513-G_RightAngle" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588888069546389504" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "KH-SMA-K513-G is a right-angle 50 Ω SMA jack for through-hole RF and antenna connections up to 6 GHz. Its four corner legs support the shell and the cable leaves parallel to the PCB. The female centre contact takes the pin of a standard SMA cable plug." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Shenzhen Kinghelm Elec" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "KH-SMA-K513-G" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C411575" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "KH-SMA-K513-G_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "KH-SMA-K513-G_1_1"
+			(pin passive line (at -7.62 5.08 0) (length 2.54) (name "RF" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -10.16 90) (length 2.54) (name "SHIELD" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

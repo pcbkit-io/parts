@@ -1,0 +1,513 @@
+(footprint "BGA-77_9x15mm_Layout7x11_P1.27mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "BGA-77_9x15mm_Layout7x11_P1.27mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "LTC 05-08-1900 LTM4644EY footprint CDM4644 footprint BGA-77 uModule 9x15 mm")
+	(property "Reference" "REF**"
+		(at 0 -9.2 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BGA-77_9x15mm_Layout7x11_P1.27mm"
+		(at 0 9.2 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -4.5 -6.5)
+			(xy -3.5 -7.5)
+			(xy 4.5 -7.5)
+			(xy 4.5 7.5)
+			(xy -4.5 7.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -4.61 -7.61)
+		(end 4.61 -7.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.61 -7.61)
+		(end 4.61 7.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.61 7.61)
+		(end 4.61 7.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.61 -7.61)
+		(end -4.61 7.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -3.6525 -7.56)
+			(xy -3.8925 -7.89)
+			(xy -3.4125 -7.89)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -5.5 -8.5)
+			(xy 5.5 -8.5)
+			(xy 5.5 8.5)
+			(xy -5.5 8.5)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "A1" smd circle
+		(at -3.81 -6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A2" smd circle
+		(at -2.54 -6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A3" smd circle
+		(at -1.27 -6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A4" smd circle
+		(at 0 -6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A5" smd circle
+		(at 1.27 -6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A6" smd circle
+		(at 2.54 -6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "A7" smd circle
+		(at 3.81 -6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B1" smd circle
+		(at -3.81 -5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B2" smd circle
+		(at -2.54 -5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B3" smd circle
+		(at -1.27 -5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B4" smd circle
+		(at 0 -5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B5" smd circle
+		(at 1.27 -5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B6" smd circle
+		(at 2.54 -5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "B7" smd circle
+		(at 3.81 -5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "C1" smd circle
+		(at -3.81 -3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "C2" smd circle
+		(at -2.54 -3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "C3" smd circle
+		(at -1.27 -3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "C4" smd circle
+		(at 0 -3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "C5" smd circle
+		(at 1.27 -3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "C6" smd circle
+		(at 2.54 -3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "C7" smd circle
+		(at 3.81 -3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "D1" smd circle
+		(at -3.81 -2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "D2" smd circle
+		(at -2.54 -2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "D3" smd circle
+		(at -1.27 -2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "D4" smd circle
+		(at 0 -2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "D5" smd circle
+		(at 1.27 -2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "D6" smd circle
+		(at 2.54 -2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "D7" smd circle
+		(at 3.81 -2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "E1" smd circle
+		(at -3.81 -1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "E2" smd circle
+		(at -2.54 -1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "E3" smd circle
+		(at -1.27 -1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "E4" smd circle
+		(at 0 -1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "E5" smd circle
+		(at 1.27 -1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "E6" smd circle
+		(at 2.54 -1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "E7" smd circle
+		(at 3.81 -1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "F1" smd circle
+		(at -3.81 0)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "F2" smd circle
+		(at -2.54 0)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "F3" smd circle
+		(at -1.27 0)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "F4" smd circle
+		(at 0 0)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "F5" smd circle
+		(at 1.27 0)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "F6" smd circle
+		(at 2.54 0)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "F7" smd circle
+		(at 3.81 0)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "G1" smd circle
+		(at -3.81 1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "G2" smd circle
+		(at -2.54 1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "G3" smd circle
+		(at -1.27 1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "G4" smd circle
+		(at 0 1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "G5" smd circle
+		(at 1.27 1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "G6" smd circle
+		(at 2.54 1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "G7" smd circle
+		(at 3.81 1.27)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H1" smd circle
+		(at -3.81 2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H2" smd circle
+		(at -2.54 2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H3" smd circle
+		(at -1.27 2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H4" smd circle
+		(at 0 2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H5" smd circle
+		(at 1.27 2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H6" smd circle
+		(at 2.54 2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "H7" smd circle
+		(at 3.81 2.54)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J1" smd circle
+		(at -3.81 3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J2" smd circle
+		(at -2.54 3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J3" smd circle
+		(at -1.27 3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J4" smd circle
+		(at 0 3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5" smd circle
+		(at 1.27 3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J6" smd circle
+		(at 2.54 3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J7" smd circle
+		(at 3.81 3.81)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "K1" smd circle
+		(at -3.81 5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "K2" smd circle
+		(at -2.54 5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "K3" smd circle
+		(at -1.27 5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "K4" smd circle
+		(at 0 5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "K5" smd circle
+		(at 1.27 5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "K6" smd circle
+		(at 2.54 5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "K7" smd circle
+		(at 3.81 5.08)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "L1" smd circle
+		(at -3.81 6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "L2" smd circle
+		(at -2.54 6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "L3" smd circle
+		(at -1.27 6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "L4" smd circle
+		(at 0 6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "L5" smd circle
+		(at 1.27 6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "L6" smd circle
+		(at 2.54 6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "L7" smd circle
+		(at 3.81 6.35)
+		(size 0.63 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/BGA-77_9x15mm_Layout7x11_P1.27mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

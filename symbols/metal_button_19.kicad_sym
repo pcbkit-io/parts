@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "19_mm_anti-vandal_metal_push_button__flat__momentary__Onpow_GQ19F-10_J_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "19_mm_anti-vandal_metal_push_button__flat__momentary__Onpow_GQ19F-10_J_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Button_Metal_19mm_Flat_Onpow_GQ19F-10_J" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://static.rapidonline.com/pdf/701929_da_en_01.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A stainless panel-mount momentary push button for a 19 mm hole (panels 1 to 10 mm): an Ø22 mm flange 3.6 mm proud with a flat Ø14.9 mm button, an M19 body 25.3 mm deep behind the panel, one normally open contact (2 A at 36 V DC) on two pins, IP65. The pattern every 19 mm 'anti-vandal' metal button copies: a kiosk's, a door's or an enclosure's start or call button." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "ONPOW" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "GQ19F-10/J" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "19_mm_anti-vandal_metal_push_button__flat__momentary__Onpow_GQ19F-10_J__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "19_mm_anti-vandal_metal_push_button__flat__momentary__Onpow_GQ19F-10_J__1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

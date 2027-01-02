@@ -1,0 +1,114 @@
+(footprint "ROBOTIS_PH54-100_Servo_54x54x108mm_2x4P-EH_1x2P-MiniFit"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "ROBOTIS_PH54-100_Servo_54x54x108mm_2x4P-EH_1x2P-MiniFit. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "PH54-100 servo")
+	(property "Reference" "REF**"
+		(at 0 -27.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ROBOTIS_PH54-100_Servo_54x54x108mm_2x4P-EH_1x2P-MiniFit"
+		(at 0 27.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -27 -27)
+			(xy 27 -27)
+			(xy 27 27)
+			(xy -27 27)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -27.11 -27.11)
+		(end 27.11 -27.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 27.11 -27.11)
+		(end 27.11 27.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -27.11 27.11)
+		(end 27.11 27.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -27.11 -27.11)
+		(end -27.11 27.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -27.25 -27.25)
+			(xy 27.25 -27.25)
+			(xy 27.25 27.25)
+			(xy -27.25 27.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/ROBOTIS_PH54-100_Servo_54x54x108mm_2x4P-EH_1x2P-MiniFit.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

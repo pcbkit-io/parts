@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BH-21700-B1BJ001"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "BT" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BH-21700-B1BJ001" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:MYOUNG_BH-21700-B1BJ001_Battery_Holder_SMT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590909037359804416" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "MYOUNG surface-mount holder for one 21700 cell: a black PA66 cradle 92.6 mm long and 15.6 mm high with a Ni-plated 304 stainless-steel plate at each end (0.35 mm), two SMT pads 7.5 by 9.0 mm and two moulded pegs that locate it in 4.0 mm holes. For power banks, battery boards and handheld devices on one 21700." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "MYOUNG" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BH-21700-B1BJ001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C20606791" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BH-21700-B1BJ001_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "BH-21700-B1BJ001_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "CSM2512_5_m_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "CSM2512_5_m_" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:R_VPG_CSM2512_5mOhm_Kelvin" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589014001707585536" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Vishay Foil's four-terminal current-sense resistor in a 2512 body, 5 mΩ to 0.1 % and 15 ppm/°C, 1 W. Two of its four terminals carry the current and two sense the voltage, so that solder and copper are not measured with it. For meters, scales and battery gauges that must stay right for years." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "CSM2512_5_m__0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "CSM2512_5_m__1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "I1" (effects (font (size 1.27 1.27)))) (number "I1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "E1" (effects (font (size 1.27 1.27)))) (number "E1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 2.54 180) (length 2.54) (name "I2" (effects (font (size 1.27 1.27)))) (number "I2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "E2" (effects (font (size 1.27 1.27)))) (number "E2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

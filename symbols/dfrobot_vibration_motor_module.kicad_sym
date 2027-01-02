@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "DFRobot_Gravity_Vibration_Motor_Module_DFR0440"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "DFRobot_Gravity_Vibration_Motor_Module_DFR0440" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:DFRobot_Vibration_Motor_Module_DFR0440" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://wiki.dfrobot.com/dfr0440/" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A small cylinder vibration motor on a 22 by 30 mm Gravity board with its own transistor and flyback diode: a digital high switches it on, PWM sets how hard it shakes. Three-wire PH2.0 cable, 5 V, two 3.2 mm mounting holes. For silent alerts and tactile feedback in an Arduino project with nothing to solder." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "DFRobot" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "DFR0440" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "DFRobot_Gravity_Vibration_Motor_Module_DFR0440_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "DFRobot_Gravity_Vibration_Motor_Module_DFR0440_1_1"
+			(pin input line (at -7.62 0 0) (length 2.54) (name "SIGNAL" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "VCC" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Mini-360_MP2307_Buck_Converter_Module"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Mini-360_MP2307_Buck_Converter_Module" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Mini-360_MP2307_Buck_Module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://components101.com/sites/default/files/component_datasheet/MINI360-RC-Power-Supply-step-down-Module.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The tiny 17 by 11 mm Mini-360 step-down module built round MPS's MP2307DN: 4.75 to 23 V in, 1 to 17 V out set by a trimmer, up to 1.8 A, four corner solder pads (IN+, IN-, OUT+, OUT-). It makes a 5 V or 3.3 V rail from a 12 V supply or a battery pack in drones, robots and LED projects; the output must be at least 2 V below the input and the trimmer is fiddly. Sold by many sellers under the one name." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "Mini-360" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Mini-360_MP2307_Buck_Converter_Module_0_1"
+			(rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Mini-360_MP2307_Buck_Converter_Module_1_1"
+			(pin power_in line (at -10.16 2.54 0) (length 2.54) (name "IN+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -10.16 0 0) (length 2.54) (name "IN-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 10.16 2.54 180) (length 2.54) (name "OUT-" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 10.16 0 180) (length 2.54) (name "OUT+" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "LP503562"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LP503562" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Battery_PKCELL_LP503562_1200mAh_35.5x65x5.2mm_Leads100mm_PHR-2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.batterypkcell.com/uploads/LP503562-1200mAh-3.7V-AD306055-20230615.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "PKCELL 3.7 V 1200 mAh lithium-polymer pouch cell with its 1S protection board (R5478N101CD with an 8205 pair), 35.5 by 65.0 mm and 5.2 mm thick at most, the cell Adafruit sells as its 1200 mAh LiPo: charged to 4.2 V at 0.2C (240 mA, 600 mA at most) and discharged at up to 1200 mA down to 3.0 V. A 100 mm pair of red and black wires ends in a JST PHR-2P plug. The cell of a handheld or a camera, laid flat in the case and plugged into a charger board's 2.0 mm JST PH socket; a part of the device placed beside the board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "PKCELL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "LP503562" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LP503562_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "LP503562_1_1"
+			(pin power_out line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

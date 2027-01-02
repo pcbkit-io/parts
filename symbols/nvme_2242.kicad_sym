@@ -1,0 +1,22 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "M.2_2242_NVMe_SSD__M_key_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M.2_2242_NVMe_SSD__M_key_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:M.2_2242_M-Key_SSD" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://orwintech.com/static/pdf/MMR-NV2242-128.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "An M.2 2242 solid-state drive: a 22 by 42 mm card with the key M edge connector (PCIe NVMe, up to four lanes) on 3.3 V, held in an M.2 key M socket by one screw at its far end. The size a Raspberry Pi 5's M.2 HAT, a handheld PC or a small single-board computer takes; any maker's drive of this size fits the same outline." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "M.2_2242_NVMe_SSD__M_key__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "M.2_2242_NVMe_SSD__M_key__1_1"
+		)
+		(embedded_fonts no)
+	)
+)

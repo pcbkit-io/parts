@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "tdk_c_1206"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C" (at 3.175 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "tdk_c_1206" (at 3.175 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:C_1206_3216Metric" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588894527025795072" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "TDK's multilayer ceramic capacitors in 1206 (3216 metric), 4.7 nF to 100 µF, C0G, X7R, X5R, X6S, X7S, X7T. The same job as the plain mlcc_1206 table, by the order numbers published designs and bills of materials name (C3216X7R1E335KT000N)." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "tdk_c_1206_0_1"
+			(polyline (pts (xy -1.905 0.635) (xy 1.905 0.635)) (stroke (width 0.4064) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.905 -0.635) (xy 1.905 -0.635)) (stroke (width 0.4064) (type default)) (fill (type none)))
+		)
+		(symbol "tdk_c_1206_1_1"
+			(pin passive line (at 0 3.81 270) (length 3.175) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 3.175) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

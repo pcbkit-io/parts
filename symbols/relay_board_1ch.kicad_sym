@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "1-channel_5_V_relay_module"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "K" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "1-channel_5_V_relay_module" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Relay_Module_1CH_SRD-05VDC_34x26.5mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://components101.com/switches/5v-single-channel-relay-module-pinout-features-applications-working-datasheet" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The common black 1-channel relay board (KY-019 and its copies), 34 by 26.5 mm: one Songle SRD-05VDC-SL-C relay (a changeover contact, 10 A at 250 V AC or 30 V DC) on a KF301 3-way screw terminal, driven by an S8050 transistor with a flyback diode, a status LED, and a 3-way right-angle header (signal, VCC, GND); a high input switches it on. No optocoupler. Four Ø3 mm holes. The simplest way a microcontroller switches a lamp, a pump or a mains load." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "KY-019" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "1-channel_5_V_relay_module_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "1-channel_5_V_relay_module_1_1"
+			(pin input line (at -7.62 0 0) (length 2.54) (name "IN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "VCC" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

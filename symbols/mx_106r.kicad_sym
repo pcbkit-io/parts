@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ROBOTIS_DYNAMIXEL_MX-106R_RS-485_servo"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ROBOTIS_DYNAMIXEL_MX-106R_RS-485_servo" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:ROBOTIS_MX-106R_Servo_65.1x40.2x55.3mm_2x4P-5264" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://emanual.robotis.com/docs/en/dxl/mx/mx-106/" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "ROBOTIS's DYNAMIXEL MX-106 on RS-485, the strongest of the MX: 8.4 N·m stalled at 12 V (5.2 A) and 45 rpm unloaded, 10 to 14.8 V, 225:1 metal gears, a Maxon coreless motor and a 12-bit absolute encoder over the whole turn; two can be joined to drive one joint. It takes DYNAMIXEL packets and not a PWM pulse. Four wires (ground, supply, RS-485 D+ and D-) pass through its two 4-way Molex 22-03 sockets from servo to servo, each with its own ID. A 40.2 by 65.1 by 46 mm body with a flange of screw holes round each face, a metal horn (eight M2.5 threads on a 22 mm circle) and a threaded hub on the back for a second bracket, 153 g." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "ROBOTIS" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "MX-106R" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ROBOTIS_DYNAMIXEL_MX-106R_RS-485_servo_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ROBOTIS_DYNAMIXEL_MX-106R_RS-485_servo_1_1"
+			(pin bidirectional line (at -7.62 2.54 0) (length 2.54) (name "DATA+" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at -7.62 0 0) (length 2.54) (name "DATA-" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 12.7 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

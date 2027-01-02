@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "inductor_1206"
+		(pin_numbers (hide yes))
+		(pin_names (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "L" (at 1.905 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "inductor_1206" (at 1.905 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:L_1206_3216Metric" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705850363379712" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "1206 multilayer ferrite chip inductors of 4.7 and 10 µH at only 25 mA, and a 1 µH power one of 1.2 A: a signal or bias inductor, and a small converter's." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "inductor_1206_0_1"
+			(arc (start 0 2.667) (mid 0.889 1.778) (end 0 0.889) (stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 0 0.889) (mid 0.889 0) (end 0 -0.889) (stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 0 -0.889) (mid 0.889 -1.778) (end 0 -2.667) (stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(symbol "inductor_1206_1_1"
+			(pin passive line (at 0 3.81 270) (length 1.143) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 1.143) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

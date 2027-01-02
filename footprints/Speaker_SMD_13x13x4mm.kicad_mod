@@ -1,0 +1,212 @@
+(footprint "Speaker_SMD_13x13x4mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Speaker_SMD_13x13x4mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "KLJ-01304T GSPK1304S 1304 SMD speaker 13x13 mm SMD speaker")
+	(property "Reference" "REF**"
+		(at 0 -7.45 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Speaker_SMD_13x13x4mm"
+		(at 0 7.45 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -6.5 -2.9)
+			(xy -6.15 -5.45)
+			(xy -4.5 -6.5)
+			(xy 4.5 -6.5)
+			(xy 6.15 -5.45)
+			(xy 6.5 -2.9)
+			(xy 6.5 2.9)
+			(xy 6.15 5.45)
+			(xy 5.1 6.5)
+			(xy -5.1 6.5)
+			(xy -6.15 5.45)
+			(xy -6.5 2.9)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -6.196142 5.113826)
+			(xy -5.861689 4.321754)
+			(xy -6.332122 4.123114)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 6.61 -2.687702)
+		(end 6.61 2.687702)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.73483 6.020733)
+		(end 5.145563 6.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.145563 6.61)
+		(end -5.145563 6.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.145563 6.61)
+		(end -5.73483 6.020733)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.61 2.687702)
+		(end -6.61 -2.687702)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.459492 -6.019798)
+		(end -4.532032 -6.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.532032 -6.61)
+		(end 4.532032 -6.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.532032 -6.61)
+		(end 5.459492 -6.019798)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -5.325 6.56)
+			(xy -5.565 6.89)
+			(xy -5.085 6.89)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 5.751371 -6)
+			(xy 7.3 -6)
+			(xy 7.3 6)
+			(xy 5.953553 6)
+			(xy 5.203553 6.75)
+			(xy -5.203553 6.75)
+			(xy -5.953553 6)
+			(xy -7.3 6)
+			(xy -7.3 -6)
+			(xy -5.751371 -6)
+			(xy -4.5728 -6.75)
+			(xy 4.5728 -6.75)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -5.9 4.35)
+		(size 2.3 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 5.9 4.35)
+		(size 2.3 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -5.9 -4.35)
+		(size 2.3 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 5.9 -4.35)
+		(size 2.3 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Speaker_SMD_13x13x4mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

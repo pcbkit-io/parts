@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "mlcc_0402"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C" (at 3.175 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "mlcc_0402" (at 3.175 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:C_0402_1005Metric" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770987669403127808" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "General-purpose 0402 (1005 metric, 1.0 by 0.5 mm) multilayer ceramic capacitors in C0G, X7R and X5R, from 1 pF to 22 µF at 6.3 to 50 V: the decoupling, filter and timing capacitors of a compact board. The C0G rows hold their value; the X5R and X7R rows trade that for capacitance." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "mlcc_0402_0_1"
+			(polyline (pts (xy -1.905 0.635) (xy 1.905 0.635)) (stroke (width 0.4064) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.905 -0.635) (xy 1.905 -0.635)) (stroke (width 0.4064) (type default)) (fill (type none)))
+		)
+		(symbol "mlcc_0402_1_1"
+			(pin passive line (at 0 3.81 270) (length 3.175) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 3.175) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

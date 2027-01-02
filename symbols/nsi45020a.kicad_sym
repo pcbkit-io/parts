@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "NSI45020A"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "NSI45020A" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:D_SOD-123_GullWing" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586186319588429824" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Two-terminal linear constant-current regulator for a 20 mA LED string, supplied in SOD-123. It regulates to 18 to 22 mA at 7.5 V across its terminals and typically reaches 85% regulation at 1.8 V of headroom. Put it in series above or below the LEDs for a compact indicator circuit." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "AD" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "onsemi" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "NSI45020AT1G" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C128367" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "NSI45020A_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "NSI45020A_1_1"
+			(pin passive line (at 0 7.62 270) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

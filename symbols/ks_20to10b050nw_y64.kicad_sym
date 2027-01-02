@@ -1,0 +1,25 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "KS-20TO10B050NW-Y64"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "KS-20TO10B050NW-Y64" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:SW_Gateron_KS-20T_Magnetic_Orange_PCB" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://gateron.com/u_file/2312/26/file/GATERONMagneticOrangeSwitch-KS-20TO10B050NW-Y64.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Gateron Magnetic Orange mechanical keyboard switch (KS-20T series): a Hall-effect switch with no electrical contacts, an orange case, cover and actuator over a magnet that a Hall sensor on the board, under the switch, reads (102 gauss at rest, 905 gauss at the bottom), 4.1 mm of travel from 38 gf, two 1.7 mm peg holes in the board, a cross stem 4.0 mm across and 100 million presses. For rapid-trigger keyboards and analog macro pads." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Gateron" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "KS-20TO10B050NW-Y64" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "KS-20TO10B050NW-Y64_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "KS-20TO10B050NW-Y64_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

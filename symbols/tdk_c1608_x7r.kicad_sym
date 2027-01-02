@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "TDK_C1608_X7R_100_nF"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C" (at 3.175 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TDK_C1608_X7R_100_nF" (at 3.175 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:C_0603_1608Metric" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/TDK%20PDFs/TDK%20MLCC%20US%20Catalog%20A10.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "TDK C-series 100 nF surface-mount multilayer ceramic capacitors in the 1.6 by 0.8 mm case. The two X7R variants have the same capacitance tolerance and nominal 0.8 mm height, with 25 V and 50 V ratings. Both suit local bypass and filtering where the available capacitance under DC bias is sufficient." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TDK_C1608_X7R_100_nF_0_1"
+			(polyline (pts (xy -1.905 0.635) (xy 1.905 0.635)) (stroke (width 0.4064) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.905 -0.635) (xy 1.905 -0.635)) (stroke (width 0.4064) (type default)) (fill (type none)))
+		)
+		(symbol "TDK_C1608_X7R_100_nF_1_1"
+			(pin passive line (at 0 3.81 270) (length 3.175) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 3.175) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

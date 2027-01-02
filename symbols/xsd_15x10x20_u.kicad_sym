@@ -1,0 +1,23 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "XSD_15_10_20_U-type_heat_sink"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "XSD_15_10_20_U-type_heat_sink" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:HeatSink_XSD_15x10x20_U-profile_M3" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2306281039_XSD-15-10-20-U-_C4650.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "XSD's 6063-T6 aluminium U-profile heat sink, 15 mm high, 10 mm across and 20 mm long with an M3 tapped hole in its flat web, the cheap sink a TO-220 or a regulator is screwed to; LCSC sells it natural and black." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "XSD_15_10_20_U-type_heat_sink_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "XSD_15_10_20_U-type_heat_sink_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

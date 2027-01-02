@@ -1,0 +1,169 @@
+(footprint "Speaker_Dragonstate_HDK-181308ZA-2C_26x18.7mm_Leads35mm_51021"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Speaker_Dragonstate_HDK-181308ZA-2C_26x18.7mm_Leads35mm_51021. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "HDK-181308ZA-2C boxed 18x13 mm speaker")
+	(property "Reference" "REF**"
+		(at 0 -10.3 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Speaker_Dragonstate_HDK-181308ZA-2C_26x18.7mm_Leads35mm_51021"
+		(at 0 10.3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -13 -3.6)
+			(xy -12.3 -6.9)
+			(xy -3.8 -9.35)
+			(xy 10.9 -9.35)
+			(xy 11.4 -9.05)
+			(xy 13 -6.9)
+			(xy 13 9.35)
+			(xy -12.3 9.35)
+			(xy -13 1.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 11.475254 -9.133128)
+		(end 13.11 -6.936439)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 13.11 -6.936439)
+		(end 13.11 9.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 13.11 9.46)
+		(end -12.400512 9.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.400512 9.46)
+		(end -13.11 1.604958)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -13.11 1.604958)
+		(end -13.11 -3.611538)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -13.11 -3.611538)
+		(end -12.393906 -6.987411)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -12.393906 -6.987411)
+		(end -3.815537 -9.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.815537 -9.46)
+		(end 10.930468 -9.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.930468 -9.46)
+		(end 11.475254 -9.133128)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 11.571032 -9.238928)
+			(xy 13.25 -6.982815)
+			(xy 13.25 9.6)
+			(xy -12.528437 9.6)
+			(xy -13.25 1.611267)
+			(xy -13.25 -3.626223)
+			(xy -12.513422 -7.098662)
+			(xy -3.835311 -9.6)
+			(xy 10.969246 -9.6)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Speaker_Dragonstate_HDK-181308ZA-2C_26x18.7mm_Leads35mm_51021.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

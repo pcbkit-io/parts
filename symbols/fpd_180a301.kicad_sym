@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "FPD-180A301_plastic_water_solenoid_valve_12_V__G1_2__Adafruit_997_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "FPD-180A301_plastic_water_solenoid_valve_12_V__G1_2__Adafruit_997_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Valve_Water_FPD-180A301_85x33.5x59.5mm_G1-2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/997/C1120-001_datasheet.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Pin order unconfirmed. Check the manufacturer's pin diagram before fabrication. A 12 V valve that lets water through a half-inch pipe while its coil is on and shuts it, by the water's own pressure, when it is off: for a garden bed, a drink dispenser's rinse, a toilet or a washing toy. It needs at least 0.02 MPa (0.2 bar) of pressure to work and passes water one way only, over 3 litres a minute at 0.3 MPa. By Adafruit's page 320 mA at 12 V, two blade terminals. 85 mm long, white plastic with G1/2 outside threads. Adafruit's page says it is not rated for food nor for anything but water." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FPD180A301" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "FPD-180A301_plastic_water_solenoid_valve_12_V__G1_2__Adafruit_997__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "FPD-180A301_plastic_water_solenoid_valve_12_V__G1_2__Adafruit_997__1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

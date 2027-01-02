@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "YDC-LCZJB1-076"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "YDC-LCZJB1-076" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:ShieldClip_SZydcn_YDC-LCZJB1-076" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02eef9ec13a427d46850a108bc59f197.pdf?productCode=C46866812" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "SZydcn low-profile solder-on shield can clip in tin-plated SUS301 spring steel. Two pairs of opposed fingers hold a 0.2 mm shield wall. The clip is 6.5 mm long, 0.8 mm high, and solders to five copper sections with one shared shield connection." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "SZydcn" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "YDC-LCZJB1-076" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C46866812" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "YDC-LCZJB1-076_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "YDC-LCZJB1-076_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "SHIELD" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

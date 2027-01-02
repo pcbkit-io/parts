@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "MF58_glass_axial_NTC"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "TH" (at 2.54 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "MF58_glass_axial_NTC" (at 2.54 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:Thermistor_Axial_MF58_P10.16mm_DieCeramicDarkGrey" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588891394559913985" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Glass-sealed Shiheng axial NTC thermistor with 10 kΩ or 100 kΩ at 25 °C and B25/50 of 3950 K, each to ±1%. The 100 kΩ one is the glass bead of 3D printer hot ends and heated beds. The small bead can sense temperatures from −55 to 250 °C. Its tinned axial wires can be formed for a through-hole board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "MF58_glass_axial_NTC_0_1"
+			(rectangle (start -0.889 2.667) (end 0.889 -2.667) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy -2.667 -1.778) (xy -1.778 -1.778) (xy 1.778 1.778)) (stroke (width 0) (type default)) (fill (type none)))
+			(text "-t°" (at -2.921 -0.508 0) (effects (font (size 1.27 1.27))))
+		)
+		(symbol "MF58_glass_axial_NTC_1_1"
+			(pin passive line (at 0 3.81 270) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

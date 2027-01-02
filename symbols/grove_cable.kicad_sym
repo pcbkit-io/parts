@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "110990031"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "110990031" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Cable_Grove_HY2.0-4P_L200mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.seeedstudio.com/Grove-Universal-4-Pin-20cm-Unbuckled-Cable-5-PCs-Pack-p-749.html" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Seeed's Grove cable: four wires, 200 mm, between two HY2.0 4-way housings at 2.0 mm pitch (9.5 by 3.6 mm, without the latch: 'unbuckled'), coloured yellow (pin 1: SCL, D or A signal, RX), white (pin 2: SDA, the second signal, TX), red VCC and black GND. The cable every Grove module ships with, joining it to a Grove base shield or another Grove board's socket." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Seeed" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "110990031" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "110990031_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "110990031_1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "SIG1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "SIG2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 12.7 270) (length 2.54) (name "VCC" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

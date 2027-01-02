@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "A19520"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "A19520" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Allegro_UB_SIP-2_4x1.5mm_P2.8mm_Vertical" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590303263309393920" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Speed and direction sensor for a ring magnet or, with a magnet behind it, a steel gear, in a two-lead SIP. It has no output pin: each pole pair gives one pulse of the supply current, from about 7 to 14 mA, and the width of the pulse tells the direction. Three Hall elements measure differences, so a stray field does not count. 4 to 24 V, with its 10 nF capacitor inside." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "19520" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Allegro MicroSystems" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "A19520LUBBTN-FSNHPYUE-A" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C3349721" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "A19520_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "A19520_1_1"
+			(pin power_in line (at 0 10.16 270) (length 2.54) (name "VCC" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

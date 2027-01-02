@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "C0820L-066678055-1601"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "C0820L-066678055-1601" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:VibrationMotor_LNLON_C0820L-066678055-1601_D8mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590165285987508224" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "LNLON flat coin vibration motor, 8 mm across and 2.15 mm high (2.2 mm with its tape), brushed 3 V DC with an eccentric mass inside its metal case: at least 10000 rpm, at most 85 mA running. It is stuck down by its adhesive tape and wired by two 16 mm AWG32 leads, red plus and black or blue minus." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "LNLON" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "C0820L-066678055-1601" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C2685989" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "C0820L-066678055-1601_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "C0820L-066678055-1601_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

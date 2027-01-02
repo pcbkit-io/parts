@@ -1,0 +1,22 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Waveshare_ESP32-C6-Touch-LCD-1.54"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Waveshare_ESP32-C6-Touch-LCD-1.54" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Waveshare_ESP32-C6-Touch-LCD-1.54_46.0x46.0mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A finished small desk device in a white case, 46 by 46 by 22.5 mm: a 1.54 inch, 240 by 240 IPS colour screen with capacitive touch, an ESP32-C6 (one RISC-V core at 160 MHz, Wi-Fi 6, Bluetooth 5 LE, Zigbee and Thread) with 16 MB of flash and no PSRAM, two microphones with an echo channel, a codec, an amplifier and a speaker, a motion sensor, a microSD slot, a power key, two keys for the program, USB-C and a charger for the lithium cell inside. A weather cube, a remote control for a Matter home, a desk clock or a small voice assistant, with firmware alone; other electronics talk to it by USB or by radio." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Waveshare_ESP32-C6-Touch-LCD-1.54_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Waveshare_ESP32-C6-Touch-LCD-1.54_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

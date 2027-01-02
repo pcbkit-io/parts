@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "BWNBFNX35-15B1L45"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BWNBFNX35-15B1L45" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_BAT_BWNBFNX35-15B1L45_35x15mm_Cable45mm_IPEX1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756481701508206592" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A small flexible stick-on antenna for NB-IoT and GSM, an amber plate of 35 by 15 mm with a notch out of one corner, 45 mm of thin coaxial cable and an IPEX-1 (U.FL, MHF1) plug: 700 to 2200 MHz, 50 Ω, VSWR under 4.3, 2 dBi at best and 9 to 39 % efficient. For a small NB-IoT or Cat-M device that can live with a weak antenna." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "YD-M11-N-NB" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "BAT WIRELESS" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "BWNBFNX35-15B1L45" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C20421914" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BWNBFNX35-15B1L45_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "BWNBFNX35-15B1L45_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "ANT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

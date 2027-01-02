@@ -1,0 +1,152 @@
+(footprint "L_Vishay_IHLP3232DZ-11_BodyGrey"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "L_Vishay_IHLP3232DZ-11_BodyGrey. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "IHLP3232DZ IHLP-3232DZ 8.6x8.2x4 molded inductor")
+	(property "Reference" "REF**"
+		(at 0 -5.04 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Vishay_IHLP3232DZ-11_BodyGrey"
+		(at 0 5.04 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -4.32 -4.09)
+			(xy 4.32 -4.09)
+			(xy 4.32 4.09)
+			(xy -4.32 4.09)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -4.43 -4.2)
+		(end 4.43 -4.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.43 -4.2)
+		(end 4.43 -2.927)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.43 2.927)
+		(end 4.43 4.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.43 4.2)
+		(end 4.43 4.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.43 -4.2)
+		(end -4.43 -2.927)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.43 2.927)
+		(end -4.43 4.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -5.08 -2.92)
+			(xy -4.57 -2.92)
+			(xy -4.57 -4.34)
+			(xy 4.57 -4.34)
+			(xy 4.57 -2.92)
+			(xy 5.08 -2.92)
+			(xy 5.08 2.92)
+			(xy 4.57 2.92)
+			(xy 4.57 4.34)
+			(xy -4.57 4.34)
+			(xy -4.57 2.92)
+			(xy -5.08 2.92)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd roundrect
+		(at -3.6195 0)
+		(size 2.413 5.334)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.103605)
+	)
+	(pad "2" smd roundrect
+		(at 3.6195 0)
+		(size 2.413 5.334)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.103605)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/L_Vishay_IHLP3232DZ-11_BodyGrey.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

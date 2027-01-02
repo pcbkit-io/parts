@@ -1,0 +1,22 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Coral_USB_Accelerator"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Coral_USB_Accelerator" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Coral_USB_Accelerator" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://web.archive.org/web/2023if_/https://coral.ai/static/files/Coral-USB-Accelerator-datasheet.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Google's Edge TPU on a USB stick: an AI coprocessor that runs TensorFlow Lite models at 4 TOPS (int8, 2 TOPS a watt) for a Raspberry Pi, a Linux, Mac or Windows computer over USB 3.0 (5 Gbps) on its Type-C socket. A 65 by 30 by 8 mm finned aluminium top in a frosted frame with four 3 mm holes, it takes 5 V from the host (500 mA at least, 900 mA at its peak) and heats up at its maximum clock, so it is mounted where air reaches its top." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Coral_USB_Accelerator_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Coral_USB_Accelerator_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

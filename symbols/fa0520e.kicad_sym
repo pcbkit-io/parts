@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "FA0520E_miniature_3-way_air_valve_6_V__Adafruit_4663_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "FA0520E_miniature_3-way_air_valve_6_V__Adafruit_4663_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Valve_Air_3way_FA0520E_36x12.5x14.5mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4663/diagram.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Pin order unconfirmed. Check the manufacturer's pin diagram before fabrication. A thumb-sized solenoid valve for air, two positions and three ports: at rest port 3 is joined to port 1 and port 2 is shut; with the coil on port 3 is joined to port 2 and port 1 is shut. Put the balloon on 3, the pump on 2 and leave 1 open, and it fills with the power on and empties with it off. Sold as 6 V and works from 5 V by Adafruit's page; 36 mm long, two leads with a JST XH plug. For a soft robot, a pneumatic toy, an inflatable." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FA0520E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "FA0520E_miniature_3-way_air_valve_6_V__Adafruit_4663__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "FA0520E_miniature_3-way_air_valve_6_V__Adafruit_4663__1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

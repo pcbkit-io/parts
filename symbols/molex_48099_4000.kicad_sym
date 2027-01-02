@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Molex_48099-4000"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Molex_48099-4000" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Molex_48099-4000_MiniPCIe_Latch" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/569/480994000_Dwg.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Surface-mount latch for the opposite end of a full-size Mini PCI Express module from the edge connector. Two stainless-steel beams capture the module in a 28.45 mm black PA46 housing. Four solder pads and two locating holes retain the assembly on the board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unspecified Manufacturer" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "480994000" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C492353" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Molex_48099-4000_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Molex_48099-4000_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

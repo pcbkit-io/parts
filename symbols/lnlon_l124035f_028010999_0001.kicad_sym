@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "L124035F-028010999-0001"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "L124035F-028010999-0001" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:VibrationMotor_LNLON_L124035F_12x4x3.55mm_LRA" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589840002588323840" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "LNLON bar linear resonant actuator (LRA), 12 by 4 by 3.55 mm: a mass on a spring in a narrow steel case, driven by 1.8 V rms AC at its resonance (240 Hz ± 15 Hz). A crisp click or buzz of at least 1.0 G rms on 30 g, up in 40 ms and down in 60 ms at most, for a phone's edge, a stylus or a thin handle. It is stuck by its adhesive tape and soldered at two tinned pads on its 6.9 mm flexible circuit. It needs an LRA driver; DC does not move it." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "LNLON" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "L124035F-028010999-0001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C2685997" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "L124035F-028010999-0001_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "L124035F-028010999-0001_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

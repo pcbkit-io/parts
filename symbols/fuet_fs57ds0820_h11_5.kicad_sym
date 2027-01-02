@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "FS57DS0820-H11.5"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "FS57DS0820-H11.5" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_FUET_FS57DS0820-H11.5_D57mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590165612438847488" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Fusheng (FUET) FS57DS0820-H11.5, a 57 mm round dynamic speaker 11.7 mm deep with a clear cone and two solder lugs on a terminal board at its rim: 4 ohms, 2 W rated and 2.5 W at most, resonance 380 Hz, 93 dB at 0.1 W and 0.1 m, response from resonance to 20 kHz. A steel basket with four windows and a 17 mm magnet cup on its back. A speaker for a radio, a music box, a voice or a game, wired by hand from a class-D amplifier and pressed behind a grille." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "FUET" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FS57DS0820-H11.5" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C782095" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "FS57DS0820-H11.5_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "FS57DS0820-H11.5_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

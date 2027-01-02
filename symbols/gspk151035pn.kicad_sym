@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "GSPK151035PN-8R0.5W-L35-1.25T"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GSPK151035PN-8R0.5W-L35-1.25T" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Speaker_INGHAi_GSPK151035PN_15x10mm_L35mm_Plug1.25" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8602845944363180032" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "INGHAi 15 by 10 mm racetrack micro speaker, 3.5 mm thick with its adhesive foam ring: 8 ohms, 0.5 W rated and 0.8 W at most, 90 dB at 0.5 W and 0.1 m, resonance 650 Hz, range 200 to 5000 Hz. Two AWG 32 wires 35 mm long end in a 1.25 mm two-way plug. A speaker for wearables, handhelds and toys, stuck behind a hole in the case by its foam ring and driven by a class-D amplifier such as the MAX98357A; a part of the device placed beside the board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "INGHAi" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "GSPK151035PN-8R0.5W-L35-1.25T" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C530539" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "GSPK151035PN-8R0.5W-L35-1.25T_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "GSPK151035PN-8R0.5W-L35-1.25T_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

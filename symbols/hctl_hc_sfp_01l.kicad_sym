@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "HCTL_HC-SFP-01L_cage"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "HCTL_HC-SFP-01L_cage" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:HCTL_HC-SFP-01L_cage" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8762798346295480320" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Single-port SFP module cage in a bright stamped copper-alloy shell for through-hole solder attachment. The front opening carries formed bezel fingers and a release-latch aperture, with a perforated upper cover and an open rear underside for a separate SFP host connector." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "HCTL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "HC-SFP-01L" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C2897292" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "HCTL_HC-SFP-01L_cage_0_1"
+			(rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "HCTL_HC-SFP-01L_cage_1_1"
+			(pin passive line (at 0 -10.16 90) (length 2.54) (name "SHIELD" (effects (font (size 1.27 1.27)))) (number "SH" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

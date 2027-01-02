@@ -1,0 +1,390 @@
+(footprint "L_Axial_Fenghua_L10.5mm_D4.0mm_P15.24mm_BodyJade"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "L_Axial_Fenghua_L10.5mm_D4.0mm_P15.24mm_BodyJade. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "")
+	(property "Reference" "REF**"
+		(at 0 -2.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Axial_Fenghua_L10.5mm_D4.0mm_P15.24mm_BodyJade"
+		(at 0 2.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -5.25 -0.4)
+			(xy -5.178444 -0.81411)
+			(xy -4.968653 -1.2)
+			(xy -4.634924 -1.531371)
+			(xy -4.2 -1.785641)
+			(xy -3.69352 -1.945481)
+			(xy -3.15 -2)
+			(xy 3.15 -2)
+			(xy 3.69352 -1.945481)
+			(xy 4.2 -1.785641)
+			(xy 4.634924 -1.531371)
+			(xy 4.968653 -1.2)
+			(xy 5.178444 -0.81411)
+			(xy 5.25 -0.4)
+			(xy 5.25 0.4)
+			(xy 5.178444 0.81411)
+			(xy 4.968653 1.2)
+			(xy 4.634924 1.531371)
+			(xy 4.2 1.785641)
+			(xy 3.69352 1.945481)
+			(xy 3.15 2)
+			(xy -3.15 2)
+			(xy -3.69352 1.945481)
+			(xy -4.2 1.785641)
+			(xy -4.634924 1.531371)
+			(xy -4.968653 1.2)
+			(xy -5.178444 0.81411)
+			(xy -5.25 0.4)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 5.283749 -0.850714)
+		(end 5.36 -0.409434)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.36 -0.409434)
+		(end 5.36 0.409434)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.36 0.409434)
+		(end 5.283749 0.850714)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.283749 0.850714)
+		(end 5.057596 1.2667)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.057596 1.2667)
+		(end 4.70251 1.619278)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.70251 1.619278)
+		(end 4.244869 1.886829)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.244869 1.886829)
+		(end 3.715797 2.053798)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.715797 2.053798)
+		(end 3.155503 2.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.155503 2.11)
+		(end -3.155503 2.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.155503 2.11)
+		(end -3.715797 2.053798)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.715797 2.053798)
+		(end -4.244869 1.886829)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.244869 1.886829)
+		(end -4.70251 1.619278)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.70251 1.619278)
+		(end -5.057596 1.2667)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.057596 1.2667)
+		(end -5.283749 0.850714)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.283749 0.850714)
+		(end -5.36 0.409434)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.36 0.409434)
+		(end -5.36 -0.409434)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.36 -0.409434)
+		(end -5.283749 -0.850714)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.283749 -0.850714)
+		(end -5.057596 -1.2667)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.057596 -1.2667)
+		(end -4.70251 -1.619278)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.70251 -1.619278)
+		(end -4.244869 -1.886829)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.244869 -1.886829)
+		(end -3.715797 -2.053798)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.715797 -2.053798)
+		(end -3.155503 -2.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.155503 -2.11)
+		(end 3.155503 -2.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.155503 -2.11)
+		(end 3.715797 -2.053798)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.715797 -2.053798)
+		(end 4.244869 -1.886829)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.244869 -1.886829)
+		(end 4.70251 -1.619278)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.70251 -1.619278)
+		(end 5.057596 -1.2667)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.057596 -1.2667)
+		(end 5.283749 -0.850714)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 3.744149 -2.191657)
+			(xy 4.301975 -2.015613)
+			(xy 4.788528 -1.731159)
+			(xy 5.170796 -1.351592)
+			(xy 5.226027 -1.25)
+			(xy 8.87 -1.25)
+			(xy 8.87 1.25)
+			(xy 5.226027 1.25)
+			(xy 5.170796 1.351592)
+			(xy 4.788528 1.731159)
+			(xy 4.301975 2.015613)
+			(xy 3.744149 2.191657)
+			(xy 3.162507 2.25)
+			(xy -3.162507 2.25)
+			(xy -3.744149 2.191657)
+			(xy -4.301975 2.015613)
+			(xy -4.788528 1.731159)
+			(xy -5.170796 1.351592)
+			(xy -5.226027 1.25)
+			(xy -8.87 1.25)
+			(xy -8.87 -1.25)
+			(xy -5.226027 -1.25)
+			(xy -5.170796 -1.351592)
+			(xy -4.788528 -1.731159)
+			(xy -4.301975 -2.015613)
+			(xy -3.744149 -2.191657)
+			(xy -3.162507 -2.25)
+			(xy 3.162507 -2.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole circle
+		(at -7.62 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at 7.62 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/L_Axial_Fenghua_L10.5mm_D4.0mm_P15.24mm_BodyJade.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

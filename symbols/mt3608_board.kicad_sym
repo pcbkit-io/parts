@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "MT3608_adjustable_boost_converter_board__37.2_x_17.3_mm_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "MT3608_adjustable_boost_converter_board__37.2_x_17.3_mm_" (at 0 -12.7 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:MT3608_Module_37.2x17.3mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://components101.com/modules/mt3608-2a-dc-dc-step-up-power-module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "The common 37.2 by 17.3 mm step-up board of Aerosemi's MT3608 (1.2 MHz, 2 A switch): 2 to 24 V in, up to 28 V out set by its multi-turn trimmer, a 22 uH inductor and an SS34 Schottky on board, input pads at one end and output pads at the other, 7.87 mm apart. Raises a lithium cell's 3.7 V to 5, 9 or 12 V." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Unbranded" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "MT3608 module" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "MT3608_adjustable_boost_converter_board__37.2_x_17.3_mm__0_1"
+			(rectangle (start -7.62 7.62) (end 7.62 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "MT3608_adjustable_boost_converter_board__37.2_x_17.3_mm__1_1"
+			(pin power_in line (at -10.16 5.08 0) (length 2.54) (name "VIN+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 10.16 5.08 180) (length 2.54) (name "VOUT+" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -2.54 -10.16 90) (length 2.54) (name "VIN-" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 0 -10.16 90) (length 2.54) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

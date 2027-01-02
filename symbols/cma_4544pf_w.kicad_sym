@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "CMA-4544PF-W"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "CMA-4544PF-W" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Microphone_D9.7mm_H4.5mm_P2.54mm_CUI_CMA-4544PF-W" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.cuidevices.com/product/resource/cma-4544pf-w.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Omnidirectional electret condenser microphone capsule, 9.7 mm across and 4.5 mm high, with a built-in FET impedance converter and two solder pins on its back. It needs a bias resistor of 2.2 kΩ from a 3 to 10 V supply to the signal pin and a coupling capacitor to the next stage; sensitivity is -44 dB (1 V per pascal at 1 kHz), 20 Hz to 20 kHz, 60 dBA signal to noise. The pin type is for hand soldering, the capsule of Adafruit's MAX9814 and MAX4466 microphone boards." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "CUI Devices" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CMA-4544PF-W" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C3273770" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "CMA-4544PF-W_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "CMA-4544PF-W_1_1"
+			(pin passive line (at 7.62 2.54 180) (length 2.54) (name "OUT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

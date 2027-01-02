@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "GP2Y1014AU0F"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "GP2Y1014AU0F" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Sensor_Sharp_GP2Y1014AU0F_46x30x17.6mm_Cable6P" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590164225680445440" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Sharp's optical dust sensor: an infrared LED pulsed by the host lights the air in a 9 mm hole through the body and a photodiode reads the light the dust scatters, as an analog voltage of 0.5 V per 100 µg/m³ (0.6 V with no dust). 5 V, 11 mA, the LED pulsed 0.32 ms every 10 ms through 150 Ω and 220 µF, the output sampled 0.28 ms into the pulse. A black 46 by 30 by 17.6 mm block on a six-way 1.5 mm cable, the successor of the GP2Y1010AU0F, for air purifiers and dust monitors; a part of the device placed beside the board." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "GP2Y10" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Sharp" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "GP2Y1014AU0F" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C390729" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "GP2Y1014AU0F_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "GP2Y1014AU0F_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

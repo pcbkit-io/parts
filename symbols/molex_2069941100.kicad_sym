@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "2069941100"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "2069941100" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_Molex_2069941100_15.4x6.4mm_Cable100mm_MHF4L" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/206/206994/2069941100_sd.pdf?inline" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Molex's small adhesive flex antenna for 2.4 and 5 GHz Wi-Fi and Bluetooth, 15.4 by 6.4 mm and 0.15 mm thick, with 100 mm of 1.13 mm cable ending in an I-PEX MHF4L plug, which mates with 20449-001E. The drawing gives its size and its plug, and no radio figures." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "MOLEX\n2.4/5GHz flexible antenna\n206994" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Molex" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "2069941100" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C3284141" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "2069941100_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "2069941100_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "RF" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

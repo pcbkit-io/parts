@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ferrite_bead_1206"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "FB" (at 3.175 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "ferrite_bead_1206" (at 3.175 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:L_1206_3216Metric" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757011030961086464" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "1206 high-current multilayer ferrite beads that turn high-frequency noise into heat: 120 Ω at 6 A, 600 Ω at 2 to 3 A or 1 kΩ at 2 A, for filtering a supply line that carries amperes." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ferrite_bead_1206_0_1"
+			(polyline (pts (xy -2.1408 -0.3561) (xy 1.3788 1.6759) (xy 2.1408 0.3561) (xy -1.3788 -1.6759) (xy -2.1408 -0.3561)) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy 0 0.8799) (xy 0 -0.8799)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "ferrite_bead_1206_1_1"
+			(pin passive line (at 0 3.81 270) (length 2.9301) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 2.9301) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

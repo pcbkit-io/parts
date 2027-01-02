@@ -1,0 +1,159 @@
+(footprint "Sensirion_SGP4x_DFN-6-1EP_2.44x2.44mm_P0.8mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Sensirion_SGP4x_DFN-6-1EP_2.44x2.44mm_P0.8mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "SGP40 DFN SGP41 DFN SGP4x DFN")
+	(property "Reference" "REF**"
+		(at 0 -2.17 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Sensirion_SGP4x_DFN-6-1EP_2.44x2.44mm_P0.8mm"
+		(at 0 2.17 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -1.22 -0.61)
+			(xy -0.61 -1.22)
+			(xy 1.22 -1.22)
+			(xy 1.22 1.22)
+			(xy -1.22 1.22)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.406667 0.406667)
+				(thickness 0.061)
+			)
+		)
+	)
+	(fp_line
+		(start -1.33 -1.33)
+		(end 1.33 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.33 1.33)
+		(end 1.33 1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.0125 -1.28)
+			(xy -1.2525 -1.61)
+			(xy -0.7725 -1.61)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.68 -1.25)
+			(xy -1.47 -1.25)
+			(xy -1.47 -1.47)
+			(xy 1.47 -1.47)
+			(xy 1.47 -1.25)
+			(xy 1.68 -1.25)
+			(xy 1.68 1.25)
+			(xy 1.47 1.25)
+			(xy 1.47 1.47)
+			(xy -1.47 1.47)
+			(xy -1.47 1.25)
+			(xy -1.68 1.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -1.15 -0.8)
+		(size 0.55 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -1.15 0)
+		(size 0.55 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -1.15 0.8)
+		(size 0.55 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 1.15 0.8)
+		(size 0.55 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 1.15 0)
+		(size 0.55 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 1.15 -0.8)
+		(size 0.55 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at 0 0)
+		(size 1.25 1.7)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "" smd roundrect
+		(at 0 0)
+		(size 1.01 1.37)
+		(layers "F.Paste")
+		(roundrect_rratio 0.247525)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Sensirion_SGP4x_DFN-6-1EP_2.44x2.44mm_P0.8mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "1217861-1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "1217861-1" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:TE Connectivity 1217861-1 PCB terminal" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589784569504432128" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Straight FASTON 250 quick-disconnect tab for wire-to-board power and appliance wiring. The tin-plated brass blade is 6.35 mm wide and 0.80 mm nominal thick. Its retention feature is a pressed dimple. Two 5.08 mm-spaced through-hole tails anchor the blade and carry the same node." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "TE Connectivity" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "1217861-1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C428480" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "1217861-1_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "1217861-1_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "TAB" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

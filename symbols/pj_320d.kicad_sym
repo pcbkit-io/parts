@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "PJ-320D"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "PJ-320D" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Jack_3.5mm_ShouHan_PJ-320D_Horizontal" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756487168988585984" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "3.5 mm four-pole (TRRS) audio jack, SMD, 5.0 mm high, side-entry: the headphone and microphone socket of a small board, 30 V 0.5 A; no detect switches. Shouhan's drawing HJ-320D gives a 12.1 mm body behind a 5.0 mm barrel, four surface-mount pads and two locating pegs, and rates it for 5000 insertions." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "PJ-320D_0_1"
+			(rectangle (start -10.16 5.08) (end 10.16 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "PJ-320D_1_1"
+			(pin passive line (at -12.7 2.54 0) (length 2.54) (name "TIP" (effects (font (size 1.27 1.27)))) (number "B" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -12.7 0 0) (length 2.54) (name "RING1" (effects (font (size 1.27 1.27)))) (number "C" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 12.7 2.54 180) (length 2.54) (name "RING2" (effects (font (size 1.27 1.27)))) (number "D" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 12.7 0 180) (length 2.54) (name "SLEEVE" (effects (font (size 1.27 1.27)))) (number "A" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

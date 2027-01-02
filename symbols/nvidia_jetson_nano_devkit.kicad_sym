@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "NVIDIA_Jetson_Nano_Developer_Kit__B01_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "NVIDIA_Jetson_Nano_Developer_Kit__B01_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:NVIDIA_Jetson_Nano_Developer_Kit_B01" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://developer.nvidia.com/embedded/dlc/jetson-nano-developer-kit-3D-CAD-Step-Model" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "NVIDIA's first AI developer computer: a Jetson Nano module with its finned heatsink on the P3449 B01 carrier, 100 by 79 mm and 28.3 mm tall. The carrier gives four USB 3.0 Type-A, HDMI under DisplayPort, Gigabit Ethernet, two 15-way 1 mm MIPI CSI-2 camera connectors (Raspberry Pi cameras), a Raspberry Pi style 40-pin header, a micro-USB and a barrel jack for power; four 2.75 mm holes on an 86 by 58 mm pattern hold it." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "NVIDIA" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "Jetson Nano Developer Kit B01" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "NVIDIA_Jetson_Nano_Developer_Kit__B01__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "NVIDIA_Jetson_Nano_Developer_Kit__B01__1_1"
+		)
+		(embedded_fonts no)
+	)
+)

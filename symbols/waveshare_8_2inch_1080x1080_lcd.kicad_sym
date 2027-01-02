@@ -1,0 +1,25 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Waveshare_8.2inch_1080x1080_LCD"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Waveshare_8.2inch_1080x1080_LCD" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Waveshare_8.2inch_1080x1080_LCD" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://docs.waveshare.com/8.2inch_1080x1080_LCD" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Waveshare's round 8.2 inch IPS monitor of 1080 by 1080 pixels with ten-point touch under one 241.16 mm glass, fed by HDMI, with touch over a USB-C socket and power by a second one. A 208 mm round picture, 450 cd/m², with sound by a 3.5 mm jack and a speaker header. The large round face of a clock, an instrument or a robot run by a Raspberry Pi or a PC, which bolts to the four M2.5 standoffs behind it." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Waveshare" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "8.2inch 1080x1080 LCD" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Waveshare_8.2inch_1080x1080_LCD_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Waveshare_8.2inch_1080x1080_LCD_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Lock-style_solenoid_12_V__42___54___28_mm__Adafruit_1512_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Lock-style_solenoid_12_V__42___54___28_mm__Adafruit_1512_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Solenoid_Lock_Adafruit1512_42x53.5x28mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1512/lock_style_solenoid.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Pin order unconfirmed. Check the manufacturer's pin diagram before fabrication. An electric latch for a drawer, a cabinet or a small door: a spring holds its 10 × 10 mm slanted steel bolt 12.5 mm out with no power, and 12 V pulls it in while it is on. By Adafruit's page it takes 650 mA at 12 V (500 mA at 9 V, weaker and slower), is made for 1 to 10 seconds at a time and weighs 148 g. A steel box on a flange with four slots and four M3 holes in its base; two leads with a two-pin plug. The bolt can be turned by quarter turns to suit the door." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "Adafruit 1512" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Lock-style_solenoid_12_V__42___54___28_mm__Adafruit_1512__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Lock-style_solenoid_12_V__42___54___28_mm__Adafruit_1512__1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,126 @@
+(footprint "Nexperia_SOT8015_DFN1110D-3_1.1x1mm_P0.65mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Nexperia_SOT8015_DFN1110D-3_1.1x1mm_P0.65mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "SOT8015 DFN1110D-3 MO-340BA")
+	(property "Reference" "REF**"
+		(at 0 -1.7 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Nexperia_SOT8015_DFN1110D-3_1.1x1mm_P0.65mm"
+		(at 0 1.7 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -0.55 -0.5)
+			(xy 0.3 -0.5)
+			(xy 0.55 -0.25)
+			(xy 0.55 0.5)
+			(xy -0.55 0.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.0375)
+			)
+		)
+	)
+	(fp_poly
+		(pts
+			(xy 1 -0.56)
+			(xy 0.76 -0.89)
+			(xy 1.24 -0.89)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -0.8 -0.75)
+			(xy -0.75 -0.75)
+			(xy -0.75 -1)
+			(xy 0.75 -1)
+			(xy 0.75 -0.75)
+			(xy 0.8 -0.75)
+			(xy 0.8 0.75)
+			(xy 0.75 0.75)
+			(xy 0.75 1)
+			(xy -0.75 1)
+			(xy -0.75 0.75)
+			(xy -0.8 0.75)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at 0.325 -0.5)
+		(size 0.35 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -0.325 -0.5)
+		(size 0.35 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd custom
+		(at 0 0.36)
+		(size 0.31 0.31)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy -0.45 -0.39) (xy 0.45 -0.39) (xy 0.45 0.05) (xy 0.15 0.05) (xy 0.15 0.39) (xy -0.15 0.39) (xy -0.15 0.05) (xy -0.45 0.05))
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Nexperia_SOT8015_DFN1110D-3_1.1x1mm_P0.65mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

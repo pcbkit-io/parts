@@ -1,0 +1,194 @@
+(footprint "Espressif_ESP32-S3-USB-OTG"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Espressif_ESP32-S3-USB-OTG. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "ESP32-S3-USB-OTG")
+	(property "Reference" "REF**"
+		(at 0 -17.5 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Espressif_ESP32-S3-USB-OTG"
+		(at 0 19.9 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -47.8 -16.55)
+			(xy 42.8 -16.55)
+			(xy 42.8 18.95)
+			(xy -47.8 18.95)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -2.5 1.2 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -47.91 -16.66)
+		(end 42.91 -16.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 42.91 -16.66)
+		(end 42.91 19.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -47.91 19.06)
+		(end 42.91 19.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -47.91 -16.66)
+		(end -47.91 19.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -48.05 -16.8)
+			(xy 43.05 -16.8)
+			(xy 43.05 19.2)
+			(xy -48.05 19.2)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "J5.1" smd rect
+		(at 2.89 -6.994)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.2" smd circle
+		(at 2.89 -9.534)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.3" smd circle
+		(at 0.35 -6.994)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.4" smd circle
+		(at 0.35 -9.534)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.5" smd circle
+		(at -2.19 -6.994)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.6" smd circle
+		(at -2.19 -9.534)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.7" smd circle
+		(at -4.73 -6.994)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.8" smd circle
+		(at -4.73 -9.534)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.9" smd circle
+		(at -7.27 -6.994)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.10" smd circle
+		(at -7.27 -9.534)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.11" smd circle
+		(at -9.81 -6.994)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.12" smd circle
+		(at -9.81 -9.534)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.13" smd circle
+		(at -12.35 -6.994)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "J5.14" smd circle
+		(at -12.35 -9.534)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "battery.1" smd circle
+		(at -30.145 10.833)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "battery.2" smd circle
+		(at -30.145 8.293)
+		(size 1.78 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Espressif_ESP32-S3-USB-OTG.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

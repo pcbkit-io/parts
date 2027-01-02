@@ -1,0 +1,246 @@
+(footprint "CableGland_Lapp_SKINTOP_ST-M32x1.5_SW36_L47mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "CableGland_Lapp_SKINTOP_ST-M32x1.5_SW36_L47mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Lapp SKINTOP ST-M 32 x 1,5 53111240")
+	(property "Reference" "REF**"
+		(at 0 -18.95 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CableGland_Lapp_SKINTOP_ST-M32x1.5_SW36_L47mm"
+		(at 0 18.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -20.1168 -1.1567)
+			(xy -11.6375 -15.8433)
+			(xy -11.0601 -16.8433)
+			(xy -9.0566 -18)
+			(xy 9.0566 -18)
+			(xy 11.0601 -16.8433)
+			(xy 11.6375 -15.8433)
+			(xy 20.1168 -1.1567)
+			(xy 20.1168 1.1567)
+			(xy 11.6375 15.8433)
+			(xy 11.0601 16.8433)
+			(xy 9.0566 18)
+			(xy -9.0566 18)
+			(xy -11.0601 16.8433)
+			(xy -11.6375 15.8433)
+			(xy -20.1168 1.1567)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 11.140623 -16.923827)
+		(end 11.732762 -15.898302)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 11.732762 -15.898302)
+		(end 20.2268 -1.186174)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 20.2268 -1.186174)
+		(end 20.2268 1.186174)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 20.2268 1.186174)
+		(end 11.732762 15.898302)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 11.732762 15.898302)
+		(end 11.140623 16.923827)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 11.140623 16.923827)
+		(end 9.086074 18.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.086074 18.11)
+		(end -9.086074 18.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.086074 18.11)
+		(end -11.140623 16.923827)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -11.140623 16.923827)
+		(end -11.732762 15.898302)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -11.732762 15.898302)
+		(end -20.2268 1.186174)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -20.2268 1.186174)
+		(end -20.2268 -1.186174)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -20.2268 -1.186174)
+		(end -11.732762 -15.898302)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -11.732762 -15.898302)
+		(end -11.140623 -16.923827)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -11.140623 -16.923827)
+		(end -9.086074 -18.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.086074 -18.11)
+		(end 9.086074 -18.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.086074 -18.11)
+		(end 11.140623 -16.923827)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 11.243108 -17.026316)
+			(xy 11.854004 -15.968304)
+			(xy 20.3668 -1.223687)
+			(xy 20.3668 1.223687)
+			(xy 11.854004 15.968304)
+			(xy 11.243108 17.026316)
+			(xy 9.123586 18.25)
+			(xy -9.123586 18.25)
+			(xy -11.243108 17.026316)
+			(xy -11.854004 15.968304)
+			(xy -20.3668 1.223687)
+			(xy -20.3668 -1.223687)
+			(xy -11.854004 -15.968304)
+			(xy -11.243108 -17.026316)
+			(xy -9.123586 -18.25)
+			(xy 9.123586 -18.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/CableGland_Lapp_SKINTOP_ST-M32x1.5_SW36_L47mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

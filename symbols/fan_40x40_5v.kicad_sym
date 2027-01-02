@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Sunon_MF40100V1-1000U-A99_40_mm_5_V_fan"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Sunon_MF40100V1-1000U-A99_40_mm_5_V_fan" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Fan_40x40x10mm_Sunon_MF40100V1-1000U-A99" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.sunonusa.com/" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Sunon's 40 by 40 by 10 mm 5 V MagLev axial fan (Vapo bearing): 7000 RPM at 5 V, 8.0 CFM, 27.3 dB(A), 136 mA (0.68 W) running from 3.5..6 V, with locked-rotor automatic restart and polarity protection, on two 300 mm leads. Cools a single-board computer, a regulator or a small case on 5 V." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "SUNON" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "MF40100V1-1000U-A99" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Sunon_MF40100V1-1000U-A99_40_mm_5_V_fan_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Sunon_MF40100V1-1000U-A99_40_mm_5_V_fan_1_1"
+			(pin power_in line (at 0 7.62 270) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -7.62 90) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

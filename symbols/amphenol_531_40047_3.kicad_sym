@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "531-40047-3"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "531-40047-3" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:F_Amphenol_531-40047-3_RightAngle_Bulkhead" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8603116736027901952" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Amphenol RF's right-angle F jack for the board and a panel: the screw-on connector of television aerials, cable and satellite, its 3/8-32 thread reaching 19.7 mm out of a tin-plated zinc block, with a nut and lock washer in the bag. DC to 3 GHz, the return loss given in three bands." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "AMPHENOL\nRF" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Amphenol RF" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "531-40047-3" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C3174829" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "531-40047-3_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "531-40047-3_1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "SIG" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

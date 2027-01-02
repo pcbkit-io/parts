@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Adafruit_SCD-40_-_True_CO2__Temperature_and_Humidity_Sensor_5187"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Adafruit_SCD-40_-_True_CO2__Temperature_and_Humidity_Sensor_5187" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:adafruit_scd4x_breakout" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-scd-40-and-scd-41.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Adafruit's 25.4 by 22.9 mm breakout of Sensirion's SCD-40 and SCD-41, photoacoustic CO2 sensors that measure the gas itself (SCD-40: 400 to 2000 ppm at ±(50 ppm + 5 % of reading); SCD-41: 400 to 5000 ppm at ±(40 ppm + 5 %)), with temperature and humidity, on I2C (0x62): a 3.3 V regulator and level shifting that solder jumpers on the back can bypass, two STEMMA QT / Qwiic sockets and five 2.54 mm holes (VIN, 3Vo, GND, SCL, SDA). The room CO2 monitor of ventilation, classroom and greenhouse builds." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Adafruit_SCD-40_-_True_CO2__Temperature_and_Humidity_Sensor_5187_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Adafruit_SCD-40_-_True_CO2__Temperature_and_Humidity_Sensor_5187_1_1"
+			(pin input line (at -7.62 2.54 0) (length 2.54) (name "SCL" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at -7.62 0 0) (length 2.54) (name "SDA" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -2.54 12.7 270) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 0 12.7 270) (length 2.54) (name "3Vo" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

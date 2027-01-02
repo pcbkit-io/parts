@@ -1,0 +1,163 @@
+(footprint "Allegro_LH_SOT-23W"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Allegro_LH_SOT-23W. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "SOT-23W SOT23W LH package")
+	(property "Reference" "REF**"
+		(at 0 -2.44 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Allegro_LH_SOT-23W"
+		(at 0 2.44 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -0.955 -1.01)
+			(xy -0.4775 -1.4875)
+			(xy 0.955 -1.4875)
+			(xy 0.955 1.4875)
+			(xy -0.955 1.4875)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.495833 0.495833)
+				(thickness 0.074375)
+			)
+		)
+	)
+	(fp_line
+		(start -1.065 -1.5975)
+		(end 1.065 -1.5975)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.065 -1.5975)
+		(end 1.065 -0.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.065 0.56)
+		(end 1.065 1.5975)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.065 1.5975)
+		(end 1.065 1.5975)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.065 -0.39)
+		(end -1.065 0.39)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -0.89375 -1.5475)
+			(xy -1.13375 -1.8775)
+			(xy -0.65375 -1.8775)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.1 -1.5)
+			(xy -1.21 -1.5)
+			(xy -1.21 -1.74)
+			(xy 1.21 -1.74)
+			(xy 1.21 -1.5)
+			(xy 2.1 -1.5)
+			(xy 2.1 1.5)
+			(xy 1.21 1.5)
+			(xy 1.21 1.74)
+			(xy -1.21 1.74)
+			(xy -1.21 1.5)
+			(xy -2.1 1.5)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd roundrect
+		(at -1.2125 -0.95)
+		(size 1.275 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "2" smd roundrect
+		(at -1.2125 0.95)
+		(size 1.275 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(pad "3" smd roundrect
+		(at 1.2125 0)
+		(size 1.275 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Allegro_LH_SOT-23W.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

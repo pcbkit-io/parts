@@ -1,0 +1,1 @@
+{"category":"discrete/diode","id":"ss54bf","maker":"Hongjiacheng","name":"SS54BF","packages":[["D_SMBF",{"frame":[95.395,0.0,0.511],"high":[3.1,1.8,1.304],"low":[-3.1,-1.8,0.0]}]],"summary":"5 A Schottky rectifier in SMBF, 40 to 60 V by the variant: a 5 A rectifier in the thin SMBF","symbols":["SS54BF","SS56BF"]}

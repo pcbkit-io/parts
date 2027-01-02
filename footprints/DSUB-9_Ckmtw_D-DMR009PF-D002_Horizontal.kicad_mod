@@ -1,0 +1,194 @@
+(footprint "DSUB-9_Ckmtw_D-DMR009PF-D002_Horizontal"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "DSUB-9_Ckmtw_D-DMR009PF-D002_Horizontal. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "D-DMR009PF-D002")
+	(property "Reference" "REF**"
+		(at 0 -3.83 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DSUB-9_Ckmtw_D-DMR009PF-D002_Horizontal"
+		(at 0 16.47 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -15.405 -2.88)
+			(xy 14.405 -2.88)
+			(xy 15.405 -1.88)
+			(xy 15.405 15.52)
+			(xy -15.405 15.52)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 6.32 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -15.515 -2.99)
+		(end 15.515 -2.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 15.515 -2.99)
+		(end 15.515 15.63)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -15.515 15.63)
+		(end 15.515 15.63)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -15.515 -2.99)
+		(end -15.515 15.63)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 5.0925 -2.94)
+			(xy 4.8525 -3.27)
+			(xy 5.3325 -3.27)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -15.66 -3.13)
+			(xy 15.66 -3.13)
+			(xy 15.66 15.77)
+			(xy -15.66 15.77)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole circle
+		(at 5.54 -1.42)
+		(size 1.79 1.79)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at 2.77 -1.42)
+		(size 1.79 1.79)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -1.42)
+		(size 1.79 1.79)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole circle
+		(at -2.77 -1.42)
+		(size 1.79 1.79)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "5" thru_hole circle
+		(at -5.54 -1.42)
+		(size 1.79 1.79)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "6" thru_hole circle
+		(at 4.155 1.42)
+		(size 1.79 1.79)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "7" thru_hole circle
+		(at 1.385 1.42)
+		(size 1.79 1.79)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "8" thru_hole circle
+		(at -1.385 1.42)
+		(size 1.79 1.79)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "9" thru_hole circle
+		(at -4.155 1.42)
+		(size 1.79 1.79)
+		(drill 1.09)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole circle
+		(at 12.495 0)
+		(size 3.18 3.18)
+		(drill 3.18)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole circle
+		(at -12.495 0)
+		(size 3.18 3.18)
+		(drill 3.18)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/DSUB-9_Ckmtw_D-DMR009PF-D002_Horizontal.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

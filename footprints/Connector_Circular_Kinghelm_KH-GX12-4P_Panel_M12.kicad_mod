@@ -1,0 +1,268 @@
+(footprint "Connector_Circular_Kinghelm_KH-GX12-4P_Panel_M12"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Connector_Circular_Kinghelm_KH-GX12-4P_Panel_M12. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "Kinghelm KH-GX12-4P GX12 4 pin male panel")
+	(property "Reference" "REF**"
+		(at 0 -9.4 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Connector_Circular_Kinghelm_KH-GX12-4P_Panel_M12"
+		(at 0 9.4 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -7.3 -4.2147)
+			(xy -4.166777 -6.236022)
+			(xy -3.75 -6.495191)
+			(xy -3.317165 -6.726546)
+			(xy 0 -8.4293)
+			(xy 3.317165 -6.726546)
+			(xy 3.75 -6.495191)
+			(xy 4.166777 -6.236022)
+			(xy 7.3 -4.2147)
+			(xy 7.3 4.2147)
+			(xy 4.166777 6.236022)
+			(xy 3.75 6.495191)
+			(xy 3.317165 6.726546)
+			(xy 0 8.4293)
+			(xy -3.317165 6.726546)
+			(xy -3.75 6.495191)
+			(xy -4.166777 6.236022)
+			(xy -7.3 4.2147)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 7.41 -4.27464)
+		(end 7.41 4.27464)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 7.41 4.27464)
+		(end 4.225641 6.328952)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.225641 6.328952)
+		(end 3.805029 6.590505)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.805029 6.590505)
+		(end 3.368212 6.823989)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.368212 6.823989)
+		(end 0 8.552946)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 8.552946)
+		(end -3.368212 6.823989)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.368212 6.823989)
+		(end -3.805029 6.590505)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.805029 6.590505)
+		(end -4.225641 6.328952)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.225641 6.328952)
+		(end -7.41 4.27464)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.41 4.27464)
+		(end -7.41 -4.27464)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -7.41 -4.27464)
+		(end -4.225641 -6.328952)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.225641 -6.328952)
+		(end -3.805029 -6.590505)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.805029 -6.590505)
+		(end -3.368212 -6.823989)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.368212 -6.823989)
+		(end 0 -8.552946)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 -8.552946)
+		(end 3.368212 -6.823989)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.368212 -6.823989)
+		(end 3.805029 -6.590505)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.805029 -6.590505)
+		(end 4.225641 -6.328952)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.225641 -6.328952)
+		(end 7.41 -4.27464)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 3.433181 -6.948006)
+			(xy 3.875067 -6.711813)
+			(xy 4.300558 -6.447226)
+			(xy 7.55 -4.350928)
+			(xy 7.55 4.350928)
+			(xy 4.300558 6.447226)
+			(xy 3.875067 6.711813)
+			(xy 3.433181 6.948006)
+			(xy 0 8.710313)
+			(xy -3.433181 6.948006)
+			(xy -3.875067 6.711813)
+			(xy -4.300558 6.447226)
+			(xy -7.55 4.350928)
+			(xy -7.55 -4.350928)
+			(xy -4.300558 -6.447226)
+			(xy -3.875067 -6.711813)
+			(xy -3.433181 -6.948006)
+			(xy 0 -8.710313)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Connector_Circular_Kinghelm_KH-GX12-4P_Panel_M12.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

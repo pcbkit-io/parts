@@ -1,0 +1,22 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Waveshare_ESP32-S3-Touch-LCD-1.85"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Waveshare_ESP32-S3-Touch-LCD-1.85" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Waveshare_ESP32-S3-Touch-LCD-1.85_D55mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.85" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A round 1.85 inch 360 by 360 IPS display (ST77916 over QSPI, CST816 capacitive touch) on an ESP32-S3R8 board (16 MB flash, 8 MB PSRAM, Wi-Fi and Bluetooth LE) behind a Ø55 mm cover glass, 9.7 mm thick: a QMI8658 IMU, a PCF85063 RTC, a microphone, a PCM5101 audio DAC and amplifier for an 8 Ω speaker, a microSD slot, an MX1.25 battery header with its charger, USB-C, I2C and UART headers, three M2 holes. Smart-knob, watch-face and voice-assistant gadgets." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Waveshare_ESP32-S3-Touch-LCD-1.85_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Waveshare_ESP32-S3-Touch-LCD-1.85_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

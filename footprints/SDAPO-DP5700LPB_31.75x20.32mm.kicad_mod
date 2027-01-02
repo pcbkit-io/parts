@@ -1,0 +1,198 @@
+(footprint "SDAPO-DP5700LPB_31.75x20.32mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "SDAPO-DP5700LPB_31.75x20.32mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "sdapo_dp5700lpb DP5700LPB DP5712LPB")
+	(property "Reference" "REF**"
+		(at 0 -11.11 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SDAPO-DP5700LPB_31.75x20.32mm"
+		(at 0 11.11 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -15.875 -10.16)
+			(xy 15.875 -10.16)
+			(xy 15.875 10.16)
+			(xy -14.875 10.16)
+			(xy -15.875 9.16)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -15.985 -10.27)
+		(end 15.985 -10.27)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 15.985 -10.27)
+		(end 15.985 10.27)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -15.985 10.27)
+		(end 15.985 10.27)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -15.985 -10.27)
+		(end -15.985 10.27)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -14.0475 10.22)
+			(xy -14.2875 10.55)
+			(xy -13.8075 10.55)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -16.13 -10.41)
+			(xy 16.13 -10.41)
+			(xy 16.13 10.41)
+			(xy -16.13 10.41)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -14.505 8.05)
+		(size 1.83 3.71)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 12.165 8.05)
+		(size 1.83 3.71)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 14.505 8.05)
+		(size 1.83 3.71)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 14.505 -8.05)
+		(size 1.83 3.71)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at -12.165 -8.05)
+		(size 1.83 3.71)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at -14.505 -8.05)
+		(size 1.83 3.71)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(zone
+		(layers "*.Cu")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -15.875 0.43)
+				(xy -5.865 0.43)
+				(xy -5.865 7.16)
+				(xy 6.375 7.16)
+				(xy 6.375 3.09)
+				(xy 15.875 3.09)
+				(xy 15.875 6.09)
+				(xy 9.375 6.09)
+				(xy 9.375 10.16)
+				(xy -8.865 10.16)
+				(xy -8.865 3.43)
+				(xy -15.875 3.43)
+			)
+		)
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SDAPO-DP5700LPB_31.75x20.32mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

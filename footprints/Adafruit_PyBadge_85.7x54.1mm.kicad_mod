@@ -1,0 +1,412 @@
+(footprint "Adafruit_PyBadge_85.7x54.1mm"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Adafruit_PyBadge_85.7x54.1mm. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license. Drawn after a design by Limor Fried/Ladyada for Adafruit Industries, CC-BY-SA-3.0, https://github.com/adafruit/Adafruit-PyBadge-PCB.")
+	(tags "Adafruit 4200 Adafruit PyBadge")
+	(property "Reference" "REF**"
+		(at 0 -28.61 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Adafruit_PyBadge_85.7x54.1mm"
+		(at 0 28.66 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -42.865 -27.655)
+			(xy 41.865 -27.655)
+			(xy 42.865 -26.655)
+			(xy 42.865 27.055)
+			(xy -42.865 27.055)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -42.975 -27.765)
+		(end 42.975 -27.765)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 42.975 -27.765)
+		(end 42.975 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -42.975 27.165)
+		(end -20.921 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -19.401 27.165)
+		(end -18.921 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -17.401 27.165)
+		(end -16.921 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -15.401 27.165)
+		(end -3.76 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.24 27.165)
+		(end -1.76 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.24 27.165)
+		(end 0.24 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.76 27.165)
+		(end 2.24 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.76 27.165)
+		(end 15.4645 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 16.9845 27.165)
+		(end 17.4645 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 18.9845 27.165)
+		(end 19.4645 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 20.9845 27.165)
+		(end 42.975 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -42.975 -27.765)
+		(end -42.975 27.165)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 10.16 -21.811)
+			(xy 9.92 -22.141)
+			(xy 10.4 -22.141)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -43.12 -27.91)
+			(xy 43.12 -27.91)
+			(xy 43.12 27.31)
+			(xy 20.98 27.31)
+			(xy 20.98 27.96)
+			(xy -20.92 27.96)
+			(xy -20.92 27.31)
+			(xy -43.12 27.31)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at 10.16 -20.701)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 10.16 -18.161)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at 10.16 -15.621)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 10.16 -13.081)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 10.16 -10.541)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 10.16 -8.001)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "7" smd rect
+		(at 10.16 -5.461)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "8" smd rect
+		(at 10.16 -2.921)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "9" smd rect
+		(at 10.16 -0.381)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "10" smd rect
+		(at 10.16 2.159)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "11" smd rect
+		(at 10.16 4.699)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "12" smd rect
+		(at 10.16 7.239)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "13" smd rect
+		(at 10.16 9.779)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "14" smd rect
+		(at 10.16 12.319)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "15" smd rect
+		(at 10.16 14.859)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "16" smd rect
+		(at 10.16 17.399)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "17" smd rect
+		(at -10.16 17.399)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "18" smd rect
+		(at -10.16 14.859)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "19" smd rect
+		(at -10.16 12.319)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "20" smd rect
+		(at -10.16 9.779)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "21" smd rect
+		(at -10.16 7.239)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "22" smd rect
+		(at -10.16 4.699)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "23" smd rect
+		(at -10.16 2.159)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "24" smd rect
+		(at -10.16 -0.381)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "25" smd rect
+		(at -10.16 -2.921)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "26" smd rect
+		(at -10.16 -5.461)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "27" smd rect
+		(at -10.16 -8.001)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "28" smd rect
+		(at -10.16 -10.541)
+		(size 1 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d2.1" smd rect
+		(at 20.2245 26.8725)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d2.2" smd rect
+		(at 18.2245 26.8725)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d2.3" smd rect
+		(at 16.2245 26.8725)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.1" smd rect
+		(at 3 26.908)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.2" smd rect
+		(at 1 26.908)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.3" smd rect
+		(at -1 26.908)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "i2c.4" smd rect
+		(at -3 26.908)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d3.1" smd rect
+		(at -16.161 26.8725)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d3.2" smd rect
+		(at -18.161 26.8725)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "d3.3" smd rect
+		(at -20.161 26.8725)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Adafruit_PyBadge_85.7x54.1mm.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

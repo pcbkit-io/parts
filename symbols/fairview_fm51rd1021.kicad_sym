@@ -1,0 +1,25 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "FM51RD1021"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "FM51RD1021" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_Fairview_FM51RD1021_RubberDuck_RP-SMA_L75mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.fairviewmicrowave.com/content/dam/infinite-electronics/product-assets/fairview-microwave/product-datasheets/FM51RD1021.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Fairview Microwave FM51RD1021, a 2 dBi rubber duck antenna for the 2.4 GHz band: a 75 mm black ABS sleeve with a rounded tip, rigid on a 10 mm knurled RP-SMA plug nut. It screws onto the RP-SMA jack of a Wi-Fi or Bluetooth radio, or onto a bulkhead pigtail whose jack stands out of a case." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Fairview Microwave" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "FM51RD1021" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "FM51RD1021_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "FM51RD1021_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "2450AT42A100E"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "2450AT42A100E" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Antenna_Johanson_2450AT42A100_5x2mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589039946258243584" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Johanson's 2.45 GHz ceramic chip antenna, 5.0 by 2.0 by 1.1 mm, 50 Ω, for Bluetooth, Wi-Fi and Zigbee at the end of a board. 2400 to 2500 MHz, 0 dBi peak and at least 9.5 dB of return loss without matching parts on the maker's 39.6 by 18 mm board; 3 W at most." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Johanson Technology" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "2450AT42A100E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C2917719" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "2450AT42A100E_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "2450AT42A100E_1_1"
+			(pin passive line (at -10.16 0 0) (length 2.54) (name "FEED" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 10.16 0 180) (length 2.54) (name "NC" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

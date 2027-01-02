@@ -1,0 +1,162 @@
+(footprint "Socket_Keyswitch_HanElectricity_CPG151101S11-16_HotSwap"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Socket_Keyswitch_HanElectricity_CPG151101S11-16_HotSwap. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "CPG151101S11-16 Kailh hot swap socket MX hot swap socket key switch socket")
+	(property "Reference" "REF**"
+		(at 0 -3.91 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Socket_Keyswitch_HanElectricity_CPG151101S11-16_HotSwap"
+		(at 0 3.95 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -5.475 -2.96)
+			(xy 5.525 -2.96)
+			(xy 5.525 3)
+			(xy -5.475 3)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.025 0.02 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -5.585 -3.07)
+		(end 5.635 -3.07)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.635 -3.07)
+		(end 5.635 -0.24)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.635 2.78)
+		(end 5.635 3.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.585 3.11)
+		(end 5.635 3.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.585 -3.07)
+		(end -5.585 -2.78)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -5.585 0.24)
+		(end -5.585 3.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -8.25 -3.02)
+			(xy -5.73 -3.02)
+			(xy -5.73 -3.21)
+			(xy 5.78 -3.21)
+			(xy 5.78 -3.02)
+			(xy 8.25 -3.02)
+			(xy 8.25 3.02)
+			(xy 5.78 3.02)
+			(xy 5.78 3.25)
+			(xy -5.73 3.25)
+			(xy -5.73 3.02)
+			(xy -8.25 3.02)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -6.72 -1.27)
+		(size 2.55 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 6.72 1.27)
+		(size 2.55 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "" np_thru_hole circle
+		(at -3.175 -1.27)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole circle
+		(at 3.175 1.27)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Socket_Keyswitch_HanElectricity_CPG151101S11-16_HotSwap.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

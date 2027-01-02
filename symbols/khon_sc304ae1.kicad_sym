@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "SC304AE1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "SC304AE1" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:SwitchCap_Khon_SC304AE1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/5bbd62e8f2e2315660a3e80e8820a6ee.pdf?productCode=C48928318" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "White ABS cylindrical switch cap, 5.8 mm across and 10 mm high, with a deep rectangular stem socket. It gives a narrow push surface for a panel-mounted tactile control. Match the 3 by 2 mm socket to the actuator drawing." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Khon" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "SC304AE1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C48928318" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "SC304AE1_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "SC304AE1_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Waveshare_7inch_HDMI_LCD__C_"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Waveshare_7inch_HDMI_LCD__C_" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Waveshare_7inch_HDMI_LCD_C" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.waveshare.com/wiki/7inch_HDMI_LCD_(C)" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Waveshare's 7-inch 1024 x 600 TFT monitor with 5-point capacitive touch, driven over HDMI and read over USB as a touch device: one micro-USB socket for the touch panel and power, a backlight switch, four 3 mm holes in ears at its corners. Its active area is 154.08 by 85.92 mm. A Raspberry Pi's or a PC's small screen, held behind a window by its ears." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Waveshare" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "7inch HDMI LCD (C)" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Waveshare_7inch_HDMI_LCD__C__0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Waveshare_7inch_HDMI_LCD__C__1_1"
+		)
+		(embedded_fonts no)
+	)
+)

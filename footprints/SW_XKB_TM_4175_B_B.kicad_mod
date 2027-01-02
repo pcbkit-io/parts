@@ -1,0 +1,332 @@
+(footprint "SW_XKB_TM_4175_B_B"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "SW_XKB_TM_4175_B_B. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "SW XKB TM 4175 B B")
+	(property "Reference" "REF**"
+		(at 0 -5.9 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_XKB_TM_4175_B_B"
+		(at 0 5.9 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -3.75 -2.3)
+			(xy -3.73 -2.48)
+			(xy -2.48 -3.73)
+			(xy -2.15 -3.75)
+			(xy 2.15 -3.75)
+			(xy 2.48 -3.73)
+			(xy 3.73 -2.48)
+			(xy 3.75 -2.3)
+			(xy 3.75 2.3)
+			(xy 3.73 2.48)
+			(xy 2.48 3.73)
+			(xy 2.15 3.75)
+			(xy -2.15 3.75)
+			(xy -2.48 3.73)
+			(xy -3.73 2.48)
+			(xy -3.75 2.3)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -3.75 -0.968531)
+			(xy -3.284427 -1.286209)
+			(xy -3.75 -1.968531)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 2.528288 -3.837275)
+		(end 3.835066 -2.530497)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.835066 -2.530497)
+		(end 3.86 -2.306092)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.86 2.306092)
+		(end 3.835066 2.530497)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.835066 2.530497)
+		(end 2.528288 3.837275)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.528288 3.837275)
+		(end 2.15333 3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.15333 3.86)
+		(end 1.276047 3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.276047 3.86)
+		(end -2.15333 3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.15333 3.86)
+		(end -2.528288 3.837275)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.528288 3.837275)
+		(end -3.835066 2.530497)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.835066 2.530497)
+		(end -3.86 2.306092)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.86 -2.306092)
+		(end -3.835066 -2.530497)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.835066 -2.530497)
+		(end -2.528288 -3.837275)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.528288 -3.837275)
+		(end -2.15333 -3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.15333 -3.86)
+		(end -1.276047 -3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.276047 -3.86)
+		(end 2.15333 -3.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.15333 -3.86)
+		(end 2.528288 -3.837275)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -3.2375 -3.81)
+			(xy -3.4775 -4.14)
+			(xy -2.9975 -4.14)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 2.392817 -3.985742)
+			(xy 2.589746 -3.973807)
+			(xy 3.968787 -2.594767)
+			(xy 3.979704 -2.496509)
+			(xy 4.5 -2.008232)
+			(xy 4.5 2.008232)
+			(xy 3.979704 2.496509)
+			(xy 3.968787 2.594767)
+			(xy 2.589746 3.973807)
+			(xy 2.392817 3.985742)
+			(xy 1.098936 5.2)
+			(xy -1.098936 5.2)
+			(xy -2.392817 3.985742)
+			(xy -2.589746 3.973807)
+			(xy -3.968787 2.594767)
+			(xy -3.979704 2.496509)
+			(xy -4.5 2.008232)
+			(xy -4.5 -2.008232)
+			(xy -3.979704 -2.496509)
+			(xy -3.968787 -2.594767)
+			(xy -2.589746 -3.973807)
+			(xy -2.392817 -3.985742)
+			(xy -1.098936 -5.2)
+			(xy 1.098936 -5.2)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at -3.575 -1.4)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at -3.575 0)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "3" smd rect
+		(at -3.575 1.4)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "4" smd rect
+		(at 3.575 -1.4)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "5" smd rect
+		(at 3.575 0)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "6" smd rect
+		(at 3.575 1.4)
+		(size 1.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "MP" smd rect
+		(at 0 -4.05)
+		(size 2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "MP" smd rect
+		(at 0 4.05)
+		(size 2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -1.9)
+		(size 0.83 0.83)
+		(drill 0.83)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 1.9)
+		(size 1.1 1.1)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/SW_XKB_TM_4175_B_B.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,33 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "SDV1005S"
+		(pin_numbers (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "RV" (at 2.54 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "SDV1005S" (at 2.54 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "PCM_pcbkit:D_0402_1005Metric" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755185669373071360" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Small Sunlord chip varistor for transient suppression in 0402. The SDV1005S5R5C030YPTF has 5.5 V DC working voltage and 3 pF typical capacitance. Its two terminals shunt ESD to the return near an exposed low-voltage connection." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Sunlord" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "SDV1005S5R5C030YPTF" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C96736" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "SDV1005S_0_0"
+			(text "U" (at -2.159 -0.508 0) (effects (font (size 1.27 1.27))))
+		)
+		(symbol "SDV1005S_0_1"
+			(rectangle (start -0.889 2.667) (end 0.889 -2.667) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy -2.667 -1.778) (xy -1.778 -1.778) (xy 1.778 1.778)) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "SDV1005S_1_1"
+			(pin passive line (at 0 3.81 270) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -3.81 90) (length 1.143) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

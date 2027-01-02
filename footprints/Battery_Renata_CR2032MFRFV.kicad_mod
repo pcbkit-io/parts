@@ -1,0 +1,284 @@
+(footprint "Battery_Renata_CR2032MFRFV"
+	(version 20260206)
+	(generator "pcbkit")
+	(generator_version "1")
+	(layer "F.Cu")
+	(descr "Battery_Renata_CR2032MFRFV. PCBKit Parts, (c) 2026 Sergey Alekseev (PCBKit) and contributors, CC BY-SA 4.0, free to use in your own designs: https://pcbkit.io/license.")
+	(tags "CR2032 MFR FV CR2032 vertical")
+	(property "Reference" "REF**"
+		(at 0 -3.65 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Battery_Renata_CR2032MFRFV"
+		(at 0 3.65 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -10 -1.4)
+			(xy -9.94 -1.54)
+			(xy -9.8 -1.6)
+			(xy 5.05 -1.825)
+			(xy 5.45 -1.825)
+			(xy 9.8 -1.6)
+			(xy 9.94 -1.54)
+			(xy 10 -1.4)
+			(xy 10 0.98)
+			(xy 9.85 1.33)
+			(xy 9.5 1.48)
+			(xy 8.35 1.6)
+			(xy -5.05 1.825)
+			(xy -5.45 1.825)
+			(xy -8.35 1.6)
+			(xy -9.5 1.48)
+			(xy -9.85 1.33)
+			(xy -10 0.98)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 4.65 -3.87)
+		(end 5.85 -3.87)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.25 -4.47)
+		(end 5.25 -3.27)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.825287 -1.708839)
+		(end 10.023774 -1.623774)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.023774 -1.623774)
+		(end 10.11 -1.422578)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.11 -1.422578)
+		(end 10.11 1.002578)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 10.11 1.002578)
+		(end 9.933774 1.413774)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.933774 1.413774)
+		(end 9.528003 1.587675)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 9.528003 1.587675)
+		(end 8.356644 1.709904)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 8.356644 1.709904)
+		(end -4.030162 1.917891)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -6.469267 1.856249)
+		(end -8.359964 1.709557)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -8.359964 1.709557)
+		(end -9.528003 1.587675)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.528003 1.587675)
+		(end -9.933774 1.413774)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.933774 1.413774)
+		(end -10.11 1.002578)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -10.11 1.002578)
+		(end -10.11 -1.422578)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -10.11 -1.422578)
+		(end -10.023774 -1.623774)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -10.023774 -1.623774)
+		(end -9.823375 -1.709658)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -9.823375 -1.709658)
+		(end 4.029678 -1.919553)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 6.471083 -1.882332)
+		(end 9.825287 -1.708839)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy 6.45 -2.02361)
+			(xy 9.857471 -1.847362)
+			(xy 10.130394 -1.730394)
+			(xy 10.25 -1.451314)
+			(xy 10.25 1.031314)
+			(xy 10.040394 1.520394)
+			(xy 9.563643 1.724716)
+			(xy 8.3651 1.849782)
+			(xy -1.453362 2.014644)
+			(xy -4.259431 2.95)
+			(xy -6.45 2.95)
+			(xy -6.45 1.998165)
+			(xy -8.372646 1.848994)
+			(xy -9.563643 1.724716)
+			(xy -10.040394 1.520394)
+			(xy -10.25 1.031314)
+			(xy -10.25 -1.451314)
+			(xy -10.130394 -1.730394)
+			(xy -9.853126 -1.849224)
+			(xy 1.471874 -2.020814)
+			(xy 4.259431 -2.95)
+			(xy 6.45 -2.95)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" thru_hole rect
+		(at 5.25 -1.75)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at -5.25 1.75)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3RD_PARTY}/3dmodels/io_pcbkit_library/pcbkit.3dshapes/Battery_Renata_CR2032MFRFV.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

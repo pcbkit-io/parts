@@ -1,0 +1,24 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "Luxonis_OAK-D_Lite"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Luxonis_OAK-D_Lite" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Luxonis_OAK-D_Lite" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://raw.githubusercontent.com/luxonis/depthai-hardware/master/DM9095_OAK-D-LITE_DepthAI_USB3C/Datasheet/OAK-D-Lite_Datasheet.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Luxonis' stereo depth and AI camera: an Intel Movidius Myriad X vision processor behind a 13 MP Sony IMX214 autofocus colour camera (81° diagonal) and a pair of OmniVision OV7251 global-shutter cameras 75 mm apart (640 by 480 at 120 frames a second, 86°) for depth, in a 91 by 28 by 17.5 mm case with a finned aluminium back. It runs neural networks and depth on board and sends results over USB-C (USB 3.1 Gen 1), drawing about 5 W at 5 V; a 1/4-20 tripod socket underneath and two VESA M4 sockets on the back hold it." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Luxonis" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "OAK-D Lite" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "Luxonis_OAK-D_Lite_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "Luxonis_OAK-D_Lite_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

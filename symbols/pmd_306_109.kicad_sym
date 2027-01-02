@@ -1,0 +1,27 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "306-109"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "306-109" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:Motor_PMD_306-109_6x12.2mm_Leads45mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://precisionmicrodrives.com/cdn/catalog_product/1a757127-3270-439a-a7fa-a8dab5770e84/306-109-datasheet.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Precision Microdrives 6 mm Pico Vibe: a coreless eccentric-rotating-mass vibration motor, 6 mm in diameter and 12.2 mm long with a 4.5 mm weight on its shaft, 3 V rated and 14,300 rpm at 66 mA typically (117 mA at most), 4.5 G on the test sled, with two 45 mm AWG 32 leads (red and blue). The buzz of a wearable, a game controller or a phone-like case; a part of the device placed beside the board, glued into the case with its weight's sweep clear." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Precision Microdrives" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "306-109" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "306-109_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "306-109_1_1"
+			(pin passive line (at -7.62 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

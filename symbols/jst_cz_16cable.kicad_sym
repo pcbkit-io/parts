@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "JST_16CZ-6H"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "JST_16CZ-6H" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:JST_16CZ-6H_CableSocket_25.5x4.4mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/564/eCZ_F-3477564.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "A cable-side 16-position insulation-displacement socket at 1.5 mm pitch. It mates with JST CZ system headers and takes AWG 26 or 28 wire. The natural (cream) socket is 25.5 mm wide and rated 2 A with AWG 26 wire." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "JST" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "16CZ-6H" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C567333" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "JST_16CZ-6H_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "JST_16CZ-6H_1_1"
+		)
+		(embedded_fonts no)
+	)
+)

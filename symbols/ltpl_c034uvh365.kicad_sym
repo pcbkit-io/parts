@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "LTPL-C034UVH365"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LTPL-C034UVH365" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:LED_LiteOn_C03_UV_3.45x3.45mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8600765232415858688" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Lite-On's 365 nm ultraviolet power LED in a 3.45 mm ceramic package under a 1.53 mm radius lens, 2.13 mm high: typically 665 mW of radiant flux at 500 mA with 4.0 V, 130 degrees, to 700 mA, in a family with 385 and 405 nm. Resin curing, counterfeit-money and fluorescence detection, driven by a constant-current driver and soldered to a metal-core board that carries the heat away through its centre pad. Its junction may not pass 90 °C." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Marking" "~" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LTPL-C034UVH365_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "LTPL-C034UVH365_1_1"
+			(pin passive line (at -7.62 2.54 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 2.54 180) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -7.62 90) (length 2.54) (name "TH" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "pcbkit")
+	(generator_version "10.0")
+	(symbol "ROBOTIS_DYNAMIXEL-P_PM42-010_RS-485_servo"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MP" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ROBOTIS_DYNAMIXEL-P_PM42-010_RS-485_servo" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "PCM_pcbkit:ROBOTIS_PM42-010_Servo_42x42x72mm_2x4P-EH" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://emanual.robotis.com/docs/en/dxl/p/pm42-010-s260-r/" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "ROBOTIS's DYNAMIXEL-P in the 42 mm square body, 72 mm long and 270 g, the smallest of the series: 1.7 N·m continuous at 26 rpm from 10 W, 24 V, 526,374 steps in a turn through 257:1 gears, under 6 arcmin of backlash, and current (torque), velocity, position, multi-turn and PWM control. It takes DYNAMIXEL packets (Protocol 2.0) and not a PWM pulse. Two 4-way JST EH sockets in its back pass ground, supply, RS-485 D+ and D- from servo to servo, each with its own ID. M3 threads on every side, eight in its output." (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "PCBKit Parts CC-BY-SA-4.0 https://pcbkit.io/license" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "ROBOTIS" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "PM42-010-S260-R" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ROBOTIS_DYNAMIXEL-P_PM42-010_RS-485_servo_0_1"
+			(rectangle (start -5.08 10.16) (end 5.08 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "ROBOTIS_DYNAMIXEL-P_PM42-010_RS-485_servo_1_1"
+			(pin bidirectional line (at -7.62 2.54 0) (length 2.54) (name "DATA+" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at -7.62 0 0) (length 2.54) (name "DATA-" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 12.7 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)
